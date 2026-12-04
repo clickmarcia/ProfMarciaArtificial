@@ -1,0 +1,21 @@
+# Últimas NotícIAs
+
+Jornal diário com as principais notícias de inteligência artificial no Brasil e no mundo,
+produzido por um agente de IA e diagramado em PDF (no máximo 5 páginas).
+
+| Arquivo | Para que serve |
+|---|---|
+| `Noticia-DD-MM-AAAA.pdf` | O jornal de cada dia |
+| `edicoes/AAAA-MM-DD.json` | Conteúdo (texto e fontes) de cada edição |
+| `gerar_jornal.js` | Diagrama o JSON e gera o PDF |
+| `AGENTE.md` | Instruções que o agente segue para montar a edição |
+
+## Como gerar uma edição
+
+- **No Claude Code:** peça "use o agente ultimas-noticias para fazer o jornal de hoje".
+- **Manualmente, a partir de um JSON pronto:**
+
+  ```bash
+  npm install playwright && npx playwright install chromium   # só na primeira vez
+  node UltimasNoticIAs/gerar_jornal.js UltimasNoticIAs/edicoes/2026-12-04.json
+  ```

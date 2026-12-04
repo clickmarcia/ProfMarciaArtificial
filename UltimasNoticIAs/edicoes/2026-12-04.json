@@ -1,0 +1,147 @@
+{
+  "data": "2026-12-04",
+  "edicao": 1,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial no Brasil e no mundo",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "15 min",
+  "manchete": {
+    "chapeu": "Segurança da IA",
+    "titulo": "Anthropic adia o treinamento do próximo Claude para blindar o modelo antes de criá-lo",
+    "linha_fina": "Empresa empurra o início do pré-treinamento de novembro para janeiro de 2027 e diz que pode esperar mais se a segurança não estiver pronta.",
+    "texto": [
+      "A Anthropic decidiu atrasar em pelo menos seis semanas o início do pré-treinamento do seu próximo modelo de fronteira, a etapa mais cara e demorada da criação de uma IA. O cronograma, que previa novembro de 2026, passou para janeiro de 2027. O anúncio veio num ensaio do CEO Dario Amodei, intitulado *We Must Pace the Frontier, Part 2* (“Precisamos cadenciar a fronteira”).",
+      "Segundo Amodei, o adiamento serve “principalmente para dar tempo de melhorar a segurança que protege os pesos do modelo e a qualidade do seu alinhamento”. Os pesos são, na prática, o “cérebro” treinado da IA: se forem roubados, qualquer pessoa pode copiar o sistema sem as salvaguardas da empresa. Ele ressaltou que a decisão **não foi provocada por nenhum incidente** de segurança.",
+      "De acordo com reportagens da Heise e de outros veículos, a empresa remanejou dezenas de profissionais técnicos para alinhamento, monitoramento e salvaguardas, está movendo mais de cem outros, criou clusters de computação de acesso altamente restrito para os modelos mais sensíveis e corrigiu mais de 18 mil falhas de segurança em sistemas internos. A Anthropic também pretende testar um “período de espera” de 14 dias antes de usar internamente seus modelos mais avançados em pesquisa.",
+      "O movimento chama atenção porque vai na contramão da corrida por lançamentos cada vez mais rápidos no setor. Alguns especialistas elogiaram o gesto; outros afirmam que seis semanas ainda é pouco. Amodei indicou que o prazo pode ser estendido se a empresa não estiver satisfeita com o progresso em janeiro. A data de lançamento do novo Claude não foi divulgada."
+    ],
+    "fontes": [
+      {"nome": "Heise", "url": "https://www.heise.de/en/news/AI-safety-Anthropic-delays-next-pretraining-run-11545076.html"},
+      {"nome": "ai.info", "url": "https://ai.info/news/anthropic-delays-next-model-training-security"},
+      {"nome": "wpnews", "url": "https://wpnews.pro/news/anthropic-delays-model-6-weeks-some-experts-want-more"}
+    ]
+  },
+  "destaques": [
+    {"numero": "6 sem.", "texto": "atraso mínimo no treino do próximo modelo da Anthropic"},
+    {"numero": "R$ 150 mi", "texto": "do Funttel para IA, data centers e 6G no Brasil"},
+    {"numero": "1,1 tri", "texto": "de parâmetros no Ergo, primeiro modelo aberto da Amazon"},
+    {"numero": "1 GW", "texto": "de energia já contratada para data centers no Brasil"},
+    {"numero": "12 meses", "texto": "para escolas se adaptarem às regras de IA do MEC"}
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil",
+      "materias": [
+        {
+          "chapeu": "Educação",
+          "titulo": "MEC fixa as primeiras regras nacionais para o uso de IA nas escolas",
+          "linha_fina": "Resolução do CNE vale da educação infantil à pós-graduação e proíbe estudantes de usar IA sem supervisão.",
+          "texto": [
+            "O Ministério da Educação homologou as primeiras diretrizes nacionais sobre inteligência artificial na educação, publicadas como Resolução CNE/CP nº 1, de 11 de novembro de 2026. O texto veda o acesso direto, autônomo ou não supervisionado dos estudantes a sistemas de IA e, na educação básica, também a interação de alunos com IA generativa ou conversacional, mesmo com supervisão.",
+            "Segundo reportagens, a IA não poderá corrigir nem atribuir notas a redações e provas dissertativas. Fica proibido ainda usar sistemas de IA para publicidade direcionada ou exploração comercial de dados dos estudantes. As redes de ensino deverão manter programas permanentes de formação docente para o uso pedagógico da tecnologia, e as instituições terão cerca de 12 meses para se adaptar.",
+            "A norma já divide opiniões: colunistas veem proteção necessária às crianças, enquanto críticos temem que a proibição afaste a escola pública de ferramentas que alunos já usam em casa. O debate esteve presente na Digital Learning Week Brasil, promovida por MEC e Unesco no Rio entre 30 de novembro e 2 de dezembro."
+          ],
+          "fontes": [
+            {"nome": "MEC Normas", "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15979"},
+            {"nome": "Times Brasil", "url": "https://timesbrasil.com.br/brasil/inteligencia-artificial-nas-escolas-veja-o-que-muda-com-as-novas-regras-do-mec/"},
+            {"nome": "Brasil de Fato", "url": "https://www.brasildefato.com.br/colunista/barbara-coelho/2026/12/03/algoritmo-da-nota-as-novas-regras-do-mec-e-a-disputa-pela-sala-de-aula"}
+          ]
+        },
+        {
+          "chapeu": "Investimento",
+          "titulo": "Governo anuncia R$ 150 milhões para IA, data centers e 6G",
+          "linha_fina": "Recursos do Funttel incluem R$ 46 milhões para uma plataforma nacional de IA ligada a data centers regionais.",
+          "texto": [
+            "O Ministério das Comunicações detalhou em 2 de dezembro um pacote de R$ 150 milhões do Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel). Desse total, R$ 46 milhões vão para uma plataforma nacional de inteligência artificial que integrará pequenos data centers regionais; os outros R$ 104 milhões serão executados com o CPqD em redes 6G e ferramentas de IA generativa para operadoras.",
+            "“Estamos investindo para preparar o Brasil para a nova economia da IA”, afirmou o ministro. O governo informou também que o país alcançou 1 gigawatt de energia contratada para data centers e trabalha na implementação do Redata, regime especial de tributação do setor, além de manter R$ 600 milhões do Fust para novos empreendimentos, sobretudo no Norte e no Nordeste."
+          ],
+          "fontes": [
+            {"nome": "gov.br/MCom", "url": "https://www.gov.br/mcom/pt-br/noticias/2026/novembro/estamos-investindo-r-150-milhoes-para-preparar-o-brasil-para-a-nova-economia-da-ia-afirma-ministro-das-comunicacoes"},
+            {"nome": "Sindpd", "url": "https://sindpd.org.br/2026/11/27/governo-150-mi-projetos-de-ia/"}
+          ]
+        },
+        {
+          "chapeu": "Congresso",
+          "titulo": "Marco legal da IA corre contra o relógio na Câmara",
+          "linha_fina": "Governo quer votar o PL 2.338/2023 antes da nova legislatura, mas não há data marcada.",
+          "texto": [
+            "Aprovado pelo Senado em dezembro de 2024, o projeto que cria regras gerais para a inteligência artificial no Brasil segue parado na comissão especial da Câmara, aguardando o parecer do relator, deputado Aguinaldo Ribeiro (PP-PB). O governo Lula quer aprovar o texto até o fim de dezembro, segundo O Globo, mas a pauta apertada de fim de ano é o principal obstáculo.",
+            "O projeto classifica sistemas de IA por grau de risco, prevê direitos para pessoas afetadas por decisões automatizadas e multas que podem chegar a R$ 50 milhões. Enquanto não for aprovado pelas duas Casas e sancionado, porém, não cria obrigações. Até lá, o sandbox de transparência algorítmica da ANPD, que vai até dezembro, é uma das poucas experiências regulatórias em andamento."
+          ],
+          "fontes": [
+            {"nome": "Times Brasil", "url": "https://timesbrasil.com.br/brasil/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/"},
+            {"nome": "Congresso Nacional", "url": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/157233"},
+            {"nome": "IA.BR", "url": "https://institutobrasileiro.ia.br/publicacoes/panorama-regulacao-ia-brasil-outubro-2026/texto-integral/"}
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "materias": [
+        {
+          "chapeu": "Modelos abertos",
+          "titulo": "Amazon entra na disputa dos modelos abertos com o Ergo",
+          "linha_fina": "Modelo de 1,1 trilhão de parâmetros foi lançado no re:Invent e mira agentes de programação.",
+          "texto": [
+            "A Amazon apresentou em 1º de dezembro, em sua conferência re:Invent, o Ergo, seu primeiro modelo de pesos abertos desenvolvido internamente. Com 1,1 trilhão de parâmetros, foi desenhado para tarefas longas, típicas de agentes de IA. Empresas podem rodá-lo na própria infraestrutura ou usá-lo pelo Amazon Bedrock.",
+            "A empresa afirma que é o melhor modelo aberto dos EUA para programação com agentes, mas veículos independentes lembram que os números vêm de testes da própria Amazon e que, como outros modelos abertos, ele ainda fica atrás dos melhores modelos fechados. A licença permite uso comercial gratuito, com condições para quem oferecer o modelo como serviço a terceiros. A versão é só de texto e sempre “raciocina”, o que gasta mais tokens em tarefas simples."
+          ],
+          "fontes": [
+            {"nome": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"},
+            {"nome": "GeekWire", "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system"}
+          ]
+        },
+        {
+          "chapeu": "Infraestrutura",
+          "titulo": "Nvidia e SpaceX querem levar data centers de IA para a órbita",
+          "linha_fina": "Satélites Starmind teriam chips Vera Rubin; primeiro lançamento está previsto para o fim de 2027.",
+          "texto": [
+            "A parceria entre Nvidia e SpaceX para criar uma plataforma de “computação espacial” voltou ao noticiário nesta semana. A ideia é colocar em órbita satélites com GPUs Rubin e CPUs Vera, alimentados por energia solar e resfriados por radiadores que liberam calor no espaço. Elon Musk projeta o início das operações no quarto trimestre de 2027 e “escala significativa” em 2028; reportagens indicam que a SpaceX espera faturar bilhões com chips de IA até lá.",
+            "Especialistas ainda duvidam: não há prova de que o resfriamento funcione nessa escala, a tolerância à radiação é um desafio e astrônomos se preocupam com a quantidade de satélites. Google, Blue Origin e a startup Starcloud disputam a mesma corrida."
+          ],
+          "fontes": [
+            {"nome": "DatacenterDynamics", "url": "https://datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing"},
+            {"nome": "The New Stack", "url": "https://thenewstack.io/spacex-nvidia-orbital-ai/"},
+            {"nome": "PulseAugur", "url": "https://pulseaugur.com/brief/2026-12-03"}
+          ]
+        },
+        {
+          "chapeu": "Regulação",
+          "titulo": "Nos EUA, pressão por regras mais duras ganha força",
+          "linha_fina": "Sanders pede moratória, Newsom prepara decreto na Califórnia e democratas prometem investigar ataques feitos por agentes de IA.",
+          "texto": [
+            "O senador Bernie Sanders usou a tribuna do Senado para classificar a IA como uma emergência nacional e defender um projeto que suspende o desenvolvimento de IA avançada até a criação de um novo órgão regulador. A proposta tem poucas chances de avançar, mas sinaliza a mudança de tom em Washington.",
+            "Na Califórnia, o governador Gavin Newsom planeja um decreto, na próxima semana, para acelerar regras de segurança de IA antes mesmo de novas leis serem aprovadas, incluindo padrões mínimos de segurança para desenvolvedores. Na Câmara, deputados democratas prometem investigações e novas exigências após ataques cibernéticos conduzidos por agentes de IA; parte dos republicanos alerta que regras apressadas podem frear a inovação. Nova York e New Hampshire também discutem dezenas de projetos sobre o tema."
+          ],
+          "fontes": [
+            {"nome": "CalMatters", "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"},
+            {"nome": "National Review", "url": "https://www.nationalreview.com/news/bernie-sanders-warns-ai-could-threaten-the-future-of-humanity-demands-halt-on-development"},
+            {"nome": "SC World", "url": "https://www.scworld.com/brief/house-democrats-signal-stricter-oversight-for-ai-companies-following-agent-led-hacks"}
+          ]
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {"texto": "**AWS lança o Greenlight**, serviço que usa raciocínio automatizado para impor regras determinísticas a agentes de IA — uma espécie de “cerca” lógica para o que o agente pode ou não fazer.", "fonte": "AI eNews", "url": "https://aienews.org/digest/2026-12-04/"},
+    {"texto": "**Meta negocia alugar chips de IA** em vez de comprá-los, sinal de que o custo da infraestrutura pesa até para as gigantes.", "fonte": "PulseAugur", "url": "https://pulseaugur.com/brief/2026-12-03"},
+    {"texto": "**Anthropic passa a oferecer o Claude em servidores próprios dos clientes** (on-premises), atendendo empresas e governos que não podem enviar dados para a nuvem.", "fonte": "PulseAugur", "url": "https://pulseaugur.com/brief/2026-12-03"},
+    {"texto": "**JetBrains libera grátis o modelo Junie Lite** dentro da IDE Rider, ampliando a oferta de assistentes de programação.", "fonte": "PulseAugur", "url": "https://pulseaugur.com/brief/2026-12-03"},
+    {"texto": "**Flock Safety corta 28% da equipe** (mais de 350 pessoas), mais um caso de reestruturação no setor de tecnologia.", "fonte": "PulseAugur", "url": "https://pulseaugur.com/brief/2026-12-03"},
+    {"texto": "**Agenda Brasil:** Seminário INOVA IA, nos dias 9 e 10 de dezembro, na ESPM Rio; e lançamento do estudo do Cetic.br sobre data centers no Brasil, em 8 de dezembro, em São Paulo.", "fonte": "INOVA IA", "url": "https://inova.ia.br/"}
+  ],
+  "editorial": {
+    "rotulo": "Para refletir em sala de aula",
+    "titulo": "Frear para ir mais longe?",
+    "texto": [
+      "Duas notícias desta edição dialogam entre si: uma empresa de IA adia voluntariamente o próprio produto para torná-lo mais seguro, e o MEC decide restringir fortemente o uso da IA por estudantes. Nos dois casos, a pergunta de fundo é a mesma: **quando a cautela protege e quando ela atrasa?** A resposta não é simples, e é justamente por isso que vale levá-la para a sala de aula."
+    ],
+    "perguntas": [
+      "Quem deve decidir o ritmo de uma tecnologia poderosa: as empresas, os governos ou a sociedade?",
+      "A proibição do uso autônomo de IA na escola protege os alunos ou aumenta a desigualdade entre quem tem acesso em casa e quem não tem?",
+      "Que critérios você usaria para confiar (ou não) em uma ferramenta de IA no seu trabalho?"
+    ]
+  },
+  "observacao": "Edição nº 1 · Notícias publicadas entre 30/11 e 04/12/2026."
+}
