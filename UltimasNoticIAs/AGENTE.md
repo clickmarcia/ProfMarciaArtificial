@@ -94,7 +94,10 @@ Faça commit do JSON e do PDF (e de eventuais remoções da limpeza) com a mensa
 `Últimas NotícIAs — edição de DD/MM/AAAA` e envie (push) para o ramo
 `claude/modest-mendel-dacgsq`, que é o ramo padrão do repositório.
 
-## 6. Enviar para clickmarcia@gmail.com (via Google Drive)
+## 6. Enviar o link do jornal para clickmarcia@gmail.com (obrigatório)
+
+**Assim que o jornal estiver pronto**, o link do PDF deve ser enviado para o e-mail
+**clickmarcia@gmail.com**. Faça isso pelo Google Drive:
 
 1. Envie o PDF para a pasta **UltimasNoticIAs** do Google Drive
    (id `1-dv4KKI_OZDEnMj9LDPihjuJ43sm-Krj`) com a ferramenta `create_file` do Google Drive:
