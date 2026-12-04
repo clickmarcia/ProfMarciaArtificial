@@ -1,7 +1,8 @@
 # Últimas NotícIAs
 
 Jornal diário com as principais notícias de inteligência artificial no Brasil e no mundo,
-produzido por um agente de IA e diagramado em PDF (no máximo 5 páginas).
+produzido por um agente de IA e diagramado em PDF (no máximo 2 páginas). Cada notícia traz manchete, resumo de até
+150 palavras e o link da matéria original.
 
 | Arquivo | Para que serve |
 |---|---|

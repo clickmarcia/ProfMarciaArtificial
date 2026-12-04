@@ -7,14 +7,16 @@
  *
  * Lê a edição (JSON), monta um HTML diagramado como jornal e imprime o PDF
  * com o Chromium (Playwright) em UltimasNoticIAs/Noticia-DD-MM-AAAA.pdf.
- * Se o PDF passar de 5 páginas (laudas), o corpo do texto é reduzido
- * automaticamente; se ainda assim passar, o script falha com erro.
+ * Cada notícia tem manchete, resumo (máx. 150 palavras) e link.
+ * Se o PDF passar de 2 páginas (laudas), o texto é reduzido automaticamente;
+ * se ainda assim passar, o script falha com erro.
  */
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const MAX_PAGINAS = 5;
+const MAX_PAGINAS = 2;
+const MAX_PALAVRAS = 150;
 const PASTA = __dirname;
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
@@ -26,10 +28,12 @@ const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
 
-// Permite **negrito** e *itálico* simples no texto das matérias.
+// Permite **negrito** e *itálico* simples no resumo.
 const fmt = (s) => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\*(.+?)\*/g, '<em>$1</em>');
+
+const palavras = (s) => String(s || '').trim().split(/\s+/).filter(Boolean).length;
 
 function dataPorExtenso(iso) {
   const [a, m, d] = iso.split('-').map(Number);
@@ -42,24 +46,34 @@ function nomeArquivo(iso) {
   return `Noticia-${d}-${m}-${a}.pdf`;
 }
 
-function fontes(lista) {
-  if (!lista || !lista.length) return '';
-  const itens = lista.map((f) => f.url
-    ? `<a href="${esc(f.url)}">${esc(f.nome)}</a>`
-    : esc(f.nome)).join(' · ');
-  return `<p class="fonte">Fonte: ${itens}</p>`;
+function dominio(url) {
+  try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return url; }
 }
 
-function materia(m, classe = '') {
-  const paragrafos = (m.texto || []).map((p) => `<p>${fmt(p)}</p>`).join('');
+function link(n) {
+  return `<p class="link">Leia a notícia completa: <a href="${esc(n.url)}">${esc(n.fonte || dominio(n.url))}</a>
+    <span class="url">${esc(n.url)}</span></p>`;
+}
+
+function noticia(n) {
   return `
-  <article class="materia ${classe}">
-    ${m.chapeu ? `<div class="chapeu">${esc(m.chapeu)}</div>` : ''}
-    <h3>${esc(m.titulo)}</h3>
-    ${m.linha_fina ? `<p class="linha-fina">${fmt(m.linha_fina)}</p>` : ''}
-    <div class="corpo">${paragrafos}</div>
-    ${fontes(m.fontes)}
+  <article class="noticia">
+    ${n.chapeu ? `<div class="chapeu">${esc(n.chapeu)}</div>` : ''}
+    <h3><a href="${esc(n.url)}">${esc(n.titulo)}</a></h3>
+    <p class="resumo">${fmt(n.resumo)}</p>
+    ${link(n)}
   </article>`;
+}
+
+function validar(ed) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ed.data || '')) throw new Error('Campo "data" deve ser AAAA-MM-DD');
+  const todas = [ed.manchete, ...(ed.secoes || []).flatMap((s) => s.noticias || [])];
+  const erros = [];
+  for (const n of todas) {
+    if (!n || !n.titulo || !n.resumo || !n.url) erros.push(`Notícia incompleta (titulo/resumo/url): ${JSON.stringify(n).slice(0, 80)}`);
+    else if (palavras(n.resumo) > MAX_PALAVRAS) erros.push(`Resumo com ${palavras(n.resumo)} palavras (máx. ${MAX_PALAVRAS}): "${n.titulo}"`);
+  }
+  if (erros.length) throw new Error(erros.join('\n'));
 }
 
 function montarHtml(ed, escala) {
@@ -67,119 +81,73 @@ function montarHtml(ed, escala) {
   const secoes = (ed.secoes || []).map((s) => `
     <section class="secao">
       <h2 class="secao-titulo"><span>${esc(s.nome)}</span></h2>
-      <div class="colunas">
-        ${s.materias.map((m) => materia(m)).join('')}
-      </div>
+      <div class="colunas">${s.noticias.map(noticia).join('')}</div>
     </section>`).join('');
 
-  const radar = ed.radar && ed.radar.length ? `
-    <section class="secao radar">
-      <h2 class="secao-titulo"><span>Radar IA — em poucas linhas</span></h2>
-      <ul class="colunas">
-        ${ed.radar.map((r) => `<li>${fmt(r.texto)}${r.fonte ? ` <span class="fonte-inline">(${r.url ? `<a href="${esc(r.url)}">${esc(r.fonte)}</a>` : esc(r.fonte)})</span>` : ''}</li>`).join('')}
-      </ul>
-    </section>` : '';
-
-  const editorial = ed.editorial ? `
-    <section class="secao editorial">
-      <h2 class="secao-titulo"><span>${esc(ed.editorial.rotulo || 'Para refletir')}</span></h2>
-      <div class="editorial-box">
-        <h3>${esc(ed.editorial.titulo)}</h3>
-        ${(ed.editorial.texto || []).map((p) => `<p>${fmt(p)}</p>`).join('')}
-        ${ed.editorial.perguntas ? `<ol class="perguntas">${ed.editorial.perguntas.map((q) => `<li>${fmt(q)}</li>`).join('')}</ol>` : ''}
-      </div>
-    </section>` : '';
-
   const destaques = (ed.destaques || []).map((d) =>
-    `<li><span class="num">${esc(d.numero)}</span><span>${fmt(d.texto)}</span></li>`).join('');
+    `<li><span class="num">${esc(d.numero)}</span>${fmt(d.texto)}</li>`).join('');
 
   return `<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Últimas NotícIAs — ${esc(dataPorExtenso(ed.data))}</title>
 <style>
-  @page { size: A4; margin: 14mm 13mm 16mm 13mm; }
-  :root {
-    --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
-    --destaque: #b3261e; --papel: #ffffff; --tom: #f4f1ea;
-    --corpo: ${(9.4 * escala).toFixed(2)}pt;
-  }
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: ${(9.6 * escala).toFixed(2)}pt; }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--papel); color: var(--tinta); }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
   body { font-family: 'Caladea', 'Liberation Serif', serif; font-size: var(--corpo);
-         line-height: 1.38; hyphens: auto; -webkit-hyphens: auto; }
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
   a { color: inherit; text-decoration: none; }
 
-  /* ---------- Cabeçalho (masthead) ---------- */
-  .topo { display: flex; justify-content: space-between; align-items: flex-end;
-          font: 600 7.5pt 'Inter', sans-serif; letter-spacing: .06em;
-          text-transform: uppercase; color: var(--cinza);
-          border-bottom: .6pt solid var(--tinta); padding-bottom: 2mm; }
-  .masthead { text-align: center; padding: 3mm 0 2mm; }
-  .masthead h1 { margin: 0; font-family: 'Bitstream Charter', 'Liberation Serif', serif;
-                 font-weight: 700; font-size: 54pt; line-height: 1; letter-spacing: -.01em; }
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', serif;
+                 letter-spacing: -.01em; }
   .masthead h1 .ia { color: var(--destaque); }
-  .masthead .lema { margin-top: 1.5mm; font: italic 10pt 'Caladea', serif; color: var(--cinza); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
   .faixa { display: flex; justify-content: space-between;
            border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
-           padding: 1.4mm 0; margin-top: 1mm; margin-bottom: 4mm;
-           font: 600 8pt 'Inter', sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', sans-serif; letter-spacing: .04em; text-transform: uppercase; }
 
-  /* ---------- Manchete ---------- */
-  .manchete { display: grid; grid-template-columns: 1fr 52mm; gap: 6mm;
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
               border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
-  .manchete .chapeu { font-size: 8pt; }
-  .manchete h2 { font-family: 'Bitstream Charter', 'Liberation Serif', serif; font-weight: 700;
-                 font-size: 25pt; line-height: 1.06; margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
-  .manchete .linha-fina { font-size: 11.5pt; margin-bottom: 3mm; }
-  .manchete .corpo { column-count: 2; column-gap: 5mm; column-rule: .4pt solid var(--fio); }
-  .destaques { background: var(--tom); padding: 3.5mm; align-self: start;
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
                border-top: 2.2pt solid var(--destaque); }
-  .destaques h4 { margin: 0 0 2.5mm; font: 700 8pt 'Inter', sans-serif;
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', sans-serif;
                   letter-spacing: .08em; text-transform: uppercase; }
   .destaques ul { list-style: none; margin: 0; padding: 0; }
-  .destaques li { display: block;
-                  padding: 2mm 0; border-top: .4pt solid var(--fio);
-                  font: 400 8pt/1.3 'Inter', sans-serif; }
-  .destaques .num { font: 700 15pt/1 'Bitstream Charter', serif; color: var(--destaque);
-                    display: block; margin-bottom: .8mm; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
 
-  /* ---------- Matérias e seções ---------- */
-  .chapeu { font: 700 7.2pt 'Inter', sans-serif; letter-spacing: .1em;
+  .chapeu { font: 700 7pt 'Inter', sans-serif; letter-spacing: .1em;
             text-transform: uppercase; color: var(--destaque); }
-  .secao { margin-bottom: 3mm; }
+  .secao { margin-bottom: 2mm; }
   .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
-                  border-bottom: .6pt solid var(--tinta); padding: 1.2mm 0;
-                  font: 800 10pt 'Inter', sans-serif; letter-spacing: .14em;
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', sans-serif; letter-spacing: .14em;
                   text-transform: uppercase; break-after: avoid; }
   .secao-titulo span::before { content: '■ '; color: var(--destaque); }
-  .colunas { column-count: 3; column-gap: 5mm; column-rule: .4pt solid var(--fio); }
-  .materia { break-inside: auto; margin-bottom: 4mm; padding-bottom: 3mm;
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
              border-bottom: .4pt solid var(--fio); }
-  .materia h3 { font-family: 'Bitstream Charter', 'Liberation Serif', serif; font-weight: 700;
-                font-size: 13.5pt; line-height: 1.12; margin: .8mm 0 1.6mm; break-after: avoid; }
-  .materia .linha-fina { font-style: italic; color: var(--cinza); margin: 0 0 1.6mm; break-after: avoid; }
-  p { margin: 0 0 1.6mm; text-align: justify; orphans: 2; widows: 2; }
-  .corpo p + p { text-indent: 3.5mm; }
-  .corpo > p:first-child::first-letter { font-weight: 700; }
-  .fonte { font: 400 6.8pt/1.3 'Inter', sans-serif; color: var(--cinza);
-           text-align: left; margin-top: 1.5mm; }
-  .fonte a { text-decoration: underline; text-decoration-color: var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
 
-  .radar ul { margin: 0; padding: 0; list-style: none; }
-  .radar li { break-inside: avoid; padding: 0 0 2mm 4mm; margin-bottom: 2mm; position: relative;
-              border-bottom: .4pt dotted var(--fio); text-align: justify; }
-  .radar li::before { content: '›'; position: absolute; left: 0; color: var(--destaque); font-weight: 700; }
-  .fonte-inline { font: 400 6.8pt 'Inter', sans-serif; color: var(--cinza); }
-
-  .editorial { break-inside: avoid; }
-  .editorial-box { background: var(--tom); padding: 4mm 5mm; border-left: 2.5pt solid var(--destaque); }
-  .editorial-box h3 { font: 700 15pt/1.15 'Bitstream Charter', serif; margin: 0 0 2mm; }
-  .editorial-box p { margin-bottom: 1.8mm; }
-  .perguntas { margin: 2mm 0 0; padding-left: 5mm; font-style: italic; }
-  .perguntas li { margin-bottom: 1mm; }
-
-  .expediente { margin-top: 4mm; border-top: .6pt solid var(--tinta); padding-top: 2mm;
-                font: 400 6.8pt/1.4 'Inter', sans-serif; color: var(--cinza); text-align: center; }
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', sans-serif; color: var(--cinza); text-align: center; }
 </style></head>
 <body>
   <header>
@@ -195,29 +163,25 @@ function montarHtml(ed, escala) {
     <div class="faixa">
       <span>${esc(dataPorExtenso(ed.data))}</span>
       <span>${esc(ed.editora || 'Edição da Profa. Márcia')}</span>
-      <span>Leitura: ${esc(ed.tempo_leitura || '15 min')}</span>
+      <span>Leitura: ${esc(ed.tempo_leitura || '5 min')}</span>
     </div>
   </header>
 
   <section class="manchete">
     <div>
       ${man.chapeu ? `<div class="chapeu">${esc(man.chapeu)}</div>` : ''}
-      <h2>${esc(man.titulo)}</h2>
-      ${man.linha_fina ? `<p class="linha-fina">${fmt(man.linha_fina)}</p>` : ''}
-      <div class="corpo">${(man.texto || []).map((p) => `<p>${fmt(p)}</p>`).join('')}</div>
-      ${fontes(man.fontes)}
+      <h2><a href="${esc(man.url)}">${esc(man.titulo)}</a></h2>
+      <p class="resumo">${fmt(man.resumo)}</p>
+      ${link(man)}
     </div>
     ${destaques ? `<aside class="destaques"><h4>O dia em números</h4><ul>${destaques}</ul></aside>` : ''}
   </section>
 
   ${secoes}
-  ${radar}
-  ${editorial}
 
   <footer class="expediente">
-    <strong>Últimas NotícIAs</strong> · Resumo jornalístico produzido por agente de IA a partir de fontes públicas
-    e revisado para a Profa. Márcia. Confira os links das fontes antes de citar.
-    ${ed.observacao ? `<br>${esc(ed.observacao)}` : ''}
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.${ed.observacao ? ` · ${esc(ed.observacao)}` : ''}
   </footer>
 </body></html>`;
 }
@@ -229,7 +193,7 @@ async function main() {
     process.exit(1);
   }
   const ed = JSON.parse(fs.readFileSync(entrada, 'utf8'));
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(ed.data || '')) throw new Error('Campo "data" deve ser AAAA-MM-DD');
+  validar(ed);
 
   const saida = path.join(PASTA, nomeArquivo(ed.data));
   const browser = await chromium.launch();
@@ -250,16 +214,16 @@ async function main() {
       paginas = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
       fs.writeFileSync(saida, pdf);
       if (paginas <= MAX_PAGINAS) break;
-      console.warn(`Escala ${escala}: ${paginas} páginas; reduzindo o corpo do texto...`);
+      console.warn(`Escala ${escala}: ${paginas} páginas; reduzindo o texto...`);
     }
   } finally {
     await browser.close();
   }
   if (paginas > MAX_PAGINAS) {
-    console.error(`ERRO: ${paginas} páginas (máximo ${MAX_PAGINAS}). Encurte o conteúdo da edição.`);
+    console.error(`ERRO: ${paginas} páginas (máximo ${MAX_PAGINAS}). Encurte ou retire notícias.`);
     process.exit(2);
   }
   console.log(`OK: ${saida} (${paginas} página(s))`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+main().catch((e) => { console.error(e.message || e); process.exit(1); });

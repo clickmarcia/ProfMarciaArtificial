@@ -23,18 +23,20 @@ Regras de apuração:
 ## 2. Selecionar e escrever
 
 Escreva em português do Brasil, linguagem jornalística, clara e acessível a professores.
+**Não reproduza a notícia inteira:** cada notícia tem só três partes:
 
-- **Manchete:** a notícia mais importante do dia (3–4 parágrafos).
-- **O dia em números:** 4–5 números marcantes da edição.
-- **Seções:** "Brasil" e "Mundo", com 3 matérias cada (2–3 parágrafos por matéria).
-  Pode acrescentar uma seção extra (ex.: "Educação", "Ciência") se o dia pedir.
-- **Radar IA:** 4–6 notas curtas de uma ou duas frases.
-- **Para refletir em sala de aula:** um pequeno texto ligando notícias do dia à educação,
-  com 3 perguntas de reflexão.
-- Toda matéria precisa listar as fontes (nome + URL).
+- **Manchete** (`titulo`): uma frase curta e informativa.
+- **Resumo** (`resumo`): um parágrafo de **no máximo 150 palavras** (o ideal é de 40 a 100).
+- **Link** (`url` + `fonte`): o endereço da notícia original, de preferência da fonte primária.
 
-Limite: **no máximo 5 páginas (laudas)**. O gerador reduz a fonte automaticamente e falha se
-passar disso; nesse caso, encurte os textos.
+Estrutura da edição:
+- **Manchete principal:** a notícia mais importante do dia (resumo de 100–150 palavras).
+- **O dia em números:** 3–4 números marcantes (opcional).
+- **Seções "Brasil" e "Mundo":** de 3 a 6 notícias cada, com resumos mais curtos.
+
+Limite: **no máximo 2 páginas (laudas)**. O gerador recusa resumos com mais de 150 palavras,
+reduz a fonte automaticamente e falha se passar de 2 páginas; nesse caso, encurte os
+resumos ou retire as notícias menos importantes.
 
 ## 3. Gerar o PDF
 
