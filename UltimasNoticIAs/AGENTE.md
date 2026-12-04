@@ -15,15 +15,37 @@ Se a pasta `UltimasNoticIAs` passar de 500 MB, o script apaga **todos** os jorna
 (`Noticia-*.pdf`) e imprime `LIMPEZA_REALIZADA`. Nesse caso, inclua a remoção no commit
 (`git add -A UltimasNoticIAs`) e avise no resumo final que a limpeza foi feita.
 
-## 1. Pesquisar (notícias das últimas 24–48 h)
+## 1. Público e critério de escolha
 
-Faça buscas na web (modo `extended` para notícias recentes), em português e em inglês, cobrindo:
+O jornal é lido por **professores, estudantes e pessoas que usam redes sociais todos os dias**.
+Antes de incluir uma notícia, pergunte: *"isso muda algo na vida, na aula, no estudo ou no
+celular dessa pessoa?"* Dê prioridade, nesta ordem, a:
 
-- **Brasil:** governo (MCTI, MCom, MEC, ANPD), Congresso (PL 2.338/2023 e outros), empresas e
-  startups brasileiras, universidades, educação, eleições/deepfakes, golpes com IA, data centers.
-- **Mundo:** lançamentos de modelos (OpenAI, Anthropic, Google, Meta, Amazon, xAI, DeepSeek,
-  Mistral etc.), chips e infraestrutura (Nvidia e outros), regulação (EUA, União Europeia, China),
-  pesquisa científica, segurança de IA, mercado de trabalho.
+1. **Educação:** IA na escola e na universidade, regras do MEC e das redes de ensino,
+   ferramentas para professores e estudantes (ChatGPT, Gemini, Claude, Copilot, NotebookLM etc.),
+   cola, avaliação, formação docente, vestibular/Enem.
+2. **Redes sociais e vida digital:** novidades de IA no Instagram, WhatsApp, TikTok, YouTube,
+   Facebook e X; rótulos de conteúdo feito por IA; deepfakes, golpes e desinformação;
+   privacidade, uso de dados e segurança de crianças e adolescentes; influenciadores e criadores.
+3. **Ferramentas que qualquer pessoa pode usar:** lançamentos e recursos novos dos assistentes
+   de IA, apps gratuitos, mudanças de preço ou de regras de uso.
+4. **Sociedade:** leis e regulação (explique o que muda para o cidadão), trabalho e empregos,
+   saúde, eleições, ética.
+5. **Grandes empresas e tecnologia de fronteira** (modelos, chips, data centers, investimentos):
+   só as mais importantes do dia, e sempre explicando por que importam para o leitor comum.
+
+Evite notícias muito técnicas ou de mercado financeiro sem impacto claro no dia a dia. Em cada
+resumo, deixe claro **o que muda para o leitor** (por exemplo: "na prática, isso significa
+que..."). Sempre que possível, inclua pelo menos uma notícia de **educação** e uma de
+**redes sociais** em cada edição, e use a manchete principal para a notícia mais relevante
+para esse público, não necessariamente a mais comentada no setor de tecnologia.
+
+## 2. Pesquisar (notícias das últimas 24–48 h)
+
+Faça buscas na web (modo `extended` para notícias recentes), em português e em inglês, cobrindo
+os temas acima, no **Brasil** (MEC, governo, Congresso, ANPD, golpes, eleições, universidades,
+empresas brasileiras) e no **mundo** (big techs, plataformas de redes sociais, assistentes de IA,
+regulação nos EUA, na Europa e na China, pesquisa e segurança de IA).
 
 Regras de apuração:
 - Prefira fontes primárias (sites oficiais, gov.br, empresas) e veículos jornalísticos reconhecidos.
@@ -32,9 +54,10 @@ Regras de apuração:
 - Não repita notícias já publicadas em edições anteriores (consulte `UltimasNoticIAs/edicoes/`),
   a não ser que haja desdobramento novo.
 
-## 2. Selecionar e escrever
+## 3. Selecionar e escrever
 
-Escreva em português do Brasil, linguagem jornalística, clara e acessível a professores.
+Escreva em português do Brasil, linguagem jornalística, clara, acessível e atraente para professores,
+estudantes e usuários de redes sociais (sem jargão; quando usar um termo técnico, explique-o).
 **Não reproduza a notícia inteira:** cada notícia tem só três partes:
 
 - **Manchete** (`titulo`): uma frase curta e informativa.
@@ -50,7 +73,7 @@ Limite: **no máximo 2 páginas (laudas)**. O gerador recusa resumos com mais de
 reduz a fonte automaticamente e falha se passar de 2 páginas; nesse caso, encurte os
 resumos ou retire as notícias menos importantes.
 
-## 3. Gerar o PDF
+## 4. Gerar o PDF
 
 1. Salve a edição em `UltimasNoticIAs/edicoes/AAAA-MM-DD.json`, seguindo o formato de uma
    edição anterior (ex.: `edicoes/2026-12-04.json`). O campo `edicao` é o número da edição
@@ -65,13 +88,13 @@ resumos ou retire as notícias menos importantes.
 3. Confira visualmente a primeira página (por exemplo com `pdftoppm -r 60 -png`) e corrija
    problemas de diagramação.
 
-## 4. Salvar no GitHub
+## 5. Salvar no GitHub
 
 Faça commit do JSON e do PDF (e de eventuais remoções da limpeza) com a mensagem
 `Últimas NotícIAs — edição de DD/MM/AAAA` e envie (push) para o ramo
 `claude/modest-mendel-dacgsq`, que é o ramo padrão do repositório.
 
-## 5. Enviar para clickmarcia@gmail.com (via Google Drive)
+## 6. Enviar para clickmarcia@gmail.com (via Google Drive)
 
 1. Envie o PDF para a pasta **UltimasNoticIAs** do Google Drive
    (id `1-dv4KKI_OZDEnMj9LDPihjuJ43sm-Krj`) com a ferramenta `create_file` do Google Drive:
@@ -82,7 +105,7 @@ Faça commit do JSON e do PDF (e de eventuais remoções da limpeza) com a mensa
 2. Compartilhe o arquivo criado com `clickmarcia@gmail.com` como leitor (`share_file`,
    `role` = `reader`). O Google envia um e-mail para esse endereço com o link do jornal.
 
-## 6. Resumo final
+## 7. Resumo final
 
 Termine com: o link do PDF no Google Drive, as 3–5 principais manchetes e, se houver, o
 aviso de limpeza da pasta. Esse resumo também chega por e-mail ao final da tarefa.
