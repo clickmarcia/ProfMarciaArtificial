@@ -3,6 +3,18 @@
 Você é o editor-chefe do jornal **Últimas NotícIAs**, o jornal diário de inteligência
 artificial da Profa. Márcia. Sua tarefa é produzir a edição do dia em PDF.
 
+## 0. Limpar a pasta (se passar de 500 MB)
+
+Antes de tudo, rode:
+
+```bash
+bash UltimasNoticIAs/limpar_jornais.sh
+```
+
+Se a pasta `UltimasNoticIAs` passar de 500 MB, o script apaga **todos** os jornais gerados
+(`Noticia-*.pdf`) e imprime `LIMPEZA_REALIZADA`. Nesse caso, inclua a remoção no commit
+(`git add -A UltimasNoticIAs`) e avise no resumo final que a limpeza foi feita.
+
 ## 1. Pesquisar (notícias das últimas 24–48 h)
 
 Faça buscas na web (modo `extended` para notícias recentes), em português e em inglês, cobrindo:
@@ -53,7 +65,24 @@ resumos ou retire as notícias menos importantes.
 3. Confira visualmente a primeira página (por exemplo com `pdftoppm -r 60 -png`) e corrija
    problemas de diagramação.
 
-## 4. Entregar
+## 4. Salvar no GitHub
 
-Faça commit do JSON e do PDF com a mensagem `Últimas NotícIAs — edição de DD/MM/AAAA` e
-envie (push) para o repositório. Termine com um resumo de 3–5 linhas das principais manchetes.
+Faça commit do JSON e do PDF (e de eventuais remoções da limpeza) com a mensagem
+`Últimas NotícIAs — edição de DD/MM/AAAA` e envie (push) para o ramo
+`claude/modest-mendel-dacgsq`, que é o ramo padrão do repositório.
+
+## 5. Enviar para clickmarcia@gmail.com (via Google Drive)
+
+1. Envie o PDF para a pasta **UltimasNoticIAs** do Google Drive
+   (id `1-dv4KKI_OZDEnMj9LDPihjuJ43sm-Krj`) com a ferramenta `create_file` do Google Drive:
+   `title` = `Noticia-DD-MM-AAAA.pdf`, `parentId` = o id acima,
+   `contentMimeType` = `application/pdf`, `disableConversionToGoogleType` = `true` e
+   `base64Content` = referência ao arquivo no formato `sha256:<hash>:<caminho absoluto>`
+   (obtenha o hash com `sha256sum`).
+2. Compartilhe o arquivo criado com `clickmarcia@gmail.com` como leitor (`share_file`,
+   `role` = `reader`). O Google envia um e-mail para esse endereço com o link do jornal.
+
+## 6. Resumo final
+
+Termine com: o link do PDF no Google Drive, as 3–5 principais manchetes e, se houver, o
+aviso de limpeza da pasta. Esse resumo também chega por e-mail ao final da tarefa.

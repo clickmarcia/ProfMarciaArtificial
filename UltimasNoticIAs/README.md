@@ -10,6 +10,7 @@ produzido por um agente de IA e diagramado em PDF (no máximo 2 páginas). Cada 
 | `edicoes/AAAA-MM-DD.json` | Conteúdo (texto e fontes) de cada edição |
 | `gerar_jornal.js` | Diagrama o JSON e gera o PDF |
 | `AGENTE.md` | Instruções que o agente segue para montar a edição |
+| `limpar_jornais.sh` | Apaga os PDFs se a pasta passar de 500 MB |
 
 ## Como gerar uma edição
 
