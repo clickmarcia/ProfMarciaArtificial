@@ -1,7 +1,7 @@
 # Últimas NotícIAs
 
 Jornal diário com as principais notícias de inteligência artificial no Brasil e no mundo,
-produzido por um agente de IA e diagramado em PDF (no máximo 2 páginas). Cada notícia traz manchete, resumo de até
+produzido pelo agente de IA **NoticIAs** e diagramado em PDF (no máximo 2 páginas). Cada notícia traz manchete, resumo de até
 150 palavras e o link da matéria original.
 
 | Arquivo | Para que serve |
@@ -9,12 +9,12 @@ produzido por um agente de IA e diagramado em PDF (no máximo 2 páginas). Cada 
 | `Noticia-DD-MM-AAAA.pdf` | O jornal de cada dia |
 | `edicoes/AAAA-MM-DD.json` | Conteúdo (texto e fontes) de cada edição |
 | `gerar_jornal.js` | Diagrama o JSON e gera o PDF |
-| `AGENTE.md` | Instruções que o agente segue para montar a edição |
+| `AGENTE.md` | Instruções que o agente NoticIAs segue para montar a edição |
 | `limpar_jornais.sh` | Apaga os PDFs se a pasta passar de 500 MB |
 
 ## Como gerar uma edição
 
-- **No Claude Code:** peça "use o agente ultimas-noticias para fazer o jornal de hoje".
+- **No Claude Code:** peça "use o agente NoticIAs (noticias) para fazer o jornal de hoje".
 - **Manualmente, a partir de um JSON pronto:**
 
   ```bash
