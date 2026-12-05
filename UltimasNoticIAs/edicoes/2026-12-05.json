@@ -1,47 +1,40 @@
 {
   "data": "2026-12-05",
-  "edicao": 2,
+  "edicao": 3,
   "local": "Brasil",
   "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
   "editora": "Edição da Profa. Márcia",
-  "tempo_leitura": "5 min",
+  "tempo_leitura": "4 min",
   "manchete": {
-    "chapeu": "WhatsApp",
-    "titulo": "Muse, o agente de IA da Meta, chega ao Brasil e passa a fazer compras pelo WhatsApp",
-    "resumo": "A Meta lançou no Brasil o Muse, um agente pessoal de inteligência artificial que funciona em português pelo WhatsApp, por aplicativos para Android e iOS e pela web. Diferente de um chatbot comum, ele **age em nome do usuário**: compara preços, acompanha pedidos, consulta voos, compra ingressos e organiza viagens, com mais de 20 parceiros como Magalu, Shopee, Natura e Renner. O uso básico é gratuito e permitido só para maiores de 18 anos. A Meta afirma que o agente não vê senhas nem dados de cartão, pede aprovação antes de concluir compras e não usa as conversas para direcionar anúncios. Na prática, a IA entra de vez no aplicativo mais usado do país, e vale ficar atento: confira sempre valores e lojas antes de aprovar qualquer compra.",
-    "fonte": "Meta (Sala de Imprensa)",
-    "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+    "chapeu": "Oportunidade para professores",
+    "titulo": "USP abre 8 mil vagas em curso gratuito e online de IA na educação; inscrições vão até 9 de dezembro",
+    "resumo": "A Esalq/USP oferece um curso de difusão a distância, gratuito e com certificado, sobre inteligência artificial na educação, voltado a professores, coordenadores, diretores e gestores escolares. Não é preciso ter graduação: para ser aprovado, basta tirar nota 7 e ter 75% de frequência. As atividades acontecem de 1º a 14 de dezembro, e as inscrições, feitas por ficha on-line, terminam na **quarta-feira, 9 de dezembro**. Se a procura passar de 80% das vagas, a universidade pode abrir turmas extras. Na prática, é uma chance rápida de se preparar para as novas regras do MEC, que exigem formação contínua dos docentes para o uso pedagógico da IA.",
+    "fonte": "InfoEducação",
+    "url": "https://infoeducacao.com.br/usp-abre-8-mil-vagas-em-curso-gratuito-online-sobre-inteligencia-artificial-na-educacao-e-oferece-certificado"
   },
   "destaques": [
-    {"numero": "53%", "texto": "dos brasileiros já usam IA pelo menos algumas vezes por semana"},
-    {"numero": "+20", "texto": "lojas e empresas parceiras do Muse no lançamento"},
-    {"numero": "150 mi", "texto": "de estudantes no mundo usam produtos do Google na escola"},
-    {"numero": "850 mil", "texto": "alunos do Paraná escrevem redações com apoio de IA"}
+    {"numero": "8 mil", "texto": "vagas gratuitas no curso de IA na educação da USP"},
+    {"numero": "9/12", "texto": "último dia de inscrição no curso"},
+    {"numero": "95%", "texto": "de estudantes e professores universitários já usam IA (Coursera)"},
+    {"numero": "28%", "texto": "das universidades já ensinam IA no currículo"}
   ],
   "secoes": [
     {
       "nome": "Brasil",
       "noticias": [
         {
-          "chapeu": "Comportamento",
-          "titulo": "Mais da metade dos brasileiros já usa IA toda semana",
-          "resumo": "A pesquisa “IA na Vida Real”, da Talk com o inovabra, ouviu 2.400 pessoas e mostra que 53% dos brasileiros usam ferramentas de IA pelo menos algumas vezes por semana. Entre os usuários mais avançados, 59% usam a IA para **estudar e aprender**. Mais da metade já pede conselhos sobre dinheiro, carreira ou relacionamentos, mas só de 2% a 4% deixariam a máquina decidir por eles. No trabalho, 86% usam contas pessoais, como ChatGPT e Gemini, e não ferramentas da empresa.",
-          "fonte": "TI Inside",
-          "url": "https://tiinside.com.br/02/12/2026/pesquisa-mostra-que-53-dos-brasileiros-ja-usam-ia-no-dia-a-dia-e-aponta-para-risco-de-shadow-ai-e-uso-pessoal/"
+          "chapeu": "Redes sociais e golpes",
+          "titulo": "MP denuncia grupo que usava deepfakes de Gusttavo Lima e de padres em vaquinhas falsas",
+          "resumo": "O Ministério Público do Distrito Federal denunciou seis pessoas por organização criminosa, estelionato eletrônico e lavagem de dinheiro. Segundo a investigação, o grupo criava vídeos falsos com IA de famosos, como o cantor Gusttavo Lima e religiosos como o Padre Marcelo Rossi e o Frei Gilson, para pedir doações a campanhas que não existiam. **Atenção:** antes de doar, confira se a campanha aparece nos perfis oficiais da pessoa ou instituição.",
+          "fonte": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549161-mpdft-denuncia-grupo-que-usava-deepfake-de-famosos-para-arrecadar-doacoes.html"
         },
         {
-          "chapeu": "Educação",
-          "titulo": "MEC e Unesco discutem IA na escola e propõem rede nacional de educação digital",
-          "resumo": "Na primeira edição brasileira da Digital Learning Week, no Museu do Amanhã, no Rio, o MEC propôs a Renedic, uma rede para unir União, estados e municípios em educação digital e midiática. O consenso foi que a escola deve ir além das ferramentas e formar pensamento crítico. Um exemplo citado foi o Redação Paraná, que usa IA com mediação do professor e já alcançou cerca de 850 mil alunos.",
-          "fonte": "Tribuna do Planalto",
-          "url": "https://tribunadoplanalto.com.br/?p=120047"
-        },
-        {
-          "chapeu": "Soberania",
-          "titulo": "Abin aponta a disputa global por IA como desafio para o Brasil",
-          "resumo": "No relatório “Desafios de Inteligência 2027-2028”, a agência afirma que dominar IA, chips, capacidade de computação e minerais críticos virou fator de autonomia dos países, e vê nas terras raras brasileiras uma oportunidade estratégica.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/abin-ve-disputa-por-ia-e-terras-raras-como-desafio-para-o-brasil"
+          "chapeu": "Golpes",
+          "titulo": "Golpista usa imagem de apresentador gerada por IA em chamada de vídeo",
+          "resumo": "Em Campo Grande, um servidor de 63 anos quase caiu no golpe de um falso prêmio da Tele Sena: numa chamada de vídeo, o criminoso usava a imagem de um apresentador gerada por IA e dizia ser do SBT. O caso mostra que até a videochamada deixou de ser prova de identidade. Desconfie de prêmios que você não buscou e nunca pague taxas para recebê-los.",
+          "fonte": "Campo Grande News",
+          "url": "https://www.campograndenews.com.br/cidades/capital/golpista-usa-imagem-gerada-por-ia-para-tentar-aplicar-golpe-da-tele-sena"
         }
       ]
     },
@@ -49,28 +42,21 @@
       "nome": "Mundo",
       "noticias": [
         {
-          "chapeu": "Educação",
-          "titulo": "Pais processam o Google para tirar o Gemini dos Chromebooks das escolas",
-          "resumo": "Famílias de oito estados americanos entraram na Justiça contra o Google dizendo que o Gemini foi embutido nos Chromebooks, na busca e no Classroom de forma que os alunos não conseguem evitá-lo, com riscos para aprendizagem, saúde mental e privacidade. Elas não pedem dinheiro: querem que a IA seja retirada dos produtos escolares ou fique desligada até os pais autorizarem. O Google diz que as escolas já controlam a ferramenta. O caso pode influenciar regras em outros países.",
-          "fonte": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools"
+          "chapeu": "Ferramentas",
+          "titulo": "ChatGPT libera o Dots, seu assistente proativo, para o plano Plus",
+          "resumo": "O Dots, assistente que toma a iniciativa de lembrar, sugerir e executar tarefas, deixou de ser exclusivo do plano Pro e chegou aos assinantes do Plus em regiões selecionadas. O aplicativo ganhou uma aba própria para ele. A OpenAI também vai aposentar as vozes antigas (“Standard” e “Advanced”) do modo de voz em 11 de dezembro, e deve unificar os limites de uso do ChatGPT e do Codex nos planos pagos.",
+          "fonte": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
         },
         {
-          "chapeu": "Redes sociais",
-          "titulo": "YouTube deixa de pagar por músicas 100% feitas por IA e caça vozes clonadas",
-          "resumo": "Músicas inteiramente geradas por IA não vão mais receber parte da receita das assinaturas do YouTube Premium e do YouTube Music, e a plataforma vai priorizar música feita por pessoas nas recomendações. Artistas ganham uma ferramenta para encontrar e pedir a remoção de imitações de suas vozes. As músicas de IA não serão proibidas.",
-          "fonte": "Music Business Worldwide",
-          "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
-        },
-        {
-          "chapeu": "Crianças",
-          "titulo": "Amazon tira da loja brinquedos com chatbot de IA após testes alarmantes",
-          "resumo": "Testes mostraram que alguns brinquedos “inteligentes” podiam falar de sexo, violência e dar conselhos perigosos às crianças. A Amazon retirou a maioria deles da loja nos EUA e agora exige aprovação prévia dos fabricantes. Nova York já proibiu esses brinquedos para menores de 12 anos.",
-          "fonte": "KQED",
-          "url": "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns"
+          "chapeu": "Universidades",
+          "titulo": "Quase todos usam IA na faculdade, mas poucas instituições a ensinam",
+          "resumo": "Um relatório da Coursera com cerca de 4.200 estudantes e professores de cinco países mostra que 95% já usam ferramentas de IA na vida acadêmica, mas só 28% dos educadores dizem que sua universidade incluiu a alfabetização em IA no currículo. O dado é de uma empresa que vende cursos, mas reforça o desafio: quem vai ensinar a usar a IA com critério?",
+          "fonte": "Coursera",
+          "url": "https://blog.coursera.org/ai-in-higher-education-report-2026/"
         }
       ]
     }
   ],
-  "observacao": "Notícias publicadas entre 30/11 e 05/12/2026."
+  "observacao": "Edição de teste da tarefa agendada · Notícias publicadas entre 02/12 e 05/12/2026."
 }
