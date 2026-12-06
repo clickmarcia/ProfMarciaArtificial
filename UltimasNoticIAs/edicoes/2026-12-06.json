@@ -1,0 +1,62 @@
+{
+  "data": "2026-12-06",
+  "edicao": 4,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Educação",
+    "titulo": "IA já está nas escolas, mas só 22% delas têm regras para o seu uso",
+    "resumo": "Segundo a pesquisa TIC Educação 2025, do Cetic.br, 53% dos gestores escolares já usam inteligência artificial na administração do dia a dia e 37% das escolas permitem que alunos usem IA em atividades. Mas apenas 22% das instituições têm algum guia ou diretriz formal sobre o tema: 19% nas escolas municipais e 25% nas estaduais e particulares. Na prática, **a maioria dos professores está decidindo sozinha** o que pode e o que não pode. Com as novas regras do MEC, que dão cerca de 12 meses para as escolas se adaptarem, criar uma política clara de uso da IA vira tarefa urgente para cada rede e cada escola.",
+    "fonte": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/educacao/escolas-usam-ia-na-gestao-e-nas-salas-de-aula-mas-faltam-regras-formais/"
+  },
+  "destaques": [
+    {"numero": "22%", "texto": "das escolas têm diretriz formal sobre uso de IA"},
+    {"numero": "53%", "texto": "dos gestores escolares já usam IA na administração"},
+    {"numero": "1970", "texto": "década em que surgiu o problema resolvido por uma IA da OpenAI"},
+    {"numero": "2 a 1", "texto": "placar do tribunal que reabriu processo de jornais contra a OpenAI"}
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil",
+      "noticias": [
+        {
+          "chapeu": "Redes sociais",
+          "titulo": "Agente de IA da Meta mostra quem não segue você de volta no Instagram",
+          "resumo": "Uma das funções do Muse, o agente de IA da Meta lançado no Brasil nesta semana, virou assunto nas redes: conectado ao Instagram, ele lista quem você segue mas não segue de volta, algo que antes só aplicativos de terceiros faziam. **Cuidado:** use a função pelo próprio app oficial e desconfie de aplicativos que pedem sua senha do Instagram prometendo o mesmo recurso, um golpe comum para roubar contas.",
+          "fonte": "D24AM",
+          "url": "https://d24am.com/tecnologia/ia-da-meta-mostra-quem-nao-segue-de-volta-no-instagram-veja-como-usar/"
+        },
+        {
+          "chapeu": "Segurança digital",
+          "titulo": "IA acelera ciberataques no mundo, e Banco Central encontra falhas em bancos",
+          "resumo": "O Banco Central identificou falhas de segurança em instituições financeiras do país, em pontos como controle de acessos, empresas terceirizadas e APIs. O alerta chega num momento em que autoridades de vários países dizem que a IA está tornando os ataques mais rápidos. Para o cliente, vale reforçar o básico: autenticação em dois fatores, senhas diferentes e desconfiança de contatos urgentes pedindo dados.",
+          "fonte": "TV SIM Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/05/ia-acelera-ciberataques-mundo-bc-falhas-bancos-brasil"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Ciência",
+          "titulo": "IA da OpenAI resolve problema dos anos 1970 sem que ninguém percebesse",
+          "resumo": "Um modelo ainda não lançado da OpenAI escreveu um artigo sobre multiplicação de matrizes. Ao lê-lo, os pesquisadores Or Zamir (Universidade de Tel Aviv) e Ryan Williams (MIT) notaram que, no meio da prova, a IA demonstrou um resultado sobre circuitos lógicos que estava em aberto desde a década de 1970. Essa parte ainda precisa ser verificada de forma independente, mas o caso mostra a IA começando a produzir matemática nova.",
+          "fonte": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/"
+        },
+        {
+          "chapeu": "Direitos autorais",
+          "titulo": "Justiça dos EUA reabre processo de sites de notícias contra a OpenAI",
+          "resumo": "Por 2 votos a 1, um tribunal federal de apelação permitiu que os sites Raw Story e AlterNet sigam processando a OpenAI. Eles acusam a empresa de apagar o nome dos autores e os títulos de reportagens antes de usá-las para treinar o ChatGPT. A decisão não julga o mérito, mas reforça o debate sobre quem é dono do conteúdo usado para treinar as IAs, tema que interessa a jornalistas, professores e criadores de conteúdo.",
+          "fonte": "Law.com",
+          "url": "https://law.com/nationallawjournal/2026/12/04/2nd-circuit-revives-news-outlets-copyright-info-removal-suit-against-openai"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 03/12 e 06/12/2026."
+}
