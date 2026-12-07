@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-07",
+  "edicao": 5,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Segurança digital",
+    "titulo": "IA encontra brechas na criptografia que protege a internet, e big techs pedem atualização urgente",
+    "resumo": "Testes de empresas de IA, como OpenAI e Anthropic, encontraram fragilidades em parte da matemática usada para proteger dados na internet, como senhas, compras on-line e mensagens. A agência de segurança dos EUA (NSA) recomendou acelerar a troca para a chamada criptografia pós-quântica, e Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle assinaram um apelo conjunto pela atualização. A Anthropic e especialistas afirmam que **não há risco imediato** para os sistemas usados hoje, e o governo britânico também descartou ameaça iminente. Na prática, o usuário comum não precisa fazer nada agora além de manter celular, navegador e aplicativos sempre atualizados, porque é por essas atualizações que as novas proteções vão chegar.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+  },
+  "destaques": [
+    {"numero": "8", "texto": "big techs assinaram o apelo por nova criptografia"},
+    {"numero": "13 a 17", "texto": "anos: idade de quem pode desligar o algoritmo do Instagram nos EUA"},
+    {"numero": "12 meses", "texto": "para escolas e universidades revisarem regras de IA e avaliação"}
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil",
+      "noticias": [
+        {
+          "chapeu": "Educação",
+          "titulo": "Detector de IA não pode ser prova para punir aluno, e avaliação terá de mudar",
+          "resumo": "As diretrizes nacionais de IA na educação exigem que escolas e universidades revejam, em até 12 meses, suas regras de ensino e avaliação, e algumas restrições para crianças já valem. Um ponto pouco comentado afeta diretamente os professores: decisões disciplinares não podem se basear só em detectores de texto feito por IA, que erram e não provam autoria. As universidades também terão de criar políticas próprias para ensino, pesquisa e gestão. Na prática, **trabalhos e provas precisarão valorizar processo, autoria e argumentação**, e não só o texto final entregue.",
+          "fonte": "O Tempo",
+          "url": "https://www.otempo.com.br/educacao/2026/12/7/uso-de-ia-na-educacao-exigira-mudancas-no-ensino-e-na-avaliacao"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Redes sociais",
+          "titulo": "Adolescentes dos EUA ganham o direito de desligar o algoritmo do Instagram",
+          "resumo": "Jovens de 13 a 17 anos com conta de adolescente podem trocar as recomendações automáticas por um feed só com quem eles seguem, em ordem cronológica, no Início e no Reels. Os pais que supervisionam a conta podem deixar essa opção como padrão. A mudança faz parte de um acordo da Meta com procuradores de 52 estados americanos e ainda não chegou ao Brasil.",
+          "fonte": "Engadget",
+          "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/"
+        },
+        {
+          "chapeu": "Política da IA",
+          "titulo": "Chefe da Anthropic apoia pausa global na IA, mas só se a China aderir",
+          "resumo": "Dario Amodei, CEO da criadora do Claude, disse que nem a empresa nem a indústria americana devem parar sozinhas, mas que uma pausa global e verificável, com a China, valeria a pena. Ele admite que as chances são muito pequenas e defende, como alternativa, controle de exportação de chips, mais segurança nos laboratórios e regras mais firmes para a IA de fronteira.",
+          "fonte": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 03/12 e 07/12/2026."
+}
