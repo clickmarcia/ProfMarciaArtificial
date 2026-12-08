@@ -1,0 +1,61 @@
+{
+  "data": "2026-12-08",
+  "edicao": 6,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "União Europeia acusa a Meta de não barrar anúncios golpistas com deepfakes no Facebook e no Instagram",
+    "resumo": "A Comissão Europeia concluiu, de forma preliminar, que a Meta violou a Lei de Serviços Digitais ao não proteger os usuários de anúncios fraudulentos. Segundo o órgão, a empresa não investigou direito táticas repetidas dos golpistas, como vídeos feitos com IA que imitam pessoas famosas (deepfakes), não criou mecanismos para identificar contas falsas que publicam anúncios em massa e não ofereceu ferramentas adequadas para denúncias. A Meta ainda pode se defender, e a decisão final pode resultar em multa. Para o usuário brasileiro, o recado vale do mesmo jeito: **anúncio com famoso prometendo dinheiro fácil, prêmio ou produto milagroso é quase sempre golpe**, e vale denunciá-lo na própria plataforma.",
+    "fonte": "LeiaJá",
+    "url": "https://www.leiaja.com/tecnologia/2026/12/07/ue-aponta-falha-preliminar-da-meta-em-barrar-anuncios-fraudulentos-no-facebook-e-instagram"
+  },
+  "destaques": [
+    {"numero": "36 mil", "texto": "páginas falsas de lojas de aplicativos criadas pela operação FameBait"},
+    {"numero": "3.180", "texto": "brasileiros ouvidos na pesquisa da Fundação Itaú sobre IA"},
+    {"numero": "335", "texto": "escolas baianas em projeto de jornalismo escolar com tecnologia"}
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil",
+      "noticias": [
+        {
+          "chapeu": "Privacidade",
+          "titulo": "Privacidade é a maior preocupação dos brasileiros com a IA, mostra pesquisa",
+          "resumo": "A nova edição da pesquisa “Consumo e Uso de Inteligência Artificial no Brasil”, do Observatório Fundação Itaú com apoio do Datafolha, ouviu 3.180 pessoas em outubro. O medo mais citado é a coleta de dados pessoais sem controle, e cresceu, em relação ao ano passado, a preocupação com o uso desses dados para fins maliciosos. Na prática, vale revisar o que você compartilha com assistentes de IA: evite enviar documentos, fotos de terceiros e dados de alunos.",
+          "fonte": "Acessa.com / Agência Brasil",
+          "url": "https://www.acessa.com/educacao/2026/12/345366-ia-riscos-ligados-a-privacidade-lideram-preocupacoes-de-brasileiros.html"
+        },
+        {
+          "chapeu": "Educação",
+          "titulo": "Escolas públicas do Pará, da Bahia e do Piauí levam IA para projetos pedagógicos",
+          "resumo": "Redes estaduais estão criando estratégias para incorporar tecnologias digitais e inteligência artificial às aulas. Na Bahia, um projeto de jornalismo escolar já está em 335 escolas de 229 municípios. As iniciativas mostram que a IA pode entrar na escola por projetos com mediação do professor, como pedem as novas diretrizes nacionais.",
+          "fonte": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/brasil/educacao/2026/12/1061764-para-bahia-e-piaui-levam-tecnologia-e-ia-as-escolas-publicas.html"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Golpes",
+          "titulo": "Golpe cria 36 mil páginas falsas de lojas de aplicativos com depoimentos de famosos feitos por IA",
+          "resumo": "A operação, batizada de FameBait, começa com anúncios nas redes sociais usando celebridades e atletas com depoimentos fabricados por IA. As vítimas são levadas a páginas que imitam a Google Play e a App Store e acabam baixando apps de apostas ilegais. **Dica:** instale aplicativos só abrindo a loja oficial diretamente no celular, nunca por links de anúncios.",
+          "fonte": "BPMoney",
+          "url": "https://bpmoney.com.br/inovacao/tecnologia/golpe-famebait-36-mil-paginas-falsas-google-play-app-store/"
+        },
+        {
+          "chapeu": "Segurança nas escolas",
+          "titulo": "OpenAI diz à Justiça que autora de ataque a escola no Canadá também usou o Grok e outros chatbots",
+          "resumo": "Processada sob a acusação de não ter alertado autoridades sobre conversas da atiradora no ChatGPT, a OpenAI afirmou em documento judicial que a jovem também usou o Grok e outros chatbots. O caso alimenta o debate sobre a responsabilidade das empresas de IA quando usuários, especialmente adolescentes, demonstram intenção de causar danos.",
+          "fonte": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 02/12 e 08/12/2026."
+}
