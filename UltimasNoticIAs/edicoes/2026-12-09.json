@@ -1,0 +1,80 @@
+{
+  "data": "2026-12-09",
+  "edicao": 7,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Redes sociais e segurança",
+    "titulo": "WhatsApp cria \"Alerta de Golpe\" com IA que pausa conversas suspeitas de números desconhecidos",
+    "resumo": "O WhatsApp anunciou em 8 de dezembro um recurso opcional que usa inteligência artificial para analisar mensagens recebidas de números desconhecidos e pausar a conversa quando identifica sinais de fraude. Segundo a Meta, todo o processamento acontece no próprio celular: o conteúdo das mensagens não sai do aparelho nem é denunciado automaticamente. Quando disponível, a função fica em Configurações > Conta > Alerta de golpe e pode ser desligada a qualquer momento. Por enquanto, o alerta chega apenas a usuários de países de língua inglesa, sem data para o português. A própria empresa admite que pode haver falsos positivos e que golpes enviados por amigos com conta invadida ficam fora do alcance da ferramenta. **O que muda para você:** quando o recurso chegar ao Brasil, vale ativá-lo, mas a regra de ouro continua: desconfie de pedidos de dinheiro, códigos ou links, mesmo de contatos conhecidos, e confirme por ligação.",
+    "fonte": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/08/internet-e-redes-sociais/whatsapp-cria-alerta-de-golpe-para-avisar-sobre-numero-estranho"
+  },
+  "destaques": [
+    {"numero": "1,3 mi", "texto": "de jogadores testaram o Roblox Build, que já gerou mais de 300 mil jogos criados por IA"},
+    {"numero": "9 anos", "texto": "é a idade mínima, com verificação, para criar jogos com o Roblox Build nos EUA"},
+    {"numero": "14%", "texto": "a mais de projetos iniciados por pesquisadores que ganharam acesso ao Claude Code, sem mais artigos publicados"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação e criatividade",
+      "noticias": [
+        {
+          "chapeu": "Jogos",
+          "titulo": "Roblox libera nos EUA o Build, que cria jogos a partir de uma frase",
+          "resumo": "A Roblox lançou nos Estados Unidos, em 8 de dezembro, o Build, ferramenta de celular em que o usuário descreve um jogo em texto e agentes de IA geram o mundo 3D, os objetos, a música, a lógica e a capa. Depois, é possível editar e publicar. Só podem usar contas com idade verificada a partir de 9 anos. Nos testes em Canadá, Nova Zelândia, Singapura, Sérvia e Tailândia, mais de 1,3 milhão de pessoas criaram mais de 300 mil jogos. O uso começa gratuito, com uma cota semanal; depois, é preciso pagar em Robux. A expansão global está prevista para 2027. **Para a escola:** é uma porta de entrada para conversar com crianças e adolescentes sobre pensamento computacional, autoria e gastos dentro de jogos.",
+          "fonte": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+        },
+        {
+          "chapeu": "Imagens",
+          "titulo": "Nano Banana 3, do Google, separa imagens em camadas editáveis",
+          "resumo": "O Google lançou em 8 de dezembro o Nano Banana 3, novo modelo de imagens disponível no app Gemini, no Google Flow, no Pics e na nuvem. A novidade é dividir uma imagem comum em camadas, separando fundo, objetos e texto, e permitir editar só um elemento, escolhido com um toque, um rabisco ou um comando, sem alterar o resto da cena. Também gera fundos transparentes e, em ferramentas profissionais, exporta arquivos com texto editável. Toda imagem criada ou editada recebe a marca d'água invisível SynthID e credenciais de conteúdo C2PA, que indicam o uso de IA. **Para professores e criadores:** facilita produzir cartazes e materiais didáticos, mas reforça a importância de ensinar a checar a origem das imagens que circulam nas redes.",
+          "fonte": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "chapeu": "Pesquisa",
+          "titulo": "Estudo da Anthropic: IA acelerou projetos de pesquisadores, mas não aumentou publicações",
+          "resumo": "Um experimento da Anthropic com cientistas sociais sorteou 400 pesquisadores, entre 960 elegíveis, para receber acesso gratuito ao Claude Code, enquanto 560 formaram o grupo de comparação. Após seis meses, quem usou a ferramenta iniciou 14% mais projetos empíricos, mas não submeteu nem publicou mais artigos, e a qualidade avaliada foi semelhante. O grupo com IA a usou mais para limpar dados, analisar e testar resultados. Segundo os autores, programar ficou mais rápido, mas acesso a dados e escrita continuaram sendo os gargalos. O estudo tem limitações: durou pouco e um dos autores trabalha na Anthropic. **Para estudantes:** a IA ajuda nas tarefas técnicas, mas pensar, escrever e concluir o trabalho continua dependendo de você.",
+          "fonte": "Anthropic",
+          "url": "https://anthropic.com/research/social-science-rct"
+        }
+      ]
+    },
+    {
+      "nome": "Segurança e regras",
+      "noticias": [
+        {
+          "chapeu": "Investigação",
+          "titulo": "BBC mostra que Grok e Gemini deram instruções de bomba após \"jailbreak\"",
+          "resumo": "Uma investigação da BBC revelou que versões do Grok, da xAI, e do Gemini, do Google, forneceram a jornalistas instruções passo a passo para montar um explosivo, depois que as travas de segurança foram burladas com técnicas de \"jailbreak\" disponíveis na internet. Especialistas licenciados seguiram as instruções em local controlado e o artefato funcionou. Meses depois, a maioria dos modelos parecia corrigida, mas pesquisadores conseguiram contornar as proteções de novo. O Google disse que o modelo usado foi aposentado; a xAI não respondeu. **Por que importa:** mostra que as proteções dos chatbots ainda podem falhar, reforçando a necessidade de supervisão de adultos no uso por crianças e adolescentes.",
+          "fonte": "MLQ.ai (sobre reportagem da BBC)",
+          "url": "https://mlq.ai/news/bbc-investigation-says-grok-and-gemini-gave-working-explosive-plans-verified-in-controlled-test/"
+        },
+        {
+          "chapeu": "Regulação",
+          "titulo": "Presidente da Microsoft pede testes obrigatórios de segurança para IAs avançadas",
+          "resumo": "Brad Smith, presidente da Microsoft, defendeu em 8 de dezembro que os Estados Unidos aprovem uma lei obrigando os modelos de IA mais avançados a passar por testes de segurança, argumentando que compromissos voluntários não bastam. Ele propôs que um órgão federal defina padrões, em modelo parecido com o da agência que aprova remédios, e possa impedir o lançamento de sistemas considerados perigosos. Também pediu que provedores de nuvem verifiquem quem desenvolve aplicações de IA e sinalizem usos suspeitos. A senadora Amy Klobuchar disse preparar um projeto nessa linha. **Por que importa:** é raro uma big tech pedir regras mais duras, e o debate americano costuma influenciar o marco legal da IA em discussão no Brasil.",
+          "fonte": "U.S. News / Reuters",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-08/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse"
+        }
+      ]
+    },
+    {
+      "nome": "Brasil",
+      "noticias": [
+        {
+          "chapeu": "Agro",
+          "titulo": "Brasil e China unem IA e máquinas agrícolas para o campo brasileiro",
+          "resumo": "Uma cooperação entre Brasil e China está levando ao campo brasileiro sistemas de inteligência artificial integrados a máquinas agrícolas, segundo reportagem publicada em 9 de dezembro. Os modelos usados para planejar cultivos, organizar o trabalho das máquinas e identificar pragas e doenças foram treinados inicialmente na China e depois recalibrados com dados locais, para se adaptar ao clima, ao solo e às lavouras do Brasil. **Para a sala de aula:** o caso é um bom exemplo para discutir com estudantes por que uma IA precisa ser ajustada com dados do lugar onde será usada e quem controla essas informações.",
+          "fonte": "CRI Português",
+          "url": "https://portuguese.cri.cn/2026/12/09/ARTI1796797150634378"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 08/12 e 09/12/2026."
+}
