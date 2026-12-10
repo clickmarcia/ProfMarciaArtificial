@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-10",
+  "edicao": 8,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Educação",
+    "titulo": "Comissão do Senado aprova incluir inteligência artificial na educação digital das escolas",
+    "resumo": "A Comissão de Ciência e Tecnologia (CCT) do Senado aprovou em 9 de dezembro o Projeto de Lei 731/2025, que coloca a inteligência artificial entre os temas da educação digital na educação básica. O texto original, do então senador Mecias de Jesus, criava uma disciplina específica de IA no ensino fundamental e médio. O relator, senador Jorge Seif (PL-SC), preferiu incluir o tema na educação digital, ao lado de computação, programação e robótica, para que seja trabalhado de forma transversal entre as matérias. O projeto também prevê incentivo do poder público ao uso crítico da IA pelos estudantes das escolas públicas. Agora, segue para a Comissão de Educação e, se aprovado, para a Câmara dos Deputados. **O que muda para você:** ainda nada, mas a proposta indica que o letramento em IA deve virar conteúdo de todas as áreas, não tarefa só do professor de tecnologia.",
+    "fonte": "Rádio Senado",
+    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/09/ensino-de-inteligencia-artificial-na-educacao-basica-avanca-na-cct"
+  },
+  "destaques": [
+    {"numero": "731/2025", "texto": "é o número do projeto que leva a IA para a educação digital nas escolas"},
+    {"numero": "1 ano", "texto": "de moratória da IA voltada a alunos é o que pede o maior sindicato de professores de Massachusetts"},
+    {"numero": "50 mil", "texto": "presos em \"saidinha\": número de um falso alerta policial criado com IA e desmentido pela Lupa"}
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil",
+      "noticias": [
+        {
+          "chapeu": "Checagem",
+          "titulo": "É falso o alerta da polícia sobre \"saidinha\" de 50 mil presos no fim do ano",
+          "resumo": "A agência Lupa desmentiu, em 8 de dezembro, uma imagem que circula nas redes sociais dizendo que as polícias do país teriam emitido um alerta sobre a saída temporária de 50 mil presos no fim do ano. Segundo a checagem, a imagem foi feita com inteligência artificial, e a Lupa não encontrou nenhum alerta desse tipo emitido por entidades policiais em 2026. Peças assim imitam o visual de comunicados oficiais para provocar medo e ganhar compartilhamentos. **O que muda para você:** antes de repassar um \"alerta\" no WhatsApp ou no Instagram, procure a informação no site oficial da polícia ou em uma agência de checagem. Para professores, é um ótimo exemplo para trabalhar desinformação em sala.",
+          "fonte": "Agência Lupa",
+          "url": "https://www.agencialupa.org/verificacao/2026/12/08/e-falso-que-policias-emitiram-alerta-por-saidinhas-de-fim-de-ano/"
+        }
+      ]
+    },
+    {
+      "nome": "Escolas pelo mundo",
+      "noticias": [
+        {
+          "chapeu": "Estados Unidos",
+          "titulo": "Escolas de Los Angeles bloqueiam resumos de IA do Google nos aparelhos dos alunos",
+          "resumo": "O distrito escolar de Los Angeles (LAUSD), o segundo maior dos EUA, suspendeu temporariamente os resumos de IA (AI Overviews) que aparecem nas buscas do Google nos dispositivos entregues aos estudantes, usando um filtro de outra empresa. O modo de IA do buscador já estava desativado. A medida acontece em meio a um impasse: o Google diz que não vai separar a busca das ferramentas de IA para a educação, e Chicago também negocia com a empresa. O debate é se respostas prontas atrapalham o aprendizado. O Google afirmou compartilhar o objetivo de \"ajudar os estudantes a aprender\". **Para a escola:** mostra que redes de ensino podem exigir controle sobre como a IA aparece nas ferramentas usadas pelos alunos.",
+          "fonte": "Chalkbeat",
+          "url": "https://chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech"
+        },
+        {
+          "chapeu": "Estados Unidos",
+          "titulo": "Maior sindicato de professores de Massachusetts pede moratória de IA nas escolas",
+          "resumo": "A Massachusetts Teachers Association, maior sindicato de professores do estado americano, pediu em 8 de dezembro uma moratória de um ano para ferramentas de inteligência artificial usadas diretamente pelos alunos nas escolas públicas. O argumento central é o possível impacto da IA na saúde mental e no desenvolvimento cognitivo dos estudantes. O pedido se soma a outras reações nos EUA: um sindicato de Nova York aprovou resolução por limites adequados à idade para IA e telas, e uma pesquisa em escolas de Nova York apontou o desenvolvimento cognitivo como a maior preocupação de pais e professores. **Por que importa:** o debate lembra as novas regras do MEC, que vedam o uso autônomo de IA pelas crianças menores.",
+          "fonte": "Boston.com",
+          "url": "https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Direitos autorais",
+          "titulo": "New York Times processa empresa do Grok e pede destruição dos modelos",
+          "resumo": "O jornal The New York Times processou a empresa da SpaceX que desenvolve o Grok, antiga xAI, de Elon Musk. Na ação de 41 páginas, apresentada a um tribunal federal da Califórnia, o jornal acusa a empresa de treinar o chatbot com seus textos sem autorização e de fazer o Grok reproduzir reportagens fechadas para assinantes. O Times pede indenização bilionária, a proibição da prática e a destruição dos modelos e bases de treinamento que usaram seu conteúdo. O jornal já move ações parecidas contra OpenAI, Microsoft e Perplexity. **Para estudantes e criadores:** o caso discute quem é dono do conteúdo que alimenta as IAs, e reforça a importância de citar fontes em vez de copiar respostas prontas.",
+          "fonte": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 07/12 e 09/12/2026."
+}
