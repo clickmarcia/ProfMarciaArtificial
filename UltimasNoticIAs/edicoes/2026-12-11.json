@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-11",
+  "edicao": 9,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "WhatsApp vai barrar assistentes de IA rivais a partir de 14 de dezembro, mas o Brasil fica de fora",
+    "resumo": "A Meta vai restringir, a partir de 14 de dezembro, o uso do WhatsApp por assistentes pessoais de IA de outras empresas, segundo o fundador da startup Instinct, Noah Shinn, cujo agente será retirado do aplicativo nos EUA e na maioria dos países. A exceção são Europa, Brasil e Turquia, onde órgãos reguladores agiram contra a Meta para garantir espaço a assistentes concorrentes. Um porta-voz da Meta afirmou que \"assistentes de IA de uso geral não são permitidos na API do WhatsApp Business\", sem explicar as exceções. A Instinct está levando os usuários para um aplicativo próprio, além de Telegram e Signal. **O que muda para você:** no Brasil, assistentes de outras empresas devem continuar funcionando no WhatsApp; vale saber, porém, que eles leem as mensagens que você envia a eles, então evite compartilhar dados sensíveis.",
+    "fonte": "Yahoo Tech",
+    "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-block-instinct-whatsapp-us-053900675.html"
+  },
+  "destaques": [
+    {
+      "numero": "0,33 Wh",
+      "texto": "é a energia gasta por uma pergunta típica (mediana) ao ChatGPT, segundo a OpenAI"
+    },
+    {
+      "numero": "14/12",
+      "texto": "é a data em que o WhatsApp passa a barrar assistentes de IA rivais fora de Europa, Brasil e Turquia"
+    },
+    {
+      "numero": "Março/2027",
+      "texto": "é quando universitários da Coreia do Sul começam a receber assinaturas de IA pagas pelo governo"
+    }
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil e educação",
+      "noticias": [
+        {
+          "chapeu": "Golpe nas redes",
+          "titulo": "Vídeo falso de Drauzio Varella feito com IA vende cápsulas sem registro na Anvisa",
+          "resumo": "A agência Lupa revelou em 10 de dezembro mais um golpe que usa a imagem e a voz do médico Drauzio Varella, recriadas por inteligência artificial, para vender cápsulas sem registro na Anvisa. Duas ferramentas diferentes de detecção apontaram que o vídeo foi gerado sinteticamente. Não é a primeira vez: a Lupa já havia desmentido outras propagandas falsas com o médico, e a Anvisa alerta que criminosos usam deepfakes de famosos e de profissionais de saúde para vender produtos clandestinos. O próprio Drauzio repete: se o nome dele aparecer ligado a um remédio, é golpe. **O que muda para você:** desconfie de anúncios de saúde com famosos nas redes e compre medicamentos só em farmácias regularizadas. Na escola, o caso ajuda a ensinar a checar fontes.",
+          "fonte": "Agência Lupa",
+          "url": "https://www.agencialupa.org/jornalismo/2026/12/10/golpe-usa-imagem-de-ia-de-drauzio-varella-para-vender-capsulas-sem-registro-na-anvisa/"
+        },
+        {
+          "chapeu": "Coreia do Sul",
+          "titulo": "Governo sul-coreano vai pagar assinaturas de IA para universitários",
+          "resumo": "O Ministério da Educação da Coreia do Sul anunciou em 6 de dezembro um programa que vai custear assinaturas de serviços pagos de inteligência artificial generativa para estudantes universitários, a partir do semestre que começa em março de 2027. O orçamento é de cerca de 20 bilhões de wons, dividido entre governo e universidades. As instituições formarão consórcios para negociar contratos conjuntos com as empresas de IA, o que deve baratear o custo, e as universidades com menos recursos, como pequenas faculdades privadas fora das grandes cidades, terão apoio maior. O objetivo declarado é reduzir a desigualdade de acesso, já que os recursos mais avançados costumam exigir planos pagos. **Por que importa:** o debate sobre quem paga pela IA dos estudantes também chega ao Brasil, onde muitos alunos só usam versões gratuitas.",
+          "fonte": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Meio ambiente",
+          "titulo": "OpenAI divulga quanto de energia e água cada pergunta ao ChatGPT consome",
+          "resumo": "A OpenAI publicou estimativas do consumo de energia, água e emissões do ChatGPT e do Codex, com dados de julho de 2026. Uma pergunta típica (mediana) gasta cerca de 0,33 watt-hora; a média, puxada por tarefas pesadas, é de 2,9 Wh. A água usada diretamente no data center é mínima na pergunta típica, mas, somando a água usada para gerar a eletricidade nos EUA, a média chega a cerca de 11 mililitros. Segundo a empresa, o consumo médio de energia por pergunta caiu 27% entre março e julho. Os números cobrem só cerca de um quarto da operação e não incluem o treinamento dos modelos nem a fabricação de chips. **Para a sala de aula:** é um bom gancho para discutir o custo ambiental da IA com dados, lembrando que são estimativas da própria empresa.",
+          "fonte": "Windows Report",
+          "url": "https://windowsreport.com/openai-reveals-how-much-electricity-and-water-chatgpt-uses-per-query/"
+        },
+        {
+          "chapeu": "Ferramentas",
+          "titulo": "Google lança os \"minis\", agentes de IA que trabalham como colegas no Workspace",
+          "resumo": "O Google anunciou em 9 de dezembro o agente Gemini e os \"minis\" para o Google Workspace, pacote que inclui Gmail, Docs, Drive e Agenda. Os minis são agentes especializados em uma função, um cargo ou um projeto. Há dois tipos: os pessoais, que agem em nome do usuário, e os de equipe, que funcionam como um colega virtual com conta própria, e-mail, espaço no Drive e agenda. A liberação começa em versão de testes, pelos minis de equipe, e depende da autorização do setor de TI da organização. **Para professores e escolas:** quem usa o Google no trabalho deve ver, aos poucos, agentes capazes de organizar documentos e tarefas; vale acompanhar como as redes de ensino vão regular essas funções.",
+          "fonte": "9to5Google",
+          "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 06/12 e 10/12/2026."
+}
