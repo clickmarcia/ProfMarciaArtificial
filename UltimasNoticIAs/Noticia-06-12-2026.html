@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — domingo, 6 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 4</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>domingo, 6 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 4 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Educação</div>
+      <h2><a href="https://www.cnnbrasil.com.br/educacao/escolas-usam-ia-na-gestao-e-nas-salas-de-aula-mas-faltam-regras-formais/">IA já está nas escolas, mas só 22% delas têm regras para o seu uso</a></h2>
+      <p class="resumo">Segundo a pesquisa TIC Educação 2025, do Cetic.br, 53% dos gestores escolares já usam inteligência artificial na administração do dia a dia e 37% das escolas permitem que alunos usem IA em atividades. Mas apenas 22% das instituições têm algum guia ou diretriz formal sobre o tema: 19% nas escolas municipais e 25% nas estaduais e particulares. Na prática, <strong>a maioria dos professores está decidindo sozinha</strong> o que pode e o que não pode. Com as novas regras do MEC, que dão cerca de 12 meses para as escolas se adaptarem, criar uma política clara de uso da IA vira tarefa urgente para cada rede e cada escola.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.cnnbrasil.com.br/educacao/escolas-usam-ia-na-gestao-e-nas-salas-de-aula-mas-faltam-regras-formais/">CNN Brasil</a>
+    <span class="url">https://www.cnnbrasil.com.br/educacao/escolas-usam-ia-na-gestao-e-nas-salas-de-aula-mas-faltam-regras-formais/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">22%</span>das escolas têm diretriz formal sobre uso de IA</li><li><span class="num">53%</span>dos gestores escolares já usam IA na administração</li><li><span class="num">1970</span>década em que surgiu o problema resolvido por uma IA da OpenAI</li><li><span class="num">2 a 1</span>placar do tribunal que reabriu processo de jornais contra a OpenAI</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Brasil</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Redes sociais</div>
+    <h3><a href="https://d24am.com/tecnologia/ia-da-meta-mostra-quem-nao-segue-de-volta-no-instagram-veja-como-usar/">Agente de IA da Meta mostra quem não segue você de volta no Instagram</a></h3>
+    <p class="resumo">Uma das funções do Muse, o agente de IA da Meta lançado no Brasil nesta semana, virou assunto nas redes: conectado ao Instagram, ele lista quem você segue mas não segue de volta, algo que antes só aplicativos de terceiros faziam. <strong>Cuidado:</strong> use a função pelo próprio app oficial e desconfie de aplicativos que pedem sua senha do Instagram prometendo o mesmo recurso, um golpe comum para roubar contas.</p>
+    <p class="link">Leia a notícia completa: <a href="https://d24am.com/tecnologia/ia-da-meta-mostra-quem-nao-segue-de-volta-no-instagram-veja-como-usar/">D24AM</a>
+    <span class="url">https://d24am.com/tecnologia/ia-da-meta-mostra-quem-nao-segue-de-volta-no-instagram-veja-como-usar/</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Segurança digital</div>
+    <h3><a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/05/ia-acelera-ciberataques-mundo-bc-falhas-bancos-brasil">IA acelera ciberataques no mundo, e Banco Central encontra falhas em bancos</a></h3>
+    <p class="resumo">O Banco Central identificou falhas de segurança em instituições financeiras do país, em pontos como controle de acessos, empresas terceirizadas e APIs. O alerta chega num momento em que autoridades de vários países dizem que a IA está tornando os ataques mais rápidos. Para o cliente, vale reforçar o básico: autenticação em dois fatores, senhas diferentes e desconfiança de contatos urgentes pedindo dados.</p>
+    <p class="link">Leia a notícia completa: <a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/05/ia-acelera-ciberataques-mundo-bc-falhas-bancos-brasil">TV SIM Brasil</a>
+    <span class="url">https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/05/ia-acelera-ciberataques-mundo-bc-falhas-bancos-brasil</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Ciência</div>
+    <h3><a href="https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/">IA da OpenAI resolve problema dos anos 1970 sem que ninguém percebesse</a></h3>
+    <p class="resumo">Um modelo ainda não lançado da OpenAI escreveu um artigo sobre multiplicação de matrizes. Ao lê-lo, os pesquisadores Or Zamir (Universidade de Tel Aviv) e Ryan Williams (MIT) notaram que, no meio da prova, a IA demonstrou um resultado sobre circuitos lógicos que estava em aberto desde a década de 1970. Essa parte ainda precisa ser verificada de forma independente, mas o caso mostra a IA começando a produzir matemática nova.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/">Scientific American</a>
+    <span class="url">https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Direitos autorais</div>
+    <h3><a href="https://law.com/nationallawjournal/2026/12/04/2nd-circuit-revives-news-outlets-copyright-info-removal-suit-against-openai">Justiça dos EUA reabre processo de sites de notícias contra a OpenAI</a></h3>
+    <p class="resumo">Por 2 votos a 1, um tribunal federal de apelação permitiu que os sites Raw Story e AlterNet sigam processando a OpenAI. Eles acusam a empresa de apagar o nome dos autores e os títulos de reportagens antes de usá-las para treinar o ChatGPT. A decisão não julga o mérito, mas reforça o debate sobre quem é dono do conteúdo usado para treinar as IAs, tema que interessa a jornalistas, professores e criadores de conteúdo.</p>
+    <p class="link">Leia a notícia completa: <a href="https://law.com/nationallawjournal/2026/12/04/2nd-circuit-revives-news-outlets-copyright-info-removal-suit-against-openai">Law.com</a>
+    <span class="url">https://law.com/nationallawjournal/2026/12/04/2nd-circuit-revives-news-outlets-copyright-info-removal-suit-against-openai</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar. · Notícias publicadas entre 03/12 e 06/12/2026.
+  </footer>
+</body></html>

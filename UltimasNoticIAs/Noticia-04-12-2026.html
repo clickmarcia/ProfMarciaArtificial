@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — sexta-feira, 4 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 1</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>sexta-feira, 4 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 5 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Educação</div>
+      <h2><a href="https://timesbrasil.com.br/brasil/inteligencia-artificial-nas-escolas-veja-o-que-muda-com-as-novas-regras-do-mec/">MEC proíbe alunos de usarem IA sozinhos e veta correção de redações por máquinas</a></h2>
+      <p class="resumo">O MEC homologou as primeiras regras nacionais para a inteligência artificial na educação (Resolução CNE/CP nº 1/2026), válidas da educação infantil à pós-graduação. Estudantes não poderão usar sistemas de IA de forma autônoma ou sem supervisão e, na educação básica, ficam proibidos até de conversar com chatbots como o ChatGPT em sala, mesmo com o professor ao lado. A IA também não poderá corrigir nem dar notas a redações e provas dissertativas, e os dados dos alunos não poderão ser usados para publicidade. Na prática, <strong>o professor continua no centro da avaliação</strong>, e as redes de ensino terão de oferecer formação contínua sobre IA aos docentes. As escolas têm cerca de 12 meses para se adaptar. Críticos temem que a regra aumente a distância entre a escola e o que os alunos já usam em casa.</p>
+      <p class="link">Leia a notícia completa: <a href="https://timesbrasil.com.br/brasil/inteligencia-artificial-nas-escolas-veja-o-que-muda-com-as-novas-regras-do-mec/">Times Brasil</a>
+    <span class="url">https://timesbrasil.com.br/brasil/inteligencia-artificial-nas-escolas-veja-o-que-muda-com-as-novas-regras-do-mec/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">12 meses</span>para as escolas se adaptarem às regras de IA do MEC</li><li><span class="num">6,5%</span>das fraudes detectadas no Brasil já usam deepfake (Febraban)</li><li><span class="num">4%</span>dos vídeos de uma rede de deepfakes foram rotulados como IA pelo TikTok</li><li><span class="num">6 semanas</span>de atraso no próximo modelo da Anthropic, por segurança</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Brasil</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Golpes</div>
+    <h3><a href="https://gcmais.com.br/noticias/2026/12/02/golpe-do-falso-advogado-usa-inteligencia-artificial-para-imitar-profissionais-e-roubar-vitimas-no-ceara">Golpistas usam IA para se passar por advogados e enganar clientes no Ceará</a></h3>
+    <p class="resumo">Criminosos usam inteligência artificial para imitar a imagem e a conversa de advogados e abordar pessoas que têm processos na Justiça. Uma moradora de Fortaleza perdeu dinheiro depois de ser convencida a compartilhar a tela do celular. O golpe segue uma tendência nacional: segundo a Febraban, deepfakes já respondem por 6,5% das fraudes detectadas. <strong>Dica:</strong> desconfie de pedidos de pagamento ou de compartilhamento de tela e confirme sempre por outro canal.</p>
+    <p class="link">Leia a notícia completa: <a href="https://gcmais.com.br/noticias/2026/12/02/golpe-do-falso-advogado-usa-inteligencia-artificial-para-imitar-profissionais-e-roubar-vitimas-no-ceara">GC Mais</a>
+    <span class="url">https://gcmais.com.br/noticias/2026/12/02/golpe-do-falso-advogado-usa-inteligencia-artificial-para-imitar-profissionais-e-roubar-vitimas-no-ceara</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Congresso</div>
+    <h3><a href="https://timesbrasil.com.br/brasil/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/">Lei da IA pode ser votada na Câmara até o fim do ano, mas não há data</a></h3>
+    <p class="resumo">O marco legal da inteligência artificial (PL 2.338/2023), já aprovado pelo Senado, ainda aguarda o parecer do relator na Câmara. O governo quer votá-lo em dezembro. Se aprovado, o texto garante direitos a quem for afetado por decisões tomadas por IA, como explicações e revisão humana, e prevê multas de até R$ 50 milhões para empresas.</p>
+    <p class="link">Leia a notícia completa: <a href="https://timesbrasil.com.br/brasil/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/">Times Brasil</a>
+    <span class="url">https://timesbrasil.com.br/brasil/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Investimento</div>
+    <h3><a href="https://www.gov.br/mcom/pt-br/noticias/2026/novembro/estamos-investindo-r-150-milhoes-para-preparar-o-brasil-para-a-nova-economia-da-ia-afirma-ministro-das-comunicacoes">Governo anuncia R$ 150 milhões para IA, data centers e 6G</a></h3>
+    <p class="resumo">O pacote do Ministério das Comunicações inclui R$ 46 milhões para uma plataforma nacional de IA ligada a data centers regionais, com o objetivo de diminuir a dependência do Brasil de serviços estrangeiros. O restante vai para pesquisas em redes 6G com o CPqD.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.gov.br/mcom/pt-br/noticias/2026/novembro/estamos-investindo-r-150-milhoes-para-preparar-o-brasil-para-a-nova-economia-da-ia-afirma-ministro-das-comunicacoes">gov.br/MCom</a>
+    <span class="url">https://www.gov.br/mcom/pt-br/noticias/2026/novembro/estamos-investindo-r-150-milhoes-para-preparar-o-brasil-para-a-nova-economia-da-ia-afirma-ministro-das-comunicacoes</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Redes sociais</div>
+    <h3><a href="https://futurism.com/artificial-intelligence/meta-shift-unlabeled-ai-content">Instagram e Facebook passam a reduzir o alcance de posts de IA sem rótulo</a></h3>
+    <p class="resumo">A Meta agora exige que imagens, vídeos e áudios realistas feitos com IA sejam identificados como tal. Segundo reportagens, publicações sem rótulo passam a ter alcance reduzido. O Instagram também lançou uma ferramenta que avisa criadores quando seus vídeos são copiados. Na prática, <strong>quem posta conteúdo feito com IA deve marcá-lo</strong> para não perder visibilidade.</p>
+    <p class="link">Leia a notícia completa: <a href="https://futurism.com/artificial-intelligence/meta-shift-unlabeled-ai-content">Futurism</a>
+    <span class="url">https://futurism.com/artificial-intelligence/meta-shift-unlabeled-ai-content</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Deepfakes</div>
+    <h3><a href="https://socialday.live/features/tiktok-gives-creators-an-ai-deepfake-scanner-and-viewers-the-dial-to-turn-ai">TikTok lança detector de deepfakes para criadores e controle de conteúdo de IA</a></h3>
+    <p class="resumo">Criadores ganham um scanner que identifica vídeos usando seu rosto sem autorização, e os usuários podem reduzir a quantidade de conteúdo feito por IA no feed. A novidade chega após um estudo da Universidade McGill encontrar 293 contas que usavam deepfakes de influenciadores para espalhar desinformação política. Só 4% desses vídeos foram rotulados como IA.</p>
+    <p class="link">Leia a notícia completa: <a href="https://socialday.live/features/tiktok-gives-creators-an-ai-deepfake-scanner-and-viewers-the-dial-to-turn-ai">Social Day</a>
+    <span class="url">https://socialday.live/features/tiktok-gives-creators-an-ai-deepfake-scanner-and-viewers-the-dial-to-turn-ai</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Segurança da IA</div>
+    <h3><a href="https://www.heise.de/en/news/AI-safety-Anthropic-delays-next-pretraining-run-11545076.html">Anthropic adia o próximo Claude para reforçar a segurança</a></h3>
+    <p class="resumo">A criadora do Claude atrasou em pelo menos seis semanas o treinamento do seu próximo modelo para proteger melhor o sistema contra roubo e garantir que ele se comporte como esperado. A empresa diz que não houve nenhum incidente. É um gesto raro numa corrida em que as big techs lançam modelos novos quase todo mês.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.heise.de/en/news/AI-safety-Anthropic-delays-next-pretraining-run-11545076.html">Heise</a>
+    <span class="url">https://www.heise.de/en/news/AI-safety-Anthropic-delays-next-pretraining-run-11545076.html</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Regulação</div>
+    <h3><a href="https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/">Nos EUA, cresce a pressão por regras mais duras para a IA</a></h3>
+    <p class="resumo">O senador Bernie Sanders pediu uma pausa no desenvolvimento de IA avançada, e o governador da Califórnia, Gavin Newsom, prepara um decreto para acelerar exigências de segurança às empresas. Como as grandes plataformas são americanas, as regras de lá costumam afetar os aplicativos usados no Brasil.</p>
+    <p class="link">Leia a notícia completa: <a href="https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/">CalMatters</a>
+    <span class="url">https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar. · Notícias publicadas entre 30/11 e 04/12/2026.
+  </footer>
+</body></html>
