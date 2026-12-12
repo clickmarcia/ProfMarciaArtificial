@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-12",
+  "edicao": 10,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Ferramentas",
+    "titulo": "OpenAI lança GPT-6.3 Astra, novo modelo do ChatGPT que entende áudio e vídeo",
+    "resumo": "A OpenAI lançou em 11 de dezembro o GPT-6.3 Astra, novo modelo principal do ChatGPT e do Codex. Ele está sendo liberado para assinantes dos planos Plus, Pro, Business, Edu e Enterprise, e também para desenvolvedores. A novidade é perceber som e vídeo diretamente, pela primeira vez, e um \"modo persistente\" capaz de trabalhar sozinho por mais de 24 horas numa mesma tarefa. Os assinantes Plus, Pro e Business terão três vezes mais uso incluído do que no modelo anterior, o GPT-6.2 Astra, que decepcionou parte dos usuários no mês passado. A própria OpenAI classifica o modelo como de risco \"crítico\" em cibersegurança e \"alto\" em biologia e química, e diz ter ampliado os testes de segurança. **O que muda para você:** quem usa o ChatGPT pago, inclusive em planos educacionais, terá respostas sobre vídeos e áudios; as comparações de desempenho com rivais ainda não foram verificadas de forma independente.",
+    "fonte": "MacRumors",
+    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+  },
+  "destaques": [
+    {"numero": "24 h", "texto": "é quanto o novo \"modo persistente\" do GPT-6.3 Astra consegue trabalhar sozinho numa tarefa"},
+    {"numero": "12,4%", "texto": "dos meninos ouvidos pela SaferNet admitem já ter criado um deepfake sexual"},
+    {"numero": "80,4%", "texto": "dos estudantes acham que as escolas não estão preparadas para casos de deepfakes sexuais"}
+  ],
+  "secoes": [
+    {
+      "nome": "Brasil e educação",
+      "noticias": [
+        {
+          "chapeu": "Escola",
+          "titulo": "Pesquisa da SaferNet mostra deepfakes sexuais feitos por alunos e escolas despreparadas",
+          "resumo": "Um estudo da SaferNet Brasil, divulgado no fim de novembro, ouviu 679 jovens e encontrou que 12,4% dos meninos adolescentes admitem já ter criado ao menos um deepfake sexual, imagem falsa feita com IA. Entre as meninas, 86,8% consideram crime criar imagens sexuais falsas de uma colega, e 80,4% dos estudantes acham que as escolas não estão preparadas para lidar com esses casos. Um mapeamento da entidade, entre agosto de 2025 e fevereiro de 2026, registrou 17 episódios em escolas de 11 estados, com 222 vítimas, todas meninas de 12 a 17 anos. **Para a escola:** o tema precisa entrar nas conversas sobre ética digital, com protocolo para acolher vítimas e orientar famílias; criar e divulgar essas imagens pode ser crime.",
+          "fonte": "Teletime",
+          "url": "https://teletime.com.br/01/12/2026/safernet-deepfakes-escolas/"
+        },
+        {
+          "chapeu": "Checagem",
+          "titulo": "Vídeo da CNN sobre crise no Paraguai que circula no TikTok foi manipulado com IA",
+          "resumo": "A agência Lupa mostrou, em 9 de dezembro, que um vídeo que circula no TikTok, atribuído a um jornalista da CNN Brasil e que trata de uma crise no Paraguai, foi manipulado com inteligência artificial. Segundo a checagem, o conteúdo foi montado a partir de imagens de uma edição do jornal da CNN Brasil exibida em 2023. Vídeos assim usam a credibilidade de um telejornal conhecido para dar aparência de verdade a uma informação falsa. **O que muda para você:** antes de compartilhar um \"trecho de telejornal\", procure a reportagem no site ou no canal oficial da emissora. Em sala, é um bom exemplo de como a IA altera falas e imagens reais.",
+          "fonte": "Agência Lupa",
+          "url": "https://agencialupa.org/verificacao/2026/12/09/video-da-cnn-sobre-crise-no-paraguai-foi-manipulado-por-ia"
+        }
+      ]
+    },
+    {
+      "nome": "Redes sociais e mundo",
+      "noticias": [
+        {
+          "chapeu": "WhatsApp",
+          "titulo": "Reino Unido investiga a Meta por barrar assistentes de IA rivais no WhatsApp",
+          "resumo": "A autoridade de concorrência do Reino Unido (CMA) abriu em 9 de dezembro uma investigação para apurar se a Meta abusa de posição dominante ao impedir que assistentes de IA de outras empresas cheguem aos usuários pelo WhatsApp. O órgão chama atenção para o momento: a Meta lançou seu próprio agente, o Muse, no país em 23 de novembro, com acesso direto pelo aplicativo. A CMA diz estar inclinada a exigir, enquanto a investigação durar, que a Meta mantenha para os rivais as mesmas condições de antes. A empresa afirma que não há motivo para intervenção. A Comissão Europeia já investiga o caso, e reguladores do Brasil também já agiram. **Por que importa:** decisões assim definem se você poderá escolher qual assistente de IA usar dentro do WhatsApp.",
+          "fonte": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 01/12 e 11/12/2026; edição de sábado, com menos notícias novas."
+}

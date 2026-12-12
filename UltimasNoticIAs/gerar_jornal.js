@@ -139,6 +139,7 @@ function montarHtml(ed, escala) {
                   text-transform: uppercase; break-after: avoid; }
   .secao-titulo span::before { content: '■ '; color: var(--destaque); }
   .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
   .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
              border-bottom: .4pt solid var(--fio); }
   .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — sábado, 12 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 10</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>sábado, 12 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 4 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Ferramentas</div>
+      <h2><a href="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/">OpenAI lança GPT-6.3 Astra, novo modelo do ChatGPT que entende áudio e vídeo</a></h2>
+      <p class="resumo">A OpenAI lançou em 11 de dezembro o GPT-6.3 Astra, novo modelo principal do ChatGPT e do Codex. Ele está sendo liberado para assinantes dos planos Plus, Pro, Business, Edu e Enterprise, e também para desenvolvedores. A novidade é perceber som e vídeo diretamente, pela primeira vez, e um &quot;modo persistente&quot; capaz de trabalhar sozinho por mais de 24 horas numa mesma tarefa. Os assinantes Plus, Pro e Business terão três vezes mais uso incluído do que no modelo anterior, o GPT-6.2 Astra, que decepcionou parte dos usuários no mês passado. A própria OpenAI classifica o modelo como de risco &quot;crítico&quot; em cibersegurança e &quot;alto&quot; em biologia e química, e diz ter ampliado os testes de segurança. <strong>O que muda para você:</strong> quem usa o ChatGPT pago, inclusive em planos educacionais, terá respostas sobre vídeos e áudios; as comparações de desempenho com rivais ainda não foram verificadas de forma independente.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/">MacRumors</a>
+    <span class="url">https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">24 h</span>é quanto o novo &quot;modo persistente&quot; do GPT-6.3 Astra consegue trabalhar sozinho numa tarefa</li><li><span class="num">12,4%</span>dos meninos ouvidos pela SaferNet admitem já ter criado um deepfake sexual</li><li><span class="num">80,4%</span>dos estudantes acham que as escolas não estão preparadas para casos de deepfakes sexuais</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Brasil e educação</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Escola</div>
+    <h3><a href="https://teletime.com.br/01/12/2026/safernet-deepfakes-escolas/">Pesquisa da SaferNet mostra deepfakes sexuais feitos por alunos e escolas despreparadas</a></h3>
+    <p class="resumo">Um estudo da SaferNet Brasil, divulgado no fim de novembro, ouviu 679 jovens e encontrou que 12,4% dos meninos adolescentes admitem já ter criado ao menos um deepfake sexual, imagem falsa feita com IA. Entre as meninas, 86,8% consideram crime criar imagens sexuais falsas de uma colega, e 80,4% dos estudantes acham que as escolas não estão preparadas para lidar com esses casos. Um mapeamento da entidade, entre agosto de 2025 e fevereiro de 2026, registrou 17 episódios em escolas de 11 estados, com 222 vítimas, todas meninas de 12 a 17 anos. <strong>Para a escola:</strong> o tema precisa entrar nas conversas sobre ética digital, com protocolo para acolher vítimas e orientar famílias; criar e divulgar essas imagens pode ser crime.</p>
+    <p class="link">Leia a notícia completa: <a href="https://teletime.com.br/01/12/2026/safernet-deepfakes-escolas/">Teletime</a>
+    <span class="url">https://teletime.com.br/01/12/2026/safernet-deepfakes-escolas/</span></p>
+  </article>
+  <article class="noticia">
+    <div class="chapeu">Checagem</div>
+    <h3><a href="https://agencialupa.org/verificacao/2026/12/09/video-da-cnn-sobre-crise-no-paraguai-foi-manipulado-por-ia">Vídeo da CNN sobre crise no Paraguai que circula no TikTok foi manipulado com IA</a></h3>
+    <p class="resumo">A agência Lupa mostrou, em 9 de dezembro, que um vídeo que circula no TikTok, atribuído a um jornalista da CNN Brasil e que trata de uma crise no Paraguai, foi manipulado com inteligência artificial. Segundo a checagem, o conteúdo foi montado a partir de imagens de uma edição do jornal da CNN Brasil exibida em 2023. Vídeos assim usam a credibilidade de um telejornal conhecido para dar aparência de verdade a uma informação falsa. <strong>O que muda para você:</strong> antes de compartilhar um &quot;trecho de telejornal&quot;, procure a reportagem no site ou no canal oficial da emissora. Em sala, é um bom exemplo de como a IA altera falas e imagens reais.</p>
+    <p class="link">Leia a notícia completa: <a href="https://agencialupa.org/verificacao/2026/12/09/video-da-cnn-sobre-crise-no-paraguai-foi-manipulado-por-ia">Agência Lupa</a>
+    <span class="url">https://agencialupa.org/verificacao/2026/12/09/video-da-cnn-sobre-crise-no-paraguai-foi-manipulado-por-ia</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Redes sociais e mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">WhatsApp</div>
+    <h3><a href="https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/">Reino Unido investiga a Meta por barrar assistentes de IA rivais no WhatsApp</a></h3>
+    <p class="resumo">A autoridade de concorrência do Reino Unido (CMA) abriu em 9 de dezembro uma investigação para apurar se a Meta abusa de posição dominante ao impedir que assistentes de IA de outras empresas cheguem aos usuários pelo WhatsApp. O órgão chama atenção para o momento: a Meta lançou seu próprio agente, o Muse, no país em 23 de novembro, com acesso direto pelo aplicativo. A CMA diz estar inclinada a exigir, enquanto a investigação durar, que a Meta mantenha para os rivais as mesmas condições de antes. A empresa afirma que não há motivo para intervenção. A Comissão Europeia já investiga o caso, e reguladores do Brasil também já agiram. <strong>Por que importa:</strong> decisões assim definem se você poderá escolher qual assistente de IA usar dentro do WhatsApp.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/">UPI</a>
+    <span class="url">https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar. · Notícias publicadas entre 01/12 e 11/12/2026; edição de sábado, com menos notícias novas.
+  </footer>
+</body></html>
