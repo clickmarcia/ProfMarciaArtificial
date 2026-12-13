@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-13",
+  "edicao": 11,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "Cade abre processo contra a Meta por restringir assistentes de IA rivais no WhatsApp",
+    "resumo": "A Superintendência-Geral do Cade, órgão brasileiro de defesa da concorrência, instaurou em 11 de dezembro um processo administrativo contra WhatsApp e Facebook, empresas da Meta, por possíveis práticas anticompetitivas em inteligência artificial. A investigação apura se as novas regras do aplicativo baniram assistentes de IA de outras empresas, como os brasileiros Luzia e Zapia, para favorecer a Meta AI. Segundo nota técnica do órgão, há indícios robustos de que as mudanças restringiram a concorrência. Em janeiro, o Cade já havia mandado suspender as cláusulas questionadas, sob multa diária de R$ 250 mil. A decisão final caberá ao Tribunal do Cade. Reino Unido, União Europeia, Itália e Turquia também investigam o caso. **O que muda para você:** por enquanto, assistentes de outras empresas seguem funcionando no WhatsApp no Brasil, e o processo vai definir se essa liberdade de escolha continua.",
+    "fonte": "Terra",
+    "url": "https://www.terra.com.br/economia/cade-instaura-processo-contra-a-meta-por-restricoes-a-oferta-de-ia-no-whatsapp,9799ed5c0b35ae48365b74b670d88d483muum8fc.html"
+  },
+  "destaques": [
+    {"numero": "R$ 250 mil", "texto": "por dia é a multa que o Cade fixou em janeiro caso a Meta descumprisse a suspensão das regras"},
+    {"numero": "50+", "texto": "entidades de educação dos EUA assinaram carta pedindo ao Google busca sem IA nas escolas"},
+    {"numero": "4x", "texto": "maiores podem ser os comandos (prompts) no novo Midjourney V9"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação e criatividade",
+      "noticias": [
+        {
+          "chapeu": "Escolas",
+          "titulo": "Mais de 50 entidades de educação pedem ao Google que escolas possam desligar a IA da busca",
+          "resumo": "Mais de 50 organizações de educação dos Estados Unidos, entre elas os dois maiores sindicatos nacionais de professores e a associação nacional de pais e mestres, enviaram em 10 de dezembro uma carta ao presidente do Google, Sundar Pichai. Elas pedem que as escolas possam desligar os resumos de IA da busca sem perder o acesso ao Google tradicional, que a empresa pause outras mudanças nas ferramentas educacionais e que ouça os educadores. Para as entidades, ao ignorar essas críticas, o Google \"corroeu a confiança da comunidade educacional\". A empresa afirma que busca e IA estão profundamente integradas. **Para a escola:** o debate mostra que redes de ensino querem decidir quando a IA aparece para os alunos, tema também previsto nas novas regras do MEC.",
+          "fonte": "Chalkbeat",
+          "url": "https://chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews"
+        },
+        {
+          "chapeu": "Imagens",
+          "titulo": "Midjourney lança a versão 9, com prévia ao vivo e imagens em 4K",
+          "resumo": "O Midjourney, um dos geradores de imagens por IA mais usados por criadores de conteúdo, lançou em 9 de dezembro a versão 9 do seu modelo, que passou a ser o padrão para todos os usuários. Entre as novidades estão a prévia das imagens enquanto são geradas, a ampliação para resolução 4K, um modo que \"pensa\" antes de criar e comandos de texto até quatro vezes mais longos que os da versão anterior. Quem preferir pode voltar à versão 8.2. Não há, por enquanto, acesso oficial para desenvolvedores. **Para quem cria nas redes:** imagens cada vez mais realistas exigem cuidado redobrado: avise quando um conteúdo for feito com IA, como pedem Instagram e TikTok.",
+          "fonte": "AlphaSignal",
+          "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+        }
+      ]
+    }
+  ],
+  "observacao": "Notícias publicadas entre 09/12 e 11/12/2026; edição de domingo, com menos notícias novas."
+}
