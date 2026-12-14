@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-14",
+  "edicao": 12,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Redes sociais e saúde",
+    "titulo": "Justiça condena Google a pagar R$ 2 milhões por canais de falsos médicos criados com IA no YouTube",
+    "resumo": "A juíza Andrea de Abreu, da 10ª Vara Cível de São Paulo, condenou o Google a pagar R$ 2 milhões por danos morais coletivos por manter no YouTube canais com falsos médicos criados por inteligência artificial. A decisão, de 2 de dezembro, atende a uma ação de entidades da sociedade civil, que pediam R$ 100 milhões. O Google terá de manter fora do ar 108 endereços do YouTube, sob multa de R$ 5 mil por dia, limitada a R$ 500 mil. Os canais exibiam supostos médicos gerados por IA dando conselhos de saúde; num caso relatado, uma usuária de 85 anos trocou o omeprazol por batata-doce. O advogado Márlon Reis, que representa as entidades, vai recorrer para aumentar o valor. **O que muda para você:** desconfie de \"médicos\" que só existem em vídeo, confira o registro no CRM e denuncie esses canais na própria plataforma.",
+    "fonte": "Jornal do Comércio",
+    "url": "https://www.jornaldocomercio.com/economia/2026/12/1272661-justica-condena-google-a-pagar-rs-2-mi-por-manter-no-youtube-canais-de-falsos-medicos-criados-por-ia.html"
+  },
+  "destaques": [
+    {"numero": "108", "texto": "endereços do YouTube com falsos médicos de IA devem continuar fora do ar"},
+    {"numero": "10 h", "texto": "dura o curso gratuito de letramento em IA da Nova Escola, com certificado"},
+    {"numero": "3º", "texto": "lugar: o Brasil tem a terceira maior comunidade de professores do Microsoft Elevate"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Formação docente",
+          "titulo": "Microsoft lança no Brasil comunidade gratuita de formação em IA para professores",
+          "resumo": "A Microsoft lançou no Brasil a Elevate for Educators, comunidade gratuita para professores e gestores escolares, com cursos, seminários on-line e encontros em português. A trilha de letramento em IA, feita com a organização educacional ISTE+ASCD, ensina a avaliar respostas geradas por IA, reconhecer vieses e decidir que informações podem ser compartilhadas com essas ferramentas. Para chegar ao primeiro nível, o Explorer, basta concluir uma formação elegível ou fazer uma avaliação de conhecimentos. Uma das opções é o curso da Nova Escola, de 10 horas, com certificado, feito pelo site ou pelo WhatsApp e voltado a docentes do ensino fundamental. Segundo a empresa, o Brasil é o terceiro país com mais professores na comunidade, atrás de Índia e Malásia. O acesso a alguns agentes de IA depende de licença educacional da Microsoft. **O que muda para você:** é uma opção gratuita para se formar em IA nas férias.",
+          "fonte": "Showmetech",
+          "url": "https://www.showmetech.com.br/microsoft-formacao-gratuita-ia-educadores-brasil/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de segunda-feira mais curta: as demais notícias de IA do fim de semana já saíram em edições anteriores ou não puderam ser confirmadas em fontes confiáveis, e preferimos não publicar informação sem verificação."
+}
