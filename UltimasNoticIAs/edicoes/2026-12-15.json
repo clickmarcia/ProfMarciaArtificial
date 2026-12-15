@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-15",
+  "edicao": 13,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Educação",
+    "titulo": "Notas sobem em distritos dos EUA que compraram IA para professores, aponta estudo com mais de 4 mil escolas",
+    "resumo": "Um estudo divulgado pelo NBER, centro de pesquisa econômica dos Estados Unidos, analisou mais de 4 mil escolas em 36 estados, do equivalente ao 4º ao 9º ano no Brasil, e comparou distritos que contrataram plataformas de IA feitas para professores com os que não contrataram. Dois anos depois da adoção, as notas de matemática e leitura subiram em média cerca de 0,07 desvio-padrão, um ganho pequeno. Os maiores avanços apareceram nos anos finais do ensino fundamental. Os autores são economistas das universidades de Chicago, do Texas em Austin e de Rochester. É um artigo ainda não revisado por pares, e ele não prova que a IA, sozinha, causou a melhora: o efeito pode vir do pacote comprado pelos distritos como um todo. **O que muda para você:** a IA parece ajudar mais quando apoia o trabalho do professor, como planejar e preparar atividades, do que quando o substitui.",
+    "fonte": "The Hechinger Report",
+    "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/"
+  },
+  "destaques": [
+    {"numero": "4 mil+", "texto": "escolas em 36 estados dos EUA entraram no estudo sobre IA para professores"},
+    {"numero": "5º", "texto": "alerta do Google sobre golpes, desta vez focado nas compras de fim de ano"},
+    {"numero": "13/12", "texto": "foi ao ar a entrevista em que o chefe da Anthropic admite não entender tudo o que a IA faz"}
+  ],
+  "secoes": [
+    {
+      "nome": "Redes sociais e golpes",
+      "noticias": [
+        {
+          "chapeu": "Fim de ano",
+          "titulo": "Google alerta: criminosos usam IA para criar lojas falsas e clonar vozes nas compras de Natal",
+          "resumo": "As equipes de segurança do Google publicaram o quinto alerta de uma série sobre golpes e fraudes, desta vez voltado às festas de fim de ano. Segundo a empresa, criminosos usam IA para montar rapidamente lojas virtuais falsas que imitam varejistas conhecidos, com presentes populares como isca. Programas de troca de rosto e de clonagem de voz em tempo real também são usados em golpes de relacionamento, para convencer até vítimas desconfiadas. O Google diz que seus sistemas, como a Navegação Segura e a detecção de golpes no Google Mensagens, tentam bloquear links de phishing, falsos avisos de entrega e lojas de imitação. **O que muda para você:** antes de comprar, confira o endereço do site e desconfie de preços muito baixos; em chamadas de vídeo ou áudio pedindo dinheiro, confirme a identidade da pessoa por outro canal.",
+          "fonte": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-tech/2026/12/golpes-de-fim-de-ano-google-explica-5-taticas-usadas-pelos-criminosos/"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Entrevista",
+          "titulo": "Chefe da Anthropic admite no 60 Minutes: \"não sabemos o que acontece dentro\" dos modelos de IA",
+          "resumo": "Em entrevista ao programa 60 Minutes, da rede americana CBS, exibida no domingo, 13 de dezembro, Dario Amodei, presidente da Anthropic, empresa que cria o Claude, disse que a IA é mais complexa e imprevisível que outras tecnologias. Ele comparou o desenvolvimento dos modelos ao cultivo de uma planta, e não ao projeto de uma ponte, e reconheceu: \"não sabemos o que acontece dentro deles\". Amodei afirmou que executivos de chips e de software tratam a segurança da IA como um defeito a corrigir e não entendem esses riscos. Disse ainda que a chance de a IA extinguir a humanidade é \"muito menor\" que 10% e que a tecnologia já acelera pesquisas médicas. **O que muda para você:** até quem cria a IA admite não entender tudo o que ela faz; por isso, confira as respostas dos chatbots antes de usá-las em trabalhos ou decisões.",
+          "fonte": "CBS News",
+          "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+        }
+      ]
+    }
+  ]
+}
