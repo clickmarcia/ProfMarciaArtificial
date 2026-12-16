@@ -1,0 +1,58 @@
+{
+  "data": "2026-12-16",
+  "edicao": 14,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Redes e consumo",
+    "titulo": "ChatGPT testa no Brasil anúncios em forma de conversa com sete marcas, de Bradesco a Nestlé",
+    "resumo": "A OpenAI começou a testar no Brasil os \"agentes patrocinados\" do ChatGPT, uma nova forma de publicidade em que o usuário conversa com um assistente criado por uma marca. Participam do teste, iniciado em 7 de dezembro, Banco Bradesco, Bradesco Seguros, Electrolux, Localiza, Magazine Luiza, Nestlé e Volkswagen. O agente do Bradesco compara tarifas e benefícios de contas e leva o usuário ao canal oficial do banco; o da Nestlé reúne cerca de 200 receitas para as festas de fim de ano. Compras, reservas e contratações continuam nos canais oficiais das empresas. Desde agosto, a OpenAI já vende anúncios no ChatGPT, e os agentes são um segundo formato. **O que muda para você:** ao conversar com um desses assistentes, lembre que ele fala em nome de uma empresa e quer vender; compare preços em outras fontes antes de decidir.",
+    "fonte": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/"
+  },
+  "destaques": [
+    {"numero": "7", "texto": "marcas testam no Brasil assistentes patrocinados dentro do ChatGPT"},
+    {"numero": "7%", "texto": "dos alunos do ensino médio dos EUA fazem curso de computação ou IA, embora 65% das escolas ofereçam"},
+    {"numero": "R$ 120 mi", "texto": "é o investimento inicial do Instituto Nacional de IA, no Recife"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Ensino médio",
+          "titulo": "Dois terços das escolas de ensino médio dos EUA já oferecem aulas de IA ou computação, mas só 7% dos alunos se matriculam",
+          "resumo": "O relatório anual sobre fluência digital da organização educacional CodeAI mostra que 65% das escolas de ensino médio dos Estados Unidos ofereceram em 2026 cursos de computação ou de inteligência artificial, 5 pontos percentuais a mais que nos dois anos anteriores. A procura, porém, segue baixa: só 7% dos estudantes fizeram essas disciplinas, ainda assim a maior taxa em seis anos. Parte do avanço vem de uma definição mais ampla, que passou a incluir web design, cibersegurança, robótica e ciência de dados. O acesso é desigual: escolas de subúrbio e de grande porte oferecem mais que as rurais, as urbanas e as pequenas. Entre os participantes, 34,4% são meninas e 65,5%, meninos. **O que muda para você:** oferecer a disciplina não basta; vale divulgar as aulas e convidar especialmente as meninas a experimentá-las.",
+          "fonte": "Education Week",
+          "url": "https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12"
+        }
+      ]
+    },
+    {
+      "nome": "Brasil",
+      "noticias": [
+        {
+          "chapeu": "Pesquisa",
+          "titulo": "Recife será sede do Instituto Nacional de Inteligência Artificial, com R$ 120 milhões iniciais",
+          "resumo": "O Recife foi oficializado na segunda-feira, 14 de dezembro, como sede do Instituto Nacional de Inteligência Artificial (Inia), parte do Plano Brasileiro de Inteligência Artificial. A iniciativa é do Ministério da Ciência, Tecnologia e Inovação com o Porto Digital, polo de tecnologia da cidade, onde o instituto vai funcionar. O investimento inicial é de R$ 120 milhões do Fundo Nacional de Desenvolvimento Científico e Tecnológico, a ser complementado por recursos privados e parcerias internacionais, segundo a Finep. A ministra Luciana Santos disse que a escolha reforça a descentralização dos investimentos e a redução das desigualdades regionais. As atividades devem começar na primeira semana de janeiro. **O que muda para você:** o Nordeste ganha um centro nacional de pesquisa em IA, o que pode abrir vagas, bolsas e cursos para estudantes e pesquisadores da região.",
+          "fonte": "Diario de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731546-recife-e-oficializado-como-futura-sede-do-instituto-nacional-de-inteligencia-artificial.html"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Direitos autorais",
+          "titulo": "Meta planejou comprar e escanear até 20 milhões de livros para treinar sua IA, mostram documentos",
+          "resumo": "Documentos de um processo judicial nos Estados Unidos, revelados pelo site Politico em 14 de dezembro, mostram que a Meta planejou o Project Vellum: comprar e escanear até 20 milhões de livros impressos em poucos meses, cortando a lombada das obras, para treinar seus modelos de IA. Um slide previa 1 milhão de livros por 20 a 80 milhões de dólares e argumentava que usar livros de sites piratas \"não é aceitável\", mas comprar, cortar e escanear seria. A estratégia se apoia na decisão judicial do caso contra a Anthropic, que considerou legal esse tipo de digitalização. Os documentos não mostram quantos livros foram de fato escaneados. A Meta nega violar direitos autorais e invoca o uso justo. **O que muda para você:** o caso mostra de onde vem o conhecimento das IAs e reacende o debate sobre a remuneração de autores e editoras.",
+          "fonte": "The Next Web",
+          "url": "https://thenextweb.com/news/meta-project-vellum-book-scanning-politico"
+        }
+      ]
+    }
+  ]
+}

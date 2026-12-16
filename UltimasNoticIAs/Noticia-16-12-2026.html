@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — quarta-feira, 16 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 14</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>quarta-feira, 16 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 4 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Redes e consumo</div>
+      <h2><a href="https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/">ChatGPT testa no Brasil anúncios em forma de conversa com sete marcas, de Bradesco a Nestlé</a></h2>
+      <p class="resumo">A OpenAI começou a testar no Brasil os &quot;agentes patrocinados&quot; do ChatGPT, uma nova forma de publicidade em que o usuário conversa com um assistente criado por uma marca. Participam do teste, iniciado em 7 de dezembro, Banco Bradesco, Bradesco Seguros, Electrolux, Localiza, Magazine Luiza, Nestlé e Volkswagen. O agente do Bradesco compara tarifas e benefícios de contas e leva o usuário ao canal oficial do banco; o da Nestlé reúne cerca de 200 receitas para as festas de fim de ano. Compras, reservas e contratações continuam nos canais oficiais das empresas. Desde agosto, a OpenAI já vende anúncios no ChatGPT, e os agentes são um segundo formato. <strong>O que muda para você:</strong> ao conversar com um desses assistentes, lembre que ele fala em nome de uma empresa e quer vender; compare preços em outras fontes antes de decidir.</p>
+      <p class="link">Leia a notícia completa: <a href="https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/">Canaltech</a>
+    <span class="url">https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">7</span>marcas testam no Brasil assistentes patrocinados dentro do ChatGPT</li><li><span class="num">7%</span>dos alunos do ensino médio dos EUA fazem curso de computação ou IA, embora 65% das escolas ofereçam</li><li><span class="num">R$ 120 mi</span>é o investimento inicial do Instituto Nacional de IA, no Recife</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Educação</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Ensino médio</div>
+    <h3><a href="https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12">Dois terços das escolas de ensino médio dos EUA já oferecem aulas de IA ou computação, mas só 7% dos alunos se matriculam</a></h3>
+    <p class="resumo">O relatório anual sobre fluência digital da organização educacional CodeAI mostra que 65% das escolas de ensino médio dos Estados Unidos ofereceram em 2026 cursos de computação ou de inteligência artificial, 5 pontos percentuais a mais que nos dois anos anteriores. A procura, porém, segue baixa: só 7% dos estudantes fizeram essas disciplinas, ainda assim a maior taxa em seis anos. Parte do avanço vem de uma definição mais ampla, que passou a incluir web design, cibersegurança, robótica e ciência de dados. O acesso é desigual: escolas de subúrbio e de grande porte oferecem mais que as rurais, as urbanas e as pequenas. Entre os participantes, 34,4% são meninas e 65,5%, meninos. <strong>O que muda para você:</strong> oferecer a disciplina não basta; vale divulgar as aulas e convidar especialmente as meninas a experimentá-las.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12">Education Week</a>
+    <span class="url">https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Brasil</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Pesquisa</div>
+    <h3><a href="https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731546-recife-e-oficializado-como-futura-sede-do-instituto-nacional-de-inteligencia-artificial.html">Recife será sede do Instituto Nacional de Inteligência Artificial, com R$ 120 milhões iniciais</a></h3>
+    <p class="resumo">O Recife foi oficializado na segunda-feira, 14 de dezembro, como sede do Instituto Nacional de Inteligência Artificial (Inia), parte do Plano Brasileiro de Inteligência Artificial. A iniciativa é do Ministério da Ciência, Tecnologia e Inovação com o Porto Digital, polo de tecnologia da cidade, onde o instituto vai funcionar. O investimento inicial é de R$ 120 milhões do Fundo Nacional de Desenvolvimento Científico e Tecnológico, a ser complementado por recursos privados e parcerias internacionais, segundo a Finep. A ministra Luciana Santos disse que a escolha reforça a descentralização dos investimentos e a redução das desigualdades regionais. As atividades devem começar na primeira semana de janeiro. <strong>O que muda para você:</strong> o Nordeste ganha um centro nacional de pesquisa em IA, o que pode abrir vagas, bolsas e cursos para estudantes e pesquisadores da região.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731546-recife-e-oficializado-como-futura-sede-do-instituto-nacional-de-inteligencia-artificial.html">Diario de Pernambuco</a>
+    <span class="url">https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731546-recife-e-oficializado-como-futura-sede-do-instituto-nacional-de-inteligencia-artificial.html</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Direitos autorais</div>
+    <h3><a href="https://thenextweb.com/news/meta-project-vellum-book-scanning-politico">Meta planejou comprar e escanear até 20 milhões de livros para treinar sua IA, mostram documentos</a></h3>
+    <p class="resumo">Documentos de um processo judicial nos Estados Unidos, revelados pelo site Politico em 14 de dezembro, mostram que a Meta planejou o Project Vellum: comprar e escanear até 20 milhões de livros impressos em poucos meses, cortando a lombada das obras, para treinar seus modelos de IA. Um slide previa 1 milhão de livros por 20 a 80 milhões de dólares e argumentava que usar livros de sites piratas &quot;não é aceitável&quot;, mas comprar, cortar e escanear seria. A estratégia se apoia na decisão judicial do caso contra a Anthropic, que considerou legal esse tipo de digitalização. Os documentos não mostram quantos livros foram de fato escaneados. A Meta nega violar direitos autorais e invoca o uso justo. <strong>O que muda para você:</strong> o caso mostra de onde vem o conhecimento das IAs e reacende o debate sobre a remuneração de autores e editoras.</p>
+    <p class="link">Leia a notícia completa: <a href="https://thenextweb.com/news/meta-project-vellum-book-scanning-politico">The Next Web</a>
+    <span class="url">https://thenextweb.com/news/meta-project-vellum-book-scanning-politico</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.
+  </footer>
+</body></html>
