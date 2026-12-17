@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lição 9 em áudio</title>
+<meta name="claude:search" content="Página de estudo bíblico em áudio, numa só tela e com letras grandes, para pessoas idosas. Mostra uma ilustração da história, um resumo e três botões grandes: ouvir o texto bíblico, ouvir a explicação da lição e ligar ou desligar os efeitos sonoros. A frase lida aparece em destaque numa caixa de legenda.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lora:wght@600;700&display=swap">
+<style>
+:root{--ui:clamp(17px,min(4.6vw,2.7vh),22px);--bg:#FBF8F2;--fg:#1B1B1B;--card:#FFFFFF;--accent:#0B4F6C;--accent-fg:#FFFFFF;--soft:#E8F1F5;--line:#C9D6DC;--mute:#3F4A50}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121416;--fg:#F4F4F4;--card:#1C2024;--accent:#7CC4E4;--accent-fg:#0B1A22;--soft:#1F2A30;--line:#34424A;--mute:#C8D2D6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121416;--fg:#F4F4F4;--card:#1C2024;--accent:#7CC4E4;--accent-fg:#0B1A22;--soft:#1F2A30;--line:#34424A;--mute:#C8D2D6;color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;touch-action:manipulation;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:'Atkinson Hyperlegible',Verdana,sans-serif}
+main{height:100vh;height:100dvh;max-width:820px;margin:0 auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;gap:clamp(8px,1.6vh,16px);
+ padding:max(10px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(8px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+h1{font:700 clamp(22px,min(6.2vw,4.4vh),38px)/1.15 Lora,Georgia,serif;text-wrap:balance;overflow-wrap:break-word}
+.meta{font-size:var(--ui);line-height:1.3;margin-top:4px}
+.meta b{color:var(--accent)}
+.img{border:2px solid var(--line);border-radius:14px;overflow:hidden;background:#F6C98A;display:flex}
+.img svg{width:100%;height:100%;display:block}
+.legenda{background:var(--soft);border-radius:14px;padding:10px 16px;height:clamp(150px,30vh,240px);display:flex;flex-direction:column;overflow:hidden}
+.parte{font-size:var(--ui);font-weight:700;color:var(--accent);display:flex;justify-content:space-between;gap:8px}
+.barra{height:6px;border-radius:3px;background:var(--line);margin:6px 0 4px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:var(--accent)}
+#frase{flex:1;display:flex;align-items:center;line-height:1.35;overflow:hidden;overflow-wrap:break-word}
+#medida{position:absolute;visibility:hidden;left:-9999px;top:0;line-height:1.35;overflow-wrap:break-word}
+.botoes[hidden]{display:none!important}
+.botoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+button{min-height:clamp(64px,11vh,92px);font:700 var(--ui)/1.15 'Atkinson Hyperlegible',Verdana,sans-serif;border-radius:16px;border:3px solid var(--accent);
+ background:var(--accent);color:var(--accent-fg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px;text-align:center;cursor:pointer}
+button .ic{font-size:1.35em;line-height:1}
+button.sec{background:var(--card);color:var(--fg)}
+button[aria-pressed="true"]:not(.sec){outline:4px solid var(--fg);outline-offset:2px}
+button:focus-visible{outline:4px solid var(--fg);outline-offset:3px}
+footer{font-size:var(--ui);color:var(--mute);text-align:center;line-height:1.25}
+footer b{color:var(--fg)}
+@media (max-height:520px){.img{display:none}main{grid-template-rows:auto auto auto auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Deus fortalece Elias em meio à crise</h1><p class="meta"><b>1 Reis 19 · Lição 9</b> · Lição escrita por: autor não identificado na revista</p></header>
+  <div class="img"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Elias descansa sentado debaixo de um arbusto no deserto. Ao lado dele há um pão redondo e uma botija de água. Uma luz forte vem do céu e o ilumina. Ao fundo, a silhueta do monte Horebe.">
+<defs>
+ <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C98A"/><stop offset="1" stop-color="#FBE6C4"/></linearGradient>
+ <radialGradient id="luz" cx="0.82" cy="0.05" r="0.75"><stop offset="0" stop-color="#FFFBEA" stop-opacity="1"/><stop offset="0.35" stop-color="#FFF4C9" stop-opacity=".75"/><stop offset="1" stop-color="#FFF4C9" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="450" fill="url(#ceu)"/>
+<path d="M430 300 L560 150 L610 200 L660 120 L800 280 L800 300Z" fill="#B7774A"/>
+<path d="M560 150 L585 178 L610 200 L620 188 L660 120 L640 170 L600 175Z" fill="#9A5F38" opacity=".6"/>
+<path d="M0 300 Q200 250 420 292 T800 285 L800 450 L0 450Z" fill="#E2B07A"/>
+<path d="M0 360 Q260 320 520 360 T800 350 L800 450 L0 450Z" fill="#D49A62"/>
+<rect width="800" height="450" fill="url(#luz)"/>
+<g stroke="#FFF3C4" stroke-width="10" stroke-linecap="round" opacity=".7"><line x1="690" y1="0" x2="330" y2="300"/><line x1="735" y1="0" x2="420" y2="330"/><line x1="640" y1="0" x2="250" y2="290"/></g>
+<g stroke="#5B3A1E" stroke-width="7" stroke-linecap="round" fill="none"><path d="M150 360 Q160 270 140 200"/><path d="M150 300 Q110 260 80 230"/><path d="M152 280 Q200 240 240 215"/><path d="M146 240 Q120 200 110 170"/></g>
+<g fill="#6E8B3D" stroke="#3E5520" stroke-width="3"><ellipse cx="140" cy="190" rx="70" ry="38"/><ellipse cx="80" cy="225" rx="50" ry="28"/><ellipse cx="235" cy="210" rx="58" ry="30"/><ellipse cx="185" cy="165" rx="48" ry="26"/></g>
+<g stroke="#2A1A0E" stroke-width="4" stroke-linejoin="round">
+ <path d="M205 395 Q215 300 270 290 Q330 285 345 330 L360 395Z" fill="#8A5A3B"/>
+ <path d="M255 300 Q300 270 335 320 Q300 330 270 335Z" fill="#B98A5A"/>
+ <circle cx="292" cy="268" r="30" fill="#D9A47A"/>
+ <path d="M262 268 Q260 236 292 234 Q324 236 322 268 Q310 250 292 250 Q274 250 262 268Z" fill="#6B6460"/>
+ <path d="M268 278 Q292 318 316 278 Q304 290 292 290 Q280 290 268 278Z" fill="#7C7470"/>
+ <path d="M281 266 q5 4 10 0 M296 266 q5 4 10 0" fill="none" stroke-width="3"/>
+ <path d="M300 320 Q330 340 340 362" fill="none" stroke="#8A5A3B" stroke-width="16" stroke-linecap="round"/>
+ <circle cx="342" cy="364" r="9" fill="#D9A47A"/>
+</g>
+<g stroke="#2A1A0E" stroke-width="4">
+ <ellipse cx="410" cy="392" rx="38" ry="13" fill="#7A7A7A"/>
+ <ellipse cx="410" cy="380" rx="32" ry="16" fill="#E3B36B"/>
+ <path d="M392 376 q18 -8 36 0" fill="none" stroke="#B9823F" stroke-width="3"/>
+ <path d="M470 330 q-6 0 -6 10 l0 6 q-14 8 -12 26 q2 20 30 22 q28 -2 30 -22 q2 -18 -12 -26 l0 -6 q0 -10 -6 -10Z" fill="#B65C3A"/>
+ <path d="M458 356 q24 8 44 0" fill="none" stroke="#F2D3B5" stroke-width="3"/>
+</g>
+</svg></div>
+  <section class="legenda" aria-live="polite">
+    <div class="parte"><span id="parte">Resumo</span><span id="cont"></span></div>
+    <div class="barra" aria-hidden="true"><i id="prog"></i></div>
+    <p id="frase">Com medo de Jezabel, Elias fugiu e ficou sem forças. Deus cuidou dele com pão, água e descanso, falou com ele num som suave e lhe deu uma nova missão.</p>
+  </section>
+  <div class="botoes" id="menu">
+    <button id="bBib" aria-pressed="false"><span class="ic" aria-hidden="true">📖</span><span class="lb">Texto bíblico</span></button>
+    <button id="bExp" aria-pressed="false"><span class="ic" aria-hidden="true">🎧</span><span class="lb">Explicação</span></button>
+    <button id="bSom" class="sec" aria-pressed="true"><span class="ic" aria-hidden="true">🔔</span><span class="lb">Sons ligados</span></button>
+  </div>
+  <div class="botoes" id="controles" hidden>
+    <button id="bVoltar"><span class="ic" aria-hidden="true">⏪</span><span class="lb">Voltar</span></button>
+    <button id="bParar"><span class="ic" aria-hidden="true">⏹️</span><span class="lb">Parar</span></button>
+    <button id="bAvancar"><span class="ic" aria-hidden="true">⏩</span><span class="lb">Avançar</span></button>
+  </div>
+  <footer><b>Professora M@rcia Artificial de EBD</b> · Bíblia: Tradução Brasileira (1917)</footer>
+</main>
+<div id="medida" aria-hidden="true"></div>
+<script>
+{
+const BIB = [{"t": "1 Reis 19, versículos 1 a 8", "frases": [{"tela": "Referiu Acabe a Jezabel tudo o que Elias havia feito e como matara todos os profetas à espada.", "voz": "Referiu Acabe a Jezabel tudo o que Elias havia feito e como matara todos os profetas à espada."}, {"tela": "Jezabel enviou um mensageiro a Elias a dizer-lhe:", "voz": "Jezabel enviou um mensageiro a Elias a dizer-lhe:"}, {"tela": "Assim me façam os deuses e ainda mais, se eu amanhã, a esta hora,", "voz": "Assim me façam os deuses e ainda mais, se eu amanhã, a esta hora,"}, {"tela": "não fizer à tua vida o que fizeste à deles.", "voz": "não fizer à tua vida o que fizeste à deles."}, {"tela": "o que vendo, levantou-se, e, para conservar a vida, foi-se, e chegou a Berseba,", "voz": "o que vendo, levantou-se, e, para conservar a vida, foi-se, e chegou a Berseba,"}, {"tela": "que pertence a Judá, e ali deixou o seu criado.", "voz": "que pertence a Judá, e ali deixou o seu criado."}, {"tela": "Ele, porém, andou pelo deserto o caminho dum dia, e veio, e se assentou debaixo dum junípero;", "voz": "Ele, porém, andou pelo deserto o caminho dum dia, e veio, e se assentou debaixo dum junípero;"}, {"tela": "pediu para si a morte e disse:", "voz": "pediu para si a morte e disse:"}, {"tela": "Basta;", "voz": "Basta;"}, {"tela": "tira, Jeová, a minha vida, porque eu não sou melhor do que meus pais.", "voz": "tira, Jeová, a minha vida, porque eu não sou melhor do que meus pais."}, {"tela": "Deitou-se e dormiu debaixo de um junípero;", "voz": "Deitou-se e dormiu debaixo de um junípero;"}, {"tela": "eis que um anjo o tocou e lhe disse:", "voz": "eis que um anjo o tocou e lhe disse:"}, {"tela": "Levanta-te e come.", "voz": "Levanta-te e come."}, {"tela": "Olhou ele e viu junto à cabeça um pão cozido sobre as brasas e uma botija de água.", "voz": "Olhou ele e viu junto à cabeça um pão cozido sobre as brasas e uma botija de água."}, {"tela": "Comeu, e bebeu, e tornou a deitar-se.", "voz": "Comeu, e bebeu, e tornou a deitar-se."}, {"tela": "Voltou segunda vez o anjo de Jeová, e tocou-o, e disse-lhe:", "voz": "Voltou segunda vez o anjo de Jeová, e tocou-o, e disse-lhe:"}, {"tela": "Levanta-te e come, porque a viagem é demasiado longa para ti.", "voz": "Levanta-te e come, porque a viagem é demasiado longa para ti."}, {"tela": "Levantou-se, e comeu, e bebeu, e, com a força daquela comida,", "voz": "Levantou-se, e comeu, e bebeu, e, com a força daquela comida,"}, {"tela": "caminhou quarenta dias e quarenta noites até Horebe, o monte de Deus.", "voz": "caminhou quarenta dias e quarenta noites até Horebe, o monte de Deus."}]}, {"t": "1 Reis 19, versículos 9 a 14", "frases": [{"tela": "Entrou ali numa caverna, onde pousou.", "voz": "Entrou ali numa caverna, onde pousou."}, {"tela": "Eis que lhe veio a palavra de Jeová, e lhe disse:", "voz": "Eis que lhe veio a palavra de Jeová, e lhe disse:"}, {"tela": "Que fazes aqui, Elias?", "voz": "Que fazes aqui, Elias?"}, {"tela": "Ele respondeu:", "voz": "Ele respondeu:"}, {"tela": "Tenho sido zeloso por Jeová, Deus dos Exércitos,", "voz": "Tenho sido zeloso por Jeová, Deus dos Exércitos,"}, {"tela": "porque os filhos de Israel deixaram a tua aliança,", "voz": "porque os filhos de Israel deixaram a tua aliança,"}, {"tela": "derrubaram os teus altares e mataram à espada os teus profetas;", "voz": "derrubaram os teus altares e mataram à espada os teus profetas;"}, {"tela": "eu, somente eu, fiquei, e procuram tirar-me a vida.", "voz": "eu, somente eu, fiquei, e procuram tirar-me a vida."}, {"tela": "Foi-lhe dito:", "voz": "Foi-lhe dito:"}, {"tela": "Sai para fora e põe-te no monte, diante de Jeová.", "voz": "Sai para fora e põe-te no monte, diante de Jeová."}, {"tela": "Eis que passava Jeová, e um grande e forte vento fendia os montes e esmigalhava as", "voz": "Eis que passava Jeová, e um grande e forte vento fendia os montes e esmigalhava as"}, {"tela": "penhas diante dele;", "voz": "penhas diante dele;"}, {"tela": "porém Jeová não estava no vento;", "voz": "porém Jeová não estava no vento;"}, {"tela": "depois do vento, um terremoto;", "voz": "depois do vento, um terremoto;"}, {"tela": "porém Jeová não estava no terremoto;", "voz": "porém Jeová não estava no terremoto;"}, {"tela": "depois do terremoto, um fogo;", "voz": "depois do terremoto, um fogo;"}, {"tela": "porém Jeová não estava no fogo;", "voz": "porém Jeová não estava no fogo;"}, {"tela": "e, depois do fogo, uma voz dum suave silêncio.", "voz": "e, depois do fogo, uma voz dum suave silêncio."}, {"tela": "Ouvindo-a Elias, envolveu o rosto na sua capa e saindo para fora, pôs-se à entrada da caverna.", "voz": "Ouvindo-a Elias, envolveu o rosto na sua capa e saindo para fora, pôs-se à entrada da caverna."}, {"tela": "Eis que lhe veio uma voz e lhe disse:", "voz": "Eis que lhe veio uma voz e lhe disse:"}, {"tela": "Que fazes aqui, Elias?", "voz": "Que fazes aqui, Elias?"}, {"tela": "Ele respondeu:", "voz": "Ele respondeu:"}, {"tela": "Tenho sido zeloso por Jeová, Deus de Israel,", "voz": "Tenho sido zeloso por Jeová, Deus de Israel,"}, {"tela": "porque os filhos de Israel deixaram a tua aliança,", "voz": "porque os filhos de Israel deixaram a tua aliança,"}, {"tela": "derrubaram os teus altares e mataram à espada os teus profetas;", "voz": "derrubaram os teus altares e mataram à espada os teus profetas;"}, {"tela": "eu, somente eu, fiquei, e procuram tirar-me a vida.", "voz": "eu, somente eu, fiquei, e procuram tirar-me a vida."}]}, {"t": "1 Reis 19, versículos 15 a 21", "frases": [{"tela": "Disse-lhe Jeová:", "voz": "Disse-lhe Jeová:"}, {"tela": "Vai e torna ao teu caminho pelo deserto de Damasco;", "voz": "Vai e torna ao teu caminho pelo deserto de Damasco;"}, {"tela": "quando lá chegares, ungirás a Hazael em rei sobre a Síria.", "voz": "quando lá chegares, ungirás a Hazael em rei sobre a Síria."}, {"tela": "A Jeú, filho de Ninsi, ungi-lo-ás rei sobre Israel;", "voz": "A Jeú, filho de Ninsi, ungi-lo-ás rei sobre Israel;"}, {"tela": "e a Eliseu, filho de Safate de Abel-Meolá, ungi-lo-ás para ser profeta em teu lugar.", "voz": "e a Eliseu, filho de Safate de Abel-Meolá, ungi-lo-ás para ser profeta em teu lugar."}, {"tela": "Quem escapar da espada de Hazael, Jeú o matará;", "voz": "Quem escapar da espada de Hazael, Jeú o matará;"}, {"tela": "e quem escapar da espada de Jeú, Eliseu o matará.", "voz": "e quem escapar da espada de Jeú, Eliseu o matará."}, {"tela": "Todavia, hei de reservar para mim sete mil em Israel;", "voz": "Todavia, hei de reservar para mim sete mil em Israel;"}, {"tela": "todos os joelhos que se não dobraram a Baal e toda boca que o não beijou.", "voz": "todos os joelhos que se não dobraram a Baal e toda boca que o não beijou."}, {"tela": "Partiu dali Elias e achou Eliseu, filho de Safate,", "voz": "Partiu dali Elias e achou Eliseu, filho de Safate,"}, {"tela": "que andava lavrando com doze juntas de bois à sua frente, estando ele com a duodécima;", "voz": "que andava lavrando com doze juntas de bois à sua frente, estando ele com a duodécima;"}, {"tela": "chegando-se Elias a Eliseu, lançou a sua capa sobre ele.", "voz": "chegando-se Elias a Eliseu, lançou a sua capa sobre ele."}, {"tela": "Deixando este os bois, correu após Elias e disse:", "voz": "Deixando este os bois, correu após Elias e disse:"}, {"tela": "Permite-me beijar a meu pai e a minha mãe, e então te seguirei.", "voz": "Permite-me beijar a meu pai e a minha mãe, e então te seguirei."}, {"tela": "Elias respondeu-lhe:", "voz": "Elias respondeu-lhe:"}, {"tela": "Torna a voltar, pois que te fiz eu?", "voz": "Torna a voltar, pois que te fiz eu?"}, {"tela": "Voltou Eliseu de seguir a Elias, e tomou a junta de bois, e matou-os, e,", "voz": "Voltou Eliseu de seguir a Elias, e tomou a junta de bois, e matou-os, e,"}, {"tela": "com os aparelhos dos bois, cozeu as carnes, e deu-as ao povo, e comeram.", "voz": "com os aparelhos dos bois, cozeu as carnes, e deu-as ao povo, e comeram."}, {"tela": "Então, se levantou, seguiu a Elias e o servia.", "voz": "Então, se levantou, seguiu a Elias e o servia."}]}];
+const EXPL = [{"t": "O que aconteceu", "frases": [{"tela": "Depois da grande vitória no monte Carmelo, quando Deus respondeu com fogo,", "voz": "Depois da grande vitória no monte Carmelo, quando Deus respondeu com fogo,"}, {"tela": "Elias recebeu uma ameaça da rainha Jezabel (1Rs 19.2).", "voz": "Elias recebeu uma ameaça da rainha Jezabel, conforme Primeiro Reis, capítulo dezenove, versículo dois."}, {"tela": "O profeta que tinha enfrentado quatrocentos e cinquenta profetas de Baal fugiu com medo.", "voz": "O profeta que tinha enfrentado quatrocentos e cinquenta profetas de Baal fugiu com medo."}, {"tela": "Ele andou um dia inteiro pelo deserto, sentou-se debaixo de um junípero,", "voz": "Ele andou um dia inteiro pelo deserto, sentou-se debaixo de um junípero,"}, {"tela": "que é um arbusto do deserto, e disse a Deus que não aguentava mais (1Rs 19.4).", "voz": "que é um arbusto do deserto, e disse a Deus que não aguentava mais, conforme Primeiro Reis, capítulo dezenove, versículo quatro."}, {"tela": "Elias estava esgotado.", "voz": "Elias estava esgotado."}, {"tela": "Ele sentia que tinha feito tudo o que podia e que nada tinha mudado.", "voz": "Ele sentia que tinha feito tudo o que podia e que nada tinha mudado."}, {"tela": "Então Deus agiu com carinho.", "voz": "Então Deus agiu com carinho."}, {"tela": "Um anjo tocou Elias, e junto à cabeça dele havia um pão assado nas brasas e uma botija de água.", "voz": "Um anjo tocou Elias, e junto à cabeça dele havia um pão assado nas brasas e uma botija de água."}, {"tela": "Elias comeu, bebeu e dormiu.", "voz": "Elias comeu, bebeu e dormiu."}, {"tela": "O anjo voltou outra vez e disse que a viagem seria longa (1Rs 19.5-7).", "voz": "O anjo voltou outra vez e disse que a viagem seria longa, conforme Primeiro Reis, capítulo dezenove, versículos cinco a sete."}, {"tela": "Com a força daquela comida, Elias caminhou quarenta dias e quarenta noites até o monte", "voz": "Com a força daquela comida, Elias caminhou quarenta dias e quarenta noites até o monte"}, {"tela": "Horebe, o mesmo monte onde Deus tinha falado com Moisés (1Rs 19.8).", "voz": "Horebe, o mesmo monte onde Deus tinha falado com Moisés, conforme Primeiro Reis, capítulo dezenove, versículo oito."}, {"tela": "Lá, Deus perguntou o que ele estava fazendo ali.", "voz": "Lá, Deus perguntou o que ele estava fazendo ali."}, {"tela": "Passou um vento forte, depois um terremoto e depois um fogo,", "voz": "Passou um vento forte, depois um terremoto e depois um fogo,"}, {"tela": "mas o Senhor não estava em nenhum deles.", "voz": "mas o Senhor não estava em nenhum deles."}, {"tela": "Por fim veio um som suave, quase um silêncio, e Deus falou com o profeta (1Rs 19.11-13).", "voz": "Por fim veio um som suave, quase um silêncio, e Deus falou com o profeta, conforme Primeiro Reis, capítulo dezenove, versículos onze a treze."}, {"tela": "Deus mostrou que ainda havia sete mil pessoas fiéis em Israel (1Rs 19.18).", "voz": "Deus mostrou que ainda havia sete mil pessoas fiéis em Israel, conforme Primeiro Reis, capítulo dezenove, versículo dezoito."}, {"tela": "E deu a Elias uma nova missão, com um companheiro para caminhar com ele,", "voz": "E deu a Elias uma nova missão, com um companheiro para caminhar com ele,"}, {"tela": "o jovem Eliseu (1Rs 19.15-21).", "voz": "o jovem Eliseu, conforme Primeiro Reis, capítulo dezenove, versículos quinze a vinte e um."}]}, {"t": "O que aprendemos", "frases": [{"tela": "Esta história ensina que até os servos fiéis podem passar por dias de muita fraqueza.", "voz": "Esta história ensina que até os servos fiéis podem passar por dias de muita fraqueza."}, {"tela": "O cansaço e o medo não apagam o nosso relacionamento com Deus.", "voz": "O cansaço e o medo não apagam o nosso relacionamento com Deus."}, {"tela": "O Senhor não repreendeu Elias.", "voz": "O Senhor não repreendeu Elias."}, {"tela": "Primeiro, cuidou do corpo dele, com comida, água e descanso, e só depois falou ao seu coração.", "voz": "Primeiro, cuidou do corpo dele, com comida, água e descanso, e só depois falou ao seu coração."}, {"tela": "A restauração começa pelo corpo para alcançar o coração.", "voz": "A restauração começa pelo corpo para alcançar o coração."}, {"tela": "Deus também nos ensina que nem sempre Ele se mostra de forma barulhenta.", "voz": "Deus também nos ensina que nem sempre Ele se mostra de forma barulhenta."}, {"tela": "Muitas vezes Ele fala na quietude, na oração e num momento de silêncio.", "voz": "Muitas vezes Ele fala na quietude, na oração e num momento de silêncio."}, {"tela": "E Deus corrigiu a visão de Elias.", "voz": "E Deus corrigiu a visão de Elias."}, {"tela": "Ele não estava sozinho, e a obra de Deus não depende de uma única pessoa.", "voz": "Ele não estava sozinho, e a obra de Deus não depende de uma única pessoa."}, {"tela": "Por isso, a lição nos convida a olhar com misericórdia para quem está cansado ou", "voz": "Por isso, a lição nos convida a olhar com misericórdia para quem está cansado ou"}, {"tela": "abatido, sem julgamentos.", "voz": "abatido, sem julgamentos."}, {"tela": "Deus pode agir por meio da oração, da comunhão da igreja,", "voz": "Deus pode agir por meio da oração, da comunhão da igreja,"}, {"tela": "do descanso e também do cuidado médico.", "voz": "do descanso e também do cuidado médico."}]}, {"t": "Onde está Cristo neste texto", "frases": [{"tela": "Jesus convida todos os cansados e sobrecarregados a irem até Ele,", "voz": "Jesus convida todos os cansados e sobrecarregados a irem até Ele,"}, {"tela": "e promete descanso para a alma (Mt 11.28-30).", "voz": "e promete descanso para a alma, conforme Mateus, capítulo onze, versículos vinte e oito a trinta."}, {"tela": "Assim como Elias passou quarenta dias no deserto,", "voz": "Assim como Elias passou quarenta dias no deserto,"}, {"tela": "Jesus também passou quarenta dias no deserto, e anjos vieram servi-lo (Mt 4.1-11).", "voz": "Jesus também passou quarenta dias no deserto, e anjos vieram servi-lo, conforme Mateus, capítulo quatro, versículos um a onze."}, {"tela": "Jesus conhece o nosso cansaço por dentro.", "voz": "Jesus conhece o nosso cansaço por dentro."}, {"tela": "E o mesmo Elias que se achava sozinho aparece, muitos séculos depois, ao lado de Jesus,", "voz": "E o mesmo Elias que se achava sozinho aparece, muitos séculos depois, ao lado de Jesus,"}, {"tela": "no monte da transfiguração (Mt 17.3).", "voz": "no monte da transfiguração, conforme Mateus, capítulo dezessete, versículo três."}, {"tela": "Em Cristo, ninguém que confia em Deus está esquecido.", "voz": "Em Cristo, ninguém que confia em Deus está esquecido."}]}, {"t": "Para levar para a vida", "frases": [{"tela": "Pense com calma nestas perguntas.", "voz": "Pense com calma nestas perguntas."}, {"tela": "O que Deus deseja restaurar na sua vida hoje?", "voz": "O que Deus deseja restaurar na sua vida hoje?"}, {"tela": "Em que momento o medo ou o cansaço fizeram você enxergar as coisas piores do que elas eram?", "voz": "Em que momento o medo ou o cansaço fizeram você enxergar as coisas piores do que elas eram?"}, {"tela": "O desafio desta semana tem duas partes.", "voz": "O desafio desta semana tem duas partes."}, {"tela": "Primeiro, olhe para a sua rotina diante de Deus e escolha uma atitude para descansar", "voz": "Primeiro, olhe para a sua rotina diante de Deus e escolha uma atitude para descansar"}, {"tela": "melhor e orar com calma.", "voz": "melhor e orar com calma."}, {"tela": "Depois, procure uma pessoa que esteja desanimada e ofereça uma palavra de ânimo,", "voz": "Depois, procure uma pessoa que esteja desanimada e ofereça uma palavra de ânimo,"}, {"tela": "uma oração ou um gesto de cuidado.", "voz": "uma oração ou um gesto de cuidado."}, {"tela": "Se você ou alguém perto de você estiver sem forças, não fique sozinho.", "voz": "Se você ou alguém perto de você estiver sem forças, não fique sozinho."}, {"tela": "Converse com a família, com o pastor ou com um profissional de saúde.", "voz": "Converse com a família, com o pastor ou com um profissional de saúde."}, {"tela": "O CVV atende pelo telefone 188, a qualquer hora do dia ou da noite.", "voz": "O CVV atende pelo telefone um, oito, oito, a qualquer hora do dia ou da noite."}, {"tela": "Que o Senhor, que cuidou de Elias com tanto amor, cuide também de você.", "voz": "Que o Senhor, que cuidou de Elias com tanto amor, cuide também de você."}, {"tela": "Amém.", "voz": "Amém."}]}];
+const RESUMO = document.getElementById('frase').textContent;
+const LABEL={bBib:"Texto bíblico",bExp:"Explicação"};
+const $=i=>document.getElementById(i);
+let som=true; try{som=localStorage.getItem('som')!=='0'}catch(e){}
+const synth=window.speechSynthesis; let voz=null, ativo=null, fila=[], idx=0;
+const FEM=['Francisca','Thalita','Leila','Yara','Elza','Giovanna','Manuela','Brenda','Luciana','Fernanda','Maria','Vitoria','Female','Feminin'];
+function score(v){const n=v.name;let s=0;FEM.forEach((p,i)=>{if(n.includes(p))s+=100-i});if(/Natural|Online|Neural|Premium|Enhanced/i.test(n))s+=20;if(/Google/i.test(n))s-=60;if(/Antonio|Donato|Fabio|Humberto|Julio|Nicolau|Valerio|Daniel|Felipe|Ricardo|Male/i.test(n))s-=200;return s}
+function escolherVoz(){ if(!synth) return; const vs=synth.getVoices().filter(v=>/^pt(-|_)BR/i.test(v.lang)); voz=vs.sort((a,b)=>score(b)-score(a))[0]||null }
+if(synth){escolherVoz(); synth.onvoiceschanged=escolherVoz}
+let ctx=null;
+function sino(sobe){ if(!som) return; try{ ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+  (sobe?[523.25,659.25,783.99]:[783.99,659.25,523.25]).forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;
+   const t=ctx.currentTime+i*0.14;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.06,t+0.03);g.gain.exponentialRampToValueAtTime(0.0001,t+0.6);
+   o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+0.65)}); }catch(e){} }
+function montar(blocos){ fila=[]; blocos.forEach(b=>b.frases.forEach(f=>fila.push({t:b.t,tela:f.tela,voz:f.voz}))) }
+let FS=22;
+function ajustarFonte(){ const el=$('frase'), med=$('medida'); const W=el.clientWidth, H=el.clientHeight; if(!W||!H) return;
+  med.style.width=W+'px'; const textos=[RESUMO].concat(TODOS); let lo=14, hi=34;
+  const cabe=f=>{ med.style.fontSize=f+'px'; for(const t of textos){ med.textContent=t; if(med.scrollHeight>H||med.scrollWidth>W) return false } return true };
+  while(hi-lo>0.5){ const m=(lo+hi)/2; if(cabe(m)) lo=m; else hi=m } FS=Math.floor(lo); el.style.fontSize=FS+'px' }
+function mostrarFrase(it,n,tot){ $('parte').textContent=it?it.t:'Resumo'; $('cont').textContent=it?(n+' de '+tot):''; $('prog').style.width=it?(100*n/tot)+'%':'0';
+  $('frase').textContent=it?it.tela:RESUMO }
+let token=0, quieto=0;
+function modoLeitura(on){ $('menu').hidden=on; $('controles').hidden=!on }
+function parar(){ token++; if(synth) synth.cancel(); ativo=null; modoLeitura(false) }
+function terminar(){ parar(); sino(false); mostrarFrase(null) }
+function falar(){ if(!ativo) return; if(idx>=fila.length){ terminar(); return }
+  const tk=++token; const it=fila[idx]; mostrarFrase(it,idx+1,fila.length); quieto=0;
+  const u=new SpeechSynthesisUtterance(it.voz); u.lang='pt-BR'; if(voz) u.voice=voz; u.rate=0.86; u.pitch=1; u.volume=1;
+  const prox=()=>{ if(tk===token&&ativo){ token++; idx++; const novaParte=idx<fila.length&&fila[idx].t!==it.t; setTimeout(falar,novaParte?900:420) } }; u.onend=prox; u.onerror=e=>{ if(e.error!=='interrupted'&&e.error!=='canceled') prox() };
+  synth.cancel(); synth.speak(u) }
+setInterval(()=>{ if(!ativo||!synth) return; if(synth.speaking||synth.pending){quieto=0;return} if(++quieto>=6){ quieto=0; token++; idx++; falar() } },500);
+function iniciar(id,blocos){ parar(); montar(blocos); idx=0;
+  if(!synth){ $('frase').textContent='Este aparelho não lê em voz alta. Peça ajuda para abrir a página em outro navegador.'; return }
+  try{ const z=new SpeechSynthesisUtterance(' '); z.volume=0; synth.speak(z) }catch(e){}
+  if(!voz) escolherVoz(); ativo=id; modoLeitura(true); mostrarFrase(fila[0],1,fila.length); sino(true);
+  const tk=++token; setTimeout(()=>{ if(tk===token) falar() }, som?900:150) }
+$('bBib').addEventListener('click',()=>iniciar('bBib',BIB));
+$('bExp').addEventListener('click',()=>iniciar('bExp',EXPL));
+$('bParar').addEventListener('click',()=>{ parar(); mostrarFrase(null) });
+$('bVoltar').addEventListener('click',()=>{ if(!ativo) return; idx=Math.max(0,idx-1); falar() });
+$('bAvancar').addEventListener('click',()=>{ if(!ativo) return; idx++; falar() });
+function pintarSom(){$('bSom').setAttribute('aria-pressed',String(som));$('bSom').querySelector('.lb').textContent=som?'Sons ligados':'Sons desligados'}
+$('bSom').addEventListener('click',()=>{som=!som;try{localStorage.setItem('som',som?'1':'0')}catch(e){}pintarSom();if(som)sino(true)});
+const TODOS=[]; [BIB,EXPL].forEach(L=>{ montar(L); fila.forEach(f=>TODOS.push(f.tela)) }); fila=[];
+pintarSom(); ajustarFonte(); addEventListener('resize',ajustarFonte);
+if(document.fonts) document.fonts.ready.then(ajustarFonte);
+}
+</script>
+</body>
+</html>
