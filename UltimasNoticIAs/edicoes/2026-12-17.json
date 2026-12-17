@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-17",
+  "edicao": 15,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Educação",
+    "titulo": "Quase metade dos professores da rede pública usa IA para preparar aulas, mas só 15% recebem formação sobre o tema",
+    "resumo": "Pesquisa do Datafolha para o Todos Pela Educação, divulgada em 15 de dezembro, mostra que cerca de 47% dos professores da rede pública brasileira usam ferramentas de inteligência artificial sempre ou com frequência para planejar aulas e preparar materiais pedagógicos. A formação, porém, não acompanha o uso: apenas 15% dizem que os cursos de formação continuada que recebem tratam de IA. Segundo a reportagem, as secretarias de educação ainda não incluíram o preparo para a IA nessas formações. O levantamento também aponta que 51% dos professores discordam que as licenciaturas preparem bem os futuros docentes, e que 86% dos professores do ensino médio consideram os cursos presenciais melhores que os a distância. **O que muda para você:** se você já usa IA nas aulas, vale cobrar da sua rede formação específica e trocar experiências com colegas, para usar a ferramenta com segurança e senso crítico.",
+    "fonte": "O Povo",
+    "url": "https://www.opovo.com.br/noticias/brasil/2026/12/15/quase-metade-dos-professores-do-brasil-usa-ia-para-preparar-aulas-e-materiais-diz-pesquisa.html"
+  },
+  "destaques": [
+    {"numero": "47%", "texto": "dos professores da rede pública usam IA sempre ou com frequência para planejar aulas"},
+    {"numero": "15 min", "texto": "de rolagem seguida já disparam um aviso de pausa para adolescentes no Instagram"},
+    {"numero": "0,3 a 1", "texto": "ponto ao ano é o que a IA somou à produtividade dos EUA, estima a Anthropic"}
+  ],
+  "secoes": [
+    {
+      "nome": "Redes sociais",
+      "noticias": [
+        {
+          "chapeu": "Adolescentes",
+          "titulo": "Instagram e Facebook passam a sugerir pausas a adolescentes e pedem que TikTok e YouTube façam o mesmo",
+          "resumo": "A Meta começou a mostrar avisos de pausa para adolescentes de 13 a 17 anos no Instagram e no Facebook depois de 15 minutos de uso contínuo e depois de 60 a 90 minutos de uso acumulado no dia, segundo o Washington Times. A empresa também lançou um controle para os pais que faz o feed dos filhos mostrar apenas posts de quem eles seguem, em ordem cronológica, sem recomendações do algoritmo. As mudanças fazem parte de um acordo com procuradores estaduais dos Estados Unidos e devem valer até o fim de dezembro nos estados participantes. A Meta pediu que TikTok e YouTube adotem proteções parecidas, alegando que, juntos, eles concentram quase 70% do uso de redes sociais pelos adolescentes. **O que muda para você:** a regra vale nos EUA, mas pais e professores já podem usar as ferramentas de supervisão e limite de tempo disponíveis no Brasil.",
+          "fonte": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/meta-begins-scroll-break-prompts-teens-additional-settlement-forced/"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Trabalho",
+          "titulo": "IA já soma até 1 ponto ao ano à produtividade dos EUA, mas não mexeu nos salários, diz estudo da Anthropic",
+          "resumo": "Um novo relatório do Índice Econômico da Anthropic, empresa que cria o Claude, publicado em 15 de dezembro, estima que a inteligência artificial tem acrescentado entre 0,3 e 1 ponto percentual por ano ao crescimento da produtividade do trabalho nos Estados Unidos desde 2025. A própria empresa chama o número de estimativa cautelosa. Segundo o relatório, a IA ainda não teve efeito visível sobre o desemprego nem sobre os salários. Em novembro de 2025, a Anthropic havia projetado que os modelos atuais poderiam elevar o crescimento da produtividade americana em 1,8% ao ano na próxima década. Vale lembrar que o estudo é de uma empresa que vende IA. **O que muda para você:** a IA já ajuda a fazer mais em menos tempo, mas esse ganho ainda não chegou ao bolso de quem trabalha; aprender a usá-la bem segue sendo um diferencial.",
+          "fonte": "Anthropic",
+          "url": "https://anthropic.com/research/economic-index-december-2026-report"
+        }
+      ]
+    }
+  ]
+}

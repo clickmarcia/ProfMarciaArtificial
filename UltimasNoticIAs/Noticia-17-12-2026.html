@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — quinta-feira, 17 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 15</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>quinta-feira, 17 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 3 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Educação</div>
+      <h2><a href="https://www.opovo.com.br/noticias/brasil/2026/12/15/quase-metade-dos-professores-do-brasil-usa-ia-para-preparar-aulas-e-materiais-diz-pesquisa.html">Quase metade dos professores da rede pública usa IA para preparar aulas, mas só 15% recebem formação sobre o tema</a></h2>
+      <p class="resumo">Pesquisa do Datafolha para o Todos Pela Educação, divulgada em 15 de dezembro, mostra que cerca de 47% dos professores da rede pública brasileira usam ferramentas de inteligência artificial sempre ou com frequência para planejar aulas e preparar materiais pedagógicos. A formação, porém, não acompanha o uso: apenas 15% dizem que os cursos de formação continuada que recebem tratam de IA. Segundo a reportagem, as secretarias de educação ainda não incluíram o preparo para a IA nessas formações. O levantamento também aponta que 51% dos professores discordam que as licenciaturas preparem bem os futuros docentes, e que 86% dos professores do ensino médio consideram os cursos presenciais melhores que os a distância. <strong>O que muda para você:</strong> se você já usa IA nas aulas, vale cobrar da sua rede formação específica e trocar experiências com colegas, para usar a ferramenta com segurança e senso crítico.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.opovo.com.br/noticias/brasil/2026/12/15/quase-metade-dos-professores-do-brasil-usa-ia-para-preparar-aulas-e-materiais-diz-pesquisa.html">O Povo</a>
+    <span class="url">https://www.opovo.com.br/noticias/brasil/2026/12/15/quase-metade-dos-professores-do-brasil-usa-ia-para-preparar-aulas-e-materiais-diz-pesquisa.html</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">47%</span>dos professores da rede pública usam IA sempre ou com frequência para planejar aulas</li><li><span class="num">15 min</span>de rolagem seguida já disparam um aviso de pausa para adolescentes no Instagram</li><li><span class="num">0,3 a 1</span>ponto ao ano é o que a IA somou à produtividade dos EUA, estima a Anthropic</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Redes sociais</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Adolescentes</div>
+    <h3><a href="https://www.washingtontimes.com/news/2026/dec/16/meta-begins-scroll-break-prompts-teens-additional-settlement-forced/">Instagram e Facebook passam a sugerir pausas a adolescentes e pedem que TikTok e YouTube façam o mesmo</a></h3>
+    <p class="resumo">A Meta começou a mostrar avisos de pausa para adolescentes de 13 a 17 anos no Instagram e no Facebook depois de 15 minutos de uso contínuo e depois de 60 a 90 minutos de uso acumulado no dia, segundo o Washington Times. A empresa também lançou um controle para os pais que faz o feed dos filhos mostrar apenas posts de quem eles seguem, em ordem cronológica, sem recomendações do algoritmo. As mudanças fazem parte de um acordo com procuradores estaduais dos Estados Unidos e devem valer até o fim de dezembro nos estados participantes. A Meta pediu que TikTok e YouTube adotem proteções parecidas, alegando que, juntos, eles concentram quase 70% do uso de redes sociais pelos adolescentes. <strong>O que muda para você:</strong> a regra vale nos EUA, mas pais e professores já podem usar as ferramentas de supervisão e limite de tempo disponíveis no Brasil.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.washingtontimes.com/news/2026/dec/16/meta-begins-scroll-break-prompts-teens-additional-settlement-forced/">The Washington Times</a>
+    <span class="url">https://www.washingtontimes.com/news/2026/dec/16/meta-begins-scroll-break-prompts-teens-additional-settlement-forced/</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Trabalho</div>
+    <h3><a href="https://anthropic.com/research/economic-index-december-2026-report">IA já soma até 1 ponto ao ano à produtividade dos EUA, mas não mexeu nos salários, diz estudo da Anthropic</a></h3>
+    <p class="resumo">Um novo relatório do Índice Econômico da Anthropic, empresa que cria o Claude, publicado em 15 de dezembro, estima que a inteligência artificial tem acrescentado entre 0,3 e 1 ponto percentual por ano ao crescimento da produtividade do trabalho nos Estados Unidos desde 2025. A própria empresa chama o número de estimativa cautelosa. Segundo o relatório, a IA ainda não teve efeito visível sobre o desemprego nem sobre os salários. Em novembro de 2025, a Anthropic havia projetado que os modelos atuais poderiam elevar o crescimento da produtividade americana em 1,8% ao ano na próxima década. Vale lembrar que o estudo é de uma empresa que vende IA. <strong>O que muda para você:</strong> a IA já ajuda a fazer mais em menos tempo, mas esse ganho ainda não chegou ao bolso de quem trabalha; aprender a usá-la bem segue sendo um diferencial.</p>
+    <p class="link">Leia a notícia completa: <a href="https://anthropic.com/research/economic-index-december-2026-report">Anthropic</a>
+    <span class="url">https://anthropic.com/research/economic-index-december-2026-report</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.
+  </footer>
+</body></html>
