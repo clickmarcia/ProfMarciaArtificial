@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — sexta-feira, 18 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 16</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>sexta-feira, 18 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 3 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Educação</div>
+      <h2><a href="https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/">Google fecha acordo de US$ 1 bilhão com governo dos EUA e vai deixar escolas e pais desligarem a IA</a></h2>
+      <p class="resumo">A Comissão Federal de Comércio dos Estados Unidos (FTC) anunciou em 16 de dezembro um acordo de US$ 1 bilhão com o Google, o maior da história da lei americana de privacidade infantil. Segundo a FTC, o Google liberou em maio de 2025 o Gemini para crianças com menos de 13 anos sem avisar bem os pais que o chatbot ficaria ligado, e sem opção para desligar a busca com IA. Pelo acordo, o Google terá de oferecer aos pais um botão para ligar e desligar o Gemini, manter a IA desligada por padrão em contas escolares, oferecer uma versão da busca sem os recursos de IA e apagar dados coletados de crianças. O acordo ainda precisa ser aprovado por um juiz. <strong>O que muda para você:</strong> vale nos EUA, mas reforça que escolas e famílias podem e devem escolher quando a IA entra na vida das crianças.</p>
+      <p class="link">Leia a notícia completa: <a href="https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/">Fortune</a>
+    <span class="url">https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">US$ 1 bi</span>é o valor do acordo do Google com a FTC, recorde da lei de privacidade infantil dos EUA</li><li><span class="num">2.950</span>anúncios de golpe com a imagem de Drauzio Varella foram achados pelo NetLab-UFRJ em um ano</li><li><span class="num">4</span>estados americanos processam laboratórios de IA para frear novos modelos</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Redes sociais</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Golpes</div>
+    <h3><a href="https://www.cartacapital.com.br/tecnologia/drauzio-varella-cobra-na-justica-bloqueio-previo-de-anuncios-falsos-na-meta/">Drauzio Varella processa a Meta por anúncios falsos feitos com IA e obtém primeira decisão favorável</a></h3>
+    <p class="resumo">O médico Drauzio Varella acionou a Justiça de São Paulo contra a Meta por anúncios fraudulentos que imitam sua imagem e sua voz com inteligência artificial no Facebook, no Instagram e no WhatsApp. Ele pede que a empresa impeça a aprovação desses anúncios, em vez de só removê-los depois de denúncias, além de indenização e multa de R$ 10 mil por anúncio mantido. Em decisão liminar, a juíza Adriana Cardoso dos Reis, da 37ª Vara Cível, mandou a Meta preservar os dados dos anúncios e dos anunciantes e informar, em cinco dias, os números de WhatsApp usados nos golpes. O bloqueio prévio será analisado ao longo do processo. Um levantamento do NetLab-UFRJ achou 7.970 anúncios de golpes com celebridades em um ano; 2.950 usavam Drauzio. <strong>O que muda para você:</strong> médico famoso vendendo remédio em anúncio é sinal de golpe; não compre e denuncie.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.cartacapital.com.br/tecnologia/drauzio-varella-cobra-na-justica-bloqueio-previo-de-anuncios-falsos-na-meta/">CartaCapital</a>
+    <span class="url">https://www.cartacapital.com.br/tecnologia/drauzio-varella-cobra-na-justica-bloqueio-previo-de-anuncios-falsos-na-meta/</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Justiça</div>
+    <h3><a href="https://axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai">Quatro estados dos EUA processam OpenAI, Anthropic, Google, Meta e laboratórios chineses para frear novos modelos de IA</a></h3>
+    <p class="resumo">Os procuradores-gerais de Rhode Island, Kentucky, Novo México e New Hampshire, dois democratas e dois republicanos, entraram em 16 de dezembro com uma ação na Justiça federal contra empresas que desenvolvem os modelos de IA mais avançados. Entre os réus estão OpenAI, Anthropic, Google, Meta e SpaceX, além das chinesas Alibaba, DeepSeek, Moonshot AI e Z.ai. Os estados afirmam que esse desenvolvimento é uma atividade anormalmente perigosa e pedem uma liminar para suspender o treinamento de novos modelos até que as empresas demonstrem segurança, além de monitores indicados pela Justiça e a divulgação obrigatória de incidentes. A ação não pede indenização. As empresas não comentaram de imediato. <strong>O que muda para você:</strong> estados tentam frear na Justiça a corrida da IA, e o resultado pode mudar o ritmo dos lançamentos que chegam aos nossos celulares.</p>
+    <p class="link">Leia a notícia completa: <a href="https://axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai">Axios</a>
+    <span class="url">https://axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.
+  </footer>
+</body></html>

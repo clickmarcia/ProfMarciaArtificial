@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-18",
+  "edicao": 16,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Educação",
+    "titulo": "Google fecha acordo de US$ 1 bilhão com governo dos EUA e vai deixar escolas e pais desligarem a IA",
+    "resumo": "A Comissão Federal de Comércio dos Estados Unidos (FTC) anunciou em 16 de dezembro um acordo de US$ 1 bilhão com o Google, o maior da história da lei americana de privacidade infantil. Segundo a FTC, o Google liberou em maio de 2025 o Gemini para crianças com menos de 13 anos sem avisar bem os pais que o chatbot ficaria ligado, e sem opção para desligar a busca com IA. Pelo acordo, o Google terá de oferecer aos pais um botão para ligar e desligar o Gemini, manter a IA desligada por padrão em contas escolares, oferecer uma versão da busca sem os recursos de IA e apagar dados coletados de crianças. O acordo ainda precisa ser aprovado por um juiz. **O que muda para você:** vale nos EUA, mas reforça que escolas e famílias podem e devem escolher quando a IA entra na vida das crianças.",
+    "fonte": "Fortune",
+    "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+  },
+  "destaques": [
+    {"numero": "US$ 1 bi", "texto": "é o valor do acordo do Google com a FTC, recorde da lei de privacidade infantil dos EUA"},
+    {"numero": "2.950", "texto": "anúncios de golpe com a imagem de Drauzio Varella foram achados pelo NetLab-UFRJ em um ano"},
+    {"numero": "4", "texto": "estados americanos processam laboratórios de IA para frear novos modelos"}
+  ],
+  "secoes": [
+    {
+      "nome": "Redes sociais",
+      "noticias": [
+        {
+          "chapeu": "Golpes",
+          "titulo": "Drauzio Varella processa a Meta por anúncios falsos feitos com IA e obtém primeira decisão favorável",
+          "resumo": "O médico Drauzio Varella acionou a Justiça de São Paulo contra a Meta por anúncios fraudulentos que imitam sua imagem e sua voz com inteligência artificial no Facebook, no Instagram e no WhatsApp. Ele pede que a empresa impeça a aprovação desses anúncios, em vez de só removê-los depois de denúncias, além de indenização e multa de R$ 10 mil por anúncio mantido. Em decisão liminar, a juíza Adriana Cardoso dos Reis, da 37ª Vara Cível, mandou a Meta preservar os dados dos anúncios e dos anunciantes e informar, em cinco dias, os números de WhatsApp usados nos golpes. O bloqueio prévio será analisado ao longo do processo. Um levantamento do NetLab-UFRJ achou 7.970 anúncios de golpes com celebridades em um ano; 2.950 usavam Drauzio. **O que muda para você:** médico famoso vendendo remédio em anúncio é sinal de golpe; não compre e denuncie.",
+          "fonte": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/tecnologia/drauzio-varella-cobra-na-justica-bloqueio-previo-de-anuncios-falsos-na-meta/"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Justiça",
+          "titulo": "Quatro estados dos EUA processam OpenAI, Anthropic, Google, Meta e laboratórios chineses para frear novos modelos de IA",
+          "resumo": "Os procuradores-gerais de Rhode Island, Kentucky, Novo México e New Hampshire, dois democratas e dois republicanos, entraram em 16 de dezembro com uma ação na Justiça federal contra empresas que desenvolvem os modelos de IA mais avançados. Entre os réus estão OpenAI, Anthropic, Google, Meta e SpaceX, além das chinesas Alibaba, DeepSeek, Moonshot AI e Z.ai. Os estados afirmam que esse desenvolvimento é uma atividade anormalmente perigosa e pedem uma liminar para suspender o treinamento de novos modelos até que as empresas demonstrem segurança, além de monitores indicados pela Justiça e a divulgação obrigatória de incidentes. A ação não pede indenização. As empresas não comentaram de imediato. **O que muda para você:** estados tentam frear na Justiça a corrida da IA, e o resultado pode mudar o ritmo dos lançamentos que chegam aos nossos celulares.",
+          "fonte": "Axios",
+          "url": "https://axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+        }
+      ]
+    }
+  ]
+}
