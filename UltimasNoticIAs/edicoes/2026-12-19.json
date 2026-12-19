@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-19",
+  "edicao": 17,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Brasil",
+    "titulo": "Câmara aprova urgência e projeto que regula a IA no Brasil pode ir direto ao plenário",
+    "resumo": "A Câmara dos Deputados aprovou na quarta-feira, 16 de dezembro, o regime de urgência para o Projeto de Lei 2.338/2023, que regulamenta o desenvolvimento e o uso da inteligência artificial no país. Foram 298 votos a favor, 154 contra e duas abstenções. Com a urgência, o texto pode ser votado diretamente no plenário, sem passar por todas as etapas nas comissões. O projeto prevê obrigações para as empresas de tecnologia e regras mais rígidas para sistemas de IA considerados de alto risco. Até a votação, porém, o relator, deputado Aguinaldo Ribeiro (PP-PB), ainda não havia apresentado o seu parecer, e representantes do mercado criticaram a pressa. Aprovado pelo Senado em dezembro de 2024, o projeto volta aos senadores se for alterado pela Câmara. **O que muda para você:** a lei pode definir como escolas, plataformas e aplicativos usam IA com os seus dados; vale acompanhar o texto final.",
+    "fonte": "Jornal do Comércio",
+    "url": "https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html"
+  },
+  "destaques": [
+    {"numero": "298", "texto": "deputados votaram a favor da urgência para o projeto de lei da IA"},
+    {"numero": "2 mil+", "texto": "professores de Springfield, nos EUA, assinaram pedido de pausa da IA nas salas de aula"},
+    {"numero": "500 mi", "texto": "de usuários do WhatsApp na Índia, onde a Meta acaba de lançar o Muse"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Professores",
+          "titulo": "Professores de Springfield, nos EUA, pedem dois anos de pausa na IA em sala de aula",
+          "resumo": "O sindicato dos professores de Springfield, no estado americano de Massachusetts, entregou ao distrito escolar uma petição que, segundo a rádio pública WAMC, reúne assinaturas de mais de 2 mil associados. O documento pede que a rede suspenda, por pelo menos 24 meses, a adoção de novas ferramentas de inteligência artificial nas salas de aula. Segundo a presidência do sindicato, o estopim foi a Alpha School, modelo de escola baseado em IA que o distrito planejava testar em uma de suas escolas e que enfrentou resistência de pais e professores. O pedido se soma a outros movimentos de docentes no estado, como o da maior associação de professores de Massachusetts, que defende uma moratória para a IA usada diretamente pelos alunos. **O que muda para você:** o debate mostra que professores querem participar das decisões sobre a IA na escola, antes que ela chegue às salas.",
+          "fonte": "WAMC",
+          "url": "https://www.wamc.org/news/2026-12-18/springfield-mass-teachers-call-on-district-to-pause-classroom-ai-additions-for-two-years"
+        }
+      ]
+    },
+    {
+      "nome": "Redes sociais",
+      "noticias": [
+        {
+          "chapeu": "WhatsApp",
+          "titulo": "Meta leva o assistente Muse à Índia logo depois de tirar rivais do WhatsApp",
+          "resumo": "A Meta lançou em 15 de dezembro o Muse, seu agente de IA, na Índia, maior mercado do WhatsApp, com mais de 500 milhões de usuários. O lançamento veio um dia depois de a empresa retirar do aplicativo assistentes rivais, como o Instinct e o Twin, na Índia e em quase todos os países, com exceção da Europa, do Brasil e da Turquia, onde órgãos reguladores agiram. O Muse chega primeiro ao iPhone e também funciona no WhatsApp; a versão para Android ainda não tem data. Segundo o site The Next Web, cerca de 20 empresas indianas, como Zomato e MakeMyTrip, são parceiras do lançamento. A Meta afirma que a interface comercial do WhatsApp não é destinada a assistentes de IA de uso geral. **O que muda para você:** no Brasil, assistentes de outras empresas seguem no WhatsApp por decisão do Cade, o que preserva a sua liberdade de escolha.",
+          "fonte": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — sábado, 19 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 17</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>sábado, 19 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 3 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Brasil</div>
+      <h2><a href="https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html">Câmara aprova urgência e projeto que regula a IA no Brasil pode ir direto ao plenário</a></h2>
+      <p class="resumo">A Câmara dos Deputados aprovou na quarta-feira, 16 de dezembro, o regime de urgência para o Projeto de Lei 2.338/2023, que regulamenta o desenvolvimento e o uso da inteligência artificial no país. Foram 298 votos a favor, 154 contra e duas abstenções. Com a urgência, o texto pode ser votado diretamente no plenário, sem passar por todas as etapas nas comissões. O projeto prevê obrigações para as empresas de tecnologia e regras mais rígidas para sistemas de IA considerados de alto risco. Até a votação, porém, o relator, deputado Aguinaldo Ribeiro (PP-PB), ainda não havia apresentado o seu parecer, e representantes do mercado criticaram a pressa. Aprovado pelo Senado em dezembro de 2024, o projeto volta aos senadores se for alterado pela Câmara. <strong>O que muda para você:</strong> a lei pode definir como escolas, plataformas e aplicativos usam IA com os seus dados; vale acompanhar o texto final.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html">Jornal do Comércio</a>
+    <span class="url">https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">298</span>deputados votaram a favor da urgência para o projeto de lei da IA</li><li><span class="num">2 mil+</span>professores de Springfield, nos EUA, assinaram pedido de pausa da IA nas salas de aula</li><li><span class="num">500 mi</span>de usuários do WhatsApp na Índia, onde a Meta acaba de lançar o Muse</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Educação</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Professores</div>
+    <h3><a href="https://www.wamc.org/news/2026-12-18/springfield-mass-teachers-call-on-district-to-pause-classroom-ai-additions-for-two-years">Professores de Springfield, nos EUA, pedem dois anos de pausa na IA em sala de aula</a></h3>
+    <p class="resumo">O sindicato dos professores de Springfield, no estado americano de Massachusetts, entregou ao distrito escolar uma petição que, segundo a rádio pública WAMC, reúne assinaturas de mais de 2 mil associados. O documento pede que a rede suspenda, por pelo menos 24 meses, a adoção de novas ferramentas de inteligência artificial nas salas de aula. Segundo a presidência do sindicato, o estopim foi a Alpha School, modelo de escola baseado em IA que o distrito planejava testar em uma de suas escolas e que enfrentou resistência de pais e professores. O pedido se soma a outros movimentos de docentes no estado, como o da maior associação de professores de Massachusetts, que defende uma moratória para a IA usada diretamente pelos alunos. <strong>O que muda para você:</strong> o debate mostra que professores querem participar das decisões sobre a IA na escola, antes que ela chegue às salas.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.wamc.org/news/2026-12-18/springfield-mass-teachers-call-on-district-to-pause-classroom-ai-additions-for-two-years">WAMC</a>
+    <span class="url">https://www.wamc.org/news/2026-12-18/springfield-mass-teachers-call-on-district-to-pause-classroom-ai-additions-for-two-years</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Redes sociais</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">WhatsApp</div>
+    <h3><a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/">Meta leva o assistente Muse à Índia logo depois de tirar rivais do WhatsApp</a></h3>
+    <p class="resumo">A Meta lançou em 15 de dezembro o Muse, seu agente de IA, na Índia, maior mercado do WhatsApp, com mais de 500 milhões de usuários. O lançamento veio um dia depois de a empresa retirar do aplicativo assistentes rivais, como o Instinct e o Twin, na Índia e em quase todos os países, com exceção da Europa, do Brasil e da Turquia, onde órgãos reguladores agiram. O Muse chega primeiro ao iPhone e também funciona no WhatsApp; a versão para Android ainda não tem data. Segundo o site The Next Web, cerca de 20 empresas indianas, como Zomato e MakeMyTrip, são parceiras do lançamento. A Meta afirma que a interface comercial do WhatsApp não é destinada a assistentes de IA de uso geral. <strong>O que muda para você:</strong> no Brasil, assistentes de outras empresas seguem no WhatsApp por decisão do Cade, o que preserva a sua liberdade de escolha.</p>
+    <p class="link">Leia a notícia completa: <a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/">TechCrunch</a>
+    <span class="url">https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.
+  </footer>
+</body></html>
