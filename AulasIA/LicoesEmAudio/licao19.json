@@ -1,0 +1,1081 @@
+{
+ "numero": 19,
+ "titulo": "Os últimos reis de Judá",
+ "referencia": "2 Reis 21 a 23",
+ "autor": "autor não identificado na revista",
+ "resumo": "Manassés encheu Judá de ídolos. Mas o jovem rei Josias encontrou o Livro da Lei, se arrependeu e levou o povo de volta a Deus.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o jovem rei Josias, de uns vinte e poucos anos, sentado no trono, ouvindo com profunda emoção a leitura de um antigo rolo da lei feita pelo escrivão Safã, ao lado do sumo sacerdote Hilquias; o rei segura a própria veste rasgada; luz de lamparinas. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 21, versículos 1 a 13",
+   "frases": [
+    {
+     "tela": "Manassés tinha doze anos quando começou a reinar e reinou cinquenta e cinco anos em Jerusalém.",
+     "voz": "Manassés tinha doze anos quando começou a reinar e reinou cinquenta e cinco anos em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Hefzibá.",
+     "voz": "Sua mãe chamava-se Hefzibá."
+    },
+    {
+     "tela": "Ele fez o mal à vista de Jeová, conforme as abominações das nações que Jeová expulsou de",
+     "voz": "Ele fez o mal à vista de Jeová, conforme as abominações das nações que Jeová expulsou de"
+    },
+    {
+     "tela": "diante dos filhos de Israel.",
+     "voz": "diante dos filhos de Israel."
+    },
+    {
+     "tela": "Pois tornou a edificar os altos que seu pai Hezequias tinha destruído;",
+     "voz": "Pois tornou a edificar os altos que seu pai Hezequias tinha destruído;"
+    },
+    {
+     "tela": "levantou altares a Baal, fez uma Aserá como tinha feito Acabe, rei de Israel,",
+     "voz": "levantou altares a Baal, fez uma Aserá como tinha feito Acabe, rei de Israel,"
+    },
+    {
+     "tela": "adorou a todo o exército do céu e os serviu.",
+     "voz": "adorou a todo o exército do céu e os serviu."
+    },
+    {
+     "tela": "Edificou altares na Casa de Jeová, da qual Jeová disse:",
+     "voz": "Edificou altares na Casa de Jeová, da qual Jeová disse:"
+    },
+    {
+     "tela": "Em Jerusalém, estabelecerei o meu nome.",
+     "voz": "Em Jerusalém, estabelecerei o meu nome."
+    },
+    {
+     "tela": "Edificou altares a todo o exército do céu nos dois átrios da Casa de Jeová.",
+     "voz": "Edificou altares a todo o exército do céu nos dois átrios da Casa de Jeová."
+    },
+    {
+     "tela": "Fez passar a seu filho pelo fogo, e usou de augúrios e encantamentos,",
+     "voz": "Fez passar a seu filho pelo fogo, e usou de augúrios e encantamentos,"
+    },
+    {
+     "tela": "e teve relações com os que tinham espíritos familiares e com os feiticeiros,",
+     "voz": "e teve relações com os que tinham espíritos familiares e com os feiticeiros,"
+    },
+    {
+     "tela": "e fez muito mal à vista de Jeová, para o provocar à ira.",
+     "voz": "e fez muito mal à vista de Jeová, para o provocar à ira."
+    },
+    {
+     "tela": "Também colocou a imagem esculpida da Aserá, que tinha feito,",
+     "voz": "Também colocou a imagem esculpida da Aserá, que tinha feito,"
+    },
+    {
+     "tela": "na casa de que Jeová disse a Davi e a Salomão, seu filho:",
+     "voz": "na casa de que Jeová disse a Davi e a Salomão, seu filho:"
+    },
+    {
+     "tela": "Nesta casa e em Jerusalém, que escolhi dentre todas as tribos de Israel,",
+     "voz": "Nesta casa e em Jerusalém, que escolhi dentre todas as tribos de Israel,"
+    },
+    {
+     "tela": "estabelecerei o meu nome para sempre;",
+     "voz": "estabelecerei o meu nome para sempre;"
+    },
+    {
+     "tela": "nem farei que os pés de Israel para o futuro andem errantes da terra que dei a seus pais;",
+     "voz": "nem farei que os pés de Israel para o futuro andem errantes da terra que dei a seus pais;"
+    },
+    {
+     "tela": "contanto que tenham cuidado de fazer conforme tudo o que lhes tenho mandado e conforme",
+     "voz": "contanto que tenham cuidado de fazer conforme tudo o que lhes tenho mandado e conforme"
+    },
+    {
+     "tela": "toda a lei que o meu servo Moisés lhes ordenou.",
+     "voz": "toda a lei que o meu servo Moisés lhes ordenou."
+    },
+    {
+     "tela": "Eles, porém, não ouviram;",
+     "voz": "Eles, porém, não ouviram;"
+    },
+    {
+     "tela": "e Manassés os seduziu para fazerem o que era mau,",
+     "voz": "e Manassés os seduziu para fazerem o que era mau,"
+    },
+    {
+     "tela": "mais do que fizeram as nações que Jeová destruiu diante dos filhos de Israel.",
+     "voz": "mais do que fizeram as nações que Jeová destruiu diante dos filhos de Israel."
+    },
+    {
+     "tela": "Falou Jeová pelos profetas, seus servos, dizendo:",
+     "voz": "Falou Jeová pelos profetas, seus servos, dizendo:"
+    },
+    {
+     "tela": "Porque Manassés, rei de Judá, fez estas abominações,",
+     "voz": "Porque Manassés, rei de Judá, fez estas abominações,"
+    },
+    {
+     "tela": "e procedeu mais iniquamente do que tudo o que fizeram os amorreus que foram antes dele,",
+     "voz": "e procedeu mais iniquamente do que tudo o que fizeram os amorreus que foram antes dele,"
+    },
+    {
+     "tela": "e fez pecar também a Judá com os seus ídolos, portanto assim diz Jeová, Deus de Israel:",
+     "voz": "e fez pecar também a Judá com os seus ídolos, portanto assim diz Jeová, Deus de Israel:"
+    },
+    {
+     "tela": "Eis que trago tais males sobre Jerusalém e Judá que todo o que os ouvir,",
+     "voz": "Eis que trago tais males sobre Jerusalém e Judá que todo o que os ouvir,"
+    },
+    {
+     "tela": "lhe ficarão retinindo ambos os ouvidos.",
+     "voz": "lhe ficarão retinindo ambos os ouvidos."
+    },
+    {
+     "tela": "Estenderei sobre Jerusalém o cordão de Samaria e o prumo da casa de Acabe;",
+     "voz": "Estenderei sobre Jerusalém o cordão de Samaria e o prumo da casa de Acabe;"
+    },
+    {
+     "tela": "limparei a Jerusalém como quem limpa um prato, o limpa e o vira sobre a sua face.",
+     "voz": "limparei a Jerusalém como quem limpa um prato, o limpa e o vira sobre a sua face."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 21, versículos 14 a 26",
+   "frases": [
+    {
+     "tela": "Lançarei fora os restos da minha herança e os entregarei nas mãos dos seus inimigos;",
+     "voz": "Lançarei fora os restos da minha herança e os entregarei nas mãos dos seus inimigos;"
+    },
+    {
+     "tela": "e servirão de presa e de despojo para todos os seus inimigos,",
+     "voz": "e servirão de presa e de despojo para todos os seus inimigos,"
+    },
+    {
+     "tela": "porque fizeram o mal à minha vista e me provocaram à ira desde o dia em que seus pais",
+     "voz": "porque fizeram o mal à minha vista e me provocaram à ira desde o dia em que seus pais"
+    },
+    {
+     "tela": "saíram do Egito até o dia de hoje.",
+     "voz": "saíram do Egito até o dia de hoje."
+    },
+    {
+     "tela": "Além disso, derramou Manassés muitíssimo sangue inocente,",
+     "voz": "Além disso, derramou Manassés muitíssimo sangue inocente,"
+    },
+    {
+     "tela": "até que encheu a Jerusalém dum ao outro extremo,",
+     "voz": "até que encheu a Jerusalém dum ao outro extremo,"
+    },
+    {
+     "tela": "afora o seu pecado com que fez pecar a Israel, fazendo o mal à vista de Jeová.",
+     "voz": "afora o seu pecado com que fez pecar a Israel, fazendo o mal à vista de Jeová."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Manassés, e tudo o que ele fez, e o pecado que cometeu,",
+     "voz": "Ora, o restante dos atos de Manassés, e tudo o que ele fez, e o pecado que cometeu,"
+    },
+    {
+     "tela": "não estão, porventura, escritos no Livro das Crônicas dos Reis de Judá?",
+     "voz": "não estão, porventura, escritos no Livro das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "Adormeceu Manassés com seus pais e foi sepultado no jardim de sua casa, no jardim de Uzá.",
+     "voz": "Adormeceu Manassés com seus pais e foi sepultado no jardim de sua casa, no jardim de Uzá."
+    },
+    {
+     "tela": "Em seu lugar, reinou seu filho Amom.",
+     "voz": "Em seu lugar, reinou seu filho Amom."
+    },
+    {
+     "tela": "Tinha Amom vinte e dois anos quando começou a reinar e reinou dois anos em Jerusalém.",
+     "voz": "Tinha Amom vinte e dois anos quando começou a reinar e reinou dois anos em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Mesulemete, filha de Haruz, de Jotbá.",
+     "voz": "Sua mãe chamava-se Mesulemete, filha de Haruz, de Jotbá."
+    },
+    {
+     "tela": "Ele fez o mal à vista de Jeová, como havia feito Manassés, seu pai.",
+     "voz": "Ele fez o mal à vista de Jeová, como havia feito Manassés, seu pai."
+    },
+    {
+     "tela": "Andou em todo o caminho em que tinha andado seu pai,",
+     "voz": "Andou em todo o caminho em que tinha andado seu pai,"
+    },
+    {
+     "tela": "e serviu os ídolos a que seu pai tinha servido, e adorou-os;",
+     "voz": "e serviu os ídolos a que seu pai tinha servido, e adorou-os;"
+    },
+    {
+     "tela": "abandonou a Jeová, Deus de seus pais, e não andou no caminho de Jeová.",
+     "voz": "abandonou a Jeová, Deus de seus pais, e não andou no caminho de Jeová."
+    },
+    {
+     "tela": "Os servos de Amom conspiraram contra ele e mataram o rei em sua casa.",
+     "voz": "Os servos de Amom conspiraram contra ele e mataram o rei em sua casa."
+    },
+    {
+     "tela": "Mas o povo da terra matou todos aqueles que tinham conspirado contra o rei Amom e",
+     "voz": "Mas o povo da terra matou todos aqueles que tinham conspirado contra o rei Amom e"
+    },
+    {
+     "tela": "constituiu a Josias, seu filho, como rei em seu lugar.",
+     "voz": "constituiu a Josias, seu filho, como rei em seu lugar."
+    },
+    {
+     "tela": "Ora, o restante dos atos que Amom fez não está, porventura,",
+     "voz": "Ora, o restante dos atos que Amom fez não está, porventura,"
+    },
+    {
+     "tela": "escrito no Livro das Crônicas dos Reis de Judá?",
+     "voz": "escrito no Livro das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "Foi sepultado no seu sepulcro no jardim de Uzá.",
+     "voz": "Foi sepultado no seu sepulcro no jardim de Uzá."
+    },
+    {
+     "tela": "Em seu lugar, reinou seu filho Josias.",
+     "voz": "Em seu lugar, reinou seu filho Josias."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 22, versículos 1 a 20",
+   "frases": [
+    {
+     "tela": "Josias tinha oito anos quando começou a reinar e reinou trinta e um anos em Jerusalém.",
+     "voz": "Josias tinha oito anos quando começou a reinar e reinou trinta e um anos em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Jedida, filha de Adaías, de Bozcate.",
+     "voz": "Sua mãe chamava-se Jedida, filha de Adaías, de Bozcate."
+    },
+    {
+     "tela": "Ele fez o que era reto aos olhos de Jeová,",
+     "voz": "Ele fez o que era reto aos olhos de Jeová,"
+    },
+    {
+     "tela": "andou em todo o caminho de seu pai Davi e não se desviou nem para a direita nem para a",
+     "voz": "andou em todo o caminho de seu pai Davi e não se desviou nem para a direita nem para a"
+    },
+    {
+     "tela": "esquerda. No ano décimo oitavo do rei Josias, enviou o rei o secretário Safã, filho de Azalias,",
+     "voz": "esquerda. No ano décimo oitavo do rei Josias, enviou o rei o secretário Safã, filho de Azalias,"
+    },
+    {
+     "tela": "filho de Mesulão, à Casa de Jeová, dizendo-lhe:",
+     "voz": "filho de Mesulão, à Casa de Jeová, dizendo-lhe:"
+    },
+    {
+     "tela": "Sobe ao sumo sacerdote Hilquias,",
+     "voz": "Sobe ao sumo sacerdote Hilquias,"
+    },
+    {
+     "tela": "para que faça a soma do dinheiro que é trazido para a Casa de Jeová,",
+     "voz": "para que faça a soma do dinheiro que é trazido para a Casa de Jeová,"
+    },
+    {
+     "tela": "coletado do povo pelos guardas da porta.",
+     "voz": "coletado do povo pelos guardas da porta."
+    },
+    {
+     "tela": "Que o deem aos mestres de obra da Casa de Jeová e que estes o deem aos que fazem a obra,",
+     "voz": "Que o deem aos mestres de obra da Casa de Jeová e que estes o deem aos que fazem a obra,"
+    },
+    {
+     "tela": "aos que estão na Casa de Jeová, para repararem os estragos da casa, aos carpinteiros,",
+     "voz": "aos que estão na Casa de Jeová, para repararem os estragos da casa, aos carpinteiros,"
+    },
+    {
+     "tela": "aos edificadores e aos pedreiros, para comprarem madeiras e pedras de cantaria,",
+     "voz": "aos edificadores e aos pedreiros, para comprarem madeiras e pedras de cantaria,"
+    },
+    {
+     "tela": "a fim de repararem a casa.",
+     "voz": "a fim de repararem a casa."
+    },
+    {
+     "tela": "Contudo, não se tomava conta a eles do dinheiro que lhes foi entregue nas mãos,",
+     "voz": "Contudo, não se tomava conta a eles do dinheiro que lhes foi entregue nas mãos,"
+    },
+    {
+     "tela": "porque eles se haviam com fidelidade.",
+     "voz": "porque eles se haviam com fidelidade."
+    },
+    {
+     "tela": "O sumo sacerdote Hilquias disse ao secretário Safã:",
+     "voz": "O sumo sacerdote Hilquias disse ao secretário Safã:"
+    },
+    {
+     "tela": "Achei o livro da lei na Casa de Jeová.",
+     "voz": "Achei o livro da lei na Casa de Jeová."
+    },
+    {
+     "tela": "Hilquias entregou o livro a Safã, que o leu.",
+     "voz": "Hilquias entregou o livro a Safã, que o leu."
+    },
+    {
+     "tela": "O secretário Safã veio ter com o rei e deu-lhe conta, dizendo:",
+     "voz": "O secretário Safã veio ter com o rei e deu-lhe conta, dizendo:"
+    },
+    {
+     "tela": "Teus servos despejaram o dinheiro que se achou na casa e entregaram-no aos mestres de",
+     "voz": "Teus servos despejaram o dinheiro que se achou na casa e entregaram-no aos mestres de"
+    },
+    {
+     "tela": "obra da Casa de Jeová. Contou mais o secretário Safã ao rei, dizendo:",
+     "voz": "obra da Casa de Jeová. Contou mais o secretário Safã ao rei, dizendo:"
+    },
+    {
+     "tela": "O sacerdote Hilquias entregou-me um livro.",
+     "voz": "O sacerdote Hilquias entregou-me um livro."
+    },
+    {
+     "tela": "Safã leu-o diante do rei.",
+     "voz": "Safã leu-o diante do rei."
+    },
+    {
+     "tela": "Tendo o rei ouvido as palavras do livro da lei, rasgou os seus vestidos.",
+     "voz": "Tendo o rei ouvido as palavras do livro da lei, rasgou os seus vestidos."
+    },
+    {
+     "tela": "O rei ordenou ao sacerdote Hilquias, e a Aicão, filho de Safã, e a Acbor,",
+     "voz": "O rei ordenou ao sacerdote Hilquias, e a Aicão, filho de Safã, e a Acbor,"
+    },
+    {
+     "tela": "filho de Micaías, e ao secretário Safã, e a Asaías, servo do rei, dizendo-lhes:",
+     "voz": "filho de Micaías, e ao secretário Safã, e a Asaías, servo do rei, dizendo-lhes:"
+    },
+    {
+     "tela": "Ide e consultai a Jeová por mim, e pelo povo,",
+     "voz": "Ide e consultai a Jeová por mim, e pelo povo,"
+    },
+    {
+     "tela": "e por todo o Judá acerca das palavras deste livro que se achou;",
+     "voz": "e por todo o Judá acerca das palavras deste livro que se achou;"
+    },
+    {
+     "tela": "pois grande é o furor de Jeová que se acendeu contra nós,",
+     "voz": "pois grande é o furor de Jeová que se acendeu contra nós,"
+    },
+    {
+     "tela": "porque nossos pais não deram ouvidos às palavras deste livro,",
+     "voz": "porque nossos pais não deram ouvidos às palavras deste livro,"
+    },
+    {
+     "tela": "para fazerem conforme tudo o que de nós está escrito.",
+     "voz": "para fazerem conforme tudo o que de nós está escrito."
+    },
+    {
+     "tela": "O sacerdote Hilquias, e Aicão, e Acbor, e Safã,",
+     "voz": "O sacerdote Hilquias, e Aicão, e Acbor, e Safã,"
+    },
+    {
+     "tela": "e Asaías foram ter com a profetisa Hulda, mulher de Salum, filho de Ticva,",
+     "voz": "e Asaías foram ter com a profetisa Hulda, mulher de Salum, filho de Ticva,"
+    },
+    {
+     "tela": "filho de Harás, encarregado das vestimentas (Ora,",
+     "voz": "filho de Harás, encarregado das vestimentas (Ora,"
+    },
+    {
+     "tela": "ela habitava em Jerusalém no segundo quarteirão.), e falaram-lhe. Ela lhes respondeu:",
+     "voz": "ela habitava em Jerusalém no segundo quarteirão.), e falaram-lhe. Ela lhes respondeu:"
+    },
+    {
+     "tela": "Assim diz Jeová, Deus de Israel:",
+     "voz": "Assim diz Jeová, Deus de Israel:"
+    },
+    {
+     "tela": "Dizei ao homem que vos enviou a mim: Assim diz Jeová:",
+     "voz": "Dizei ao homem que vos enviou a mim: Assim diz Jeová:"
+    },
+    {
+     "tela": "Eis que trarei males sobre este lugar e sobre os seus habitantes, a saber,",
+     "voz": "Eis que trarei males sobre este lugar e sobre os seus habitantes, a saber,"
+    },
+    {
+     "tela": "todas as palavras do livro que o rei de Judá leu.",
+     "voz": "todas as palavras do livro que o rei de Judá leu."
+    },
+    {
+     "tela": "Porque me deixaram e queimaram incenso a outros deuses,",
+     "voz": "Porque me deixaram e queimaram incenso a outros deuses,"
+    },
+    {
+     "tela": "para me provocarem à ira com todas as obras das suas mãos;",
+     "voz": "para me provocarem à ira com todas as obras das suas mãos;"
+    },
+    {
+     "tela": "portanto, o meu furor se acenderá contra este lugar e não se extinguirá.",
+     "voz": "portanto, o meu furor se acenderá contra este lugar e não se extinguirá."
+    },
+    {
+     "tela": "Porém ao rei de Judá, que vos enviou a consultar a Jeová, assim lhe direis:",
+     "voz": "Porém ao rei de Judá, que vos enviou a consultar a Jeová, assim lhe direis:"
+    },
+    {
+     "tela": "Assim diz Jeová, Deus de Israel, a respeito das palavras que ouviste:",
+     "voz": "Assim diz Jeová, Deus de Israel, a respeito das palavras que ouviste:"
+    },
+    {
+     "tela": "Porque se enterneceu o teu coração, e te humilhaste diante de Jeová,",
+     "voz": "Porque se enterneceu o teu coração, e te humilhaste diante de Jeová,"
+    },
+    {
+     "tela": "ao ouvires o que falei contra este lugar e contra os seus habitantes, a saber,",
+     "voz": "ao ouvires o que falei contra este lugar e contra os seus habitantes, a saber,"
+    },
+    {
+     "tela": "que viriam a ser desolação e maldição, e rasgaste os teus vestidos,",
+     "voz": "que viriam a ser desolação e maldição, e rasgaste os teus vestidos,"
+    },
+    {
+     "tela": "e choraste diante de mim, eu também te ouvi, diz Jeová.",
+     "voz": "e choraste diante de mim, eu também te ouvi, diz Jeová."
+    },
+    {
+     "tela": "Portanto, eis que te recolherei a teus pais, serás recolhido em paz à tua sepultura,",
+     "voz": "Portanto, eis que te recolherei a teus pais, serás recolhido em paz à tua sepultura,"
+    },
+    {
+     "tela": "e os teus olhos não verão todo o mal que eu trarei sobre este lugar.",
+     "voz": "e os teus olhos não verão todo o mal que eu trarei sobre este lugar."
+    },
+    {
+     "tela": "Tornaram a contar isso ao rei.",
+     "voz": "Tornaram a contar isso ao rei."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 23, versículos 1 a 19",
+   "frases": [
+    {
+     "tela": "Então, o rei mandou, e se ajuntaram a ele todos os anciãos de Judá e de Jerusalém.",
+     "voz": "Então, o rei mandou, e se ajuntaram a ele todos os anciãos de Judá e de Jerusalém."
+    },
+    {
+     "tela": "O rei subiu à Casa de Jeová, e, com ele,",
+     "voz": "O rei subiu à Casa de Jeová, e, com ele,"
+    },
+    {
+     "tela": "todos os homens de Judá e todos os habitantes de Jerusalém, e os sacerdotes,",
+     "voz": "todos os homens de Judá e todos os habitantes de Jerusalém, e os sacerdotes,"
+    },
+    {
+     "tela": "e os profetas, e todo o povo, tanto pequenos como grandes;",
+     "voz": "e os profetas, e todo o povo, tanto pequenos como grandes;"
+    },
+    {
+     "tela": "e leu aos ouvidos deles todas as palavras do livro da Aliança,",
+     "voz": "e leu aos ouvidos deles todas as palavras do livro da Aliança,"
+    },
+    {
+     "tela": "que fora achado na Casa de Jeová.",
+     "voz": "que fora achado na Casa de Jeová."
+    },
+    {
+     "tela": "O rei pôs-se em pé junto à coluna e fez aliança com Jeová,",
+     "voz": "O rei pôs-se em pé junto à coluna e fez aliança com Jeová,"
+    },
+    {
+     "tela": "para andar atrás dele e guardar os seus mandamentos,",
+     "voz": "para andar atrás dele e guardar os seus mandamentos,"
+    },
+    {
+     "tela": "os seus testemunhos e os seus estatutos, de todo o seu coração e de toda a sua alma,",
+     "voz": "os seus testemunhos e os seus estatutos, de todo o seu coração e de toda a sua alma,"
+    },
+    {
+     "tela": "para confirmar as palavras desta aliança que estavam escritas neste livro;",
+     "voz": "para confirmar as palavras desta aliança que estavam escritas neste livro;"
+    },
+    {
+     "tela": "e todo o povo esteve pela aliança.",
+     "voz": "e todo o povo esteve pela aliança."
+    },
+    {
+     "tela": "O rei ordenou ao sumo sacerdote Hilquias, e aos sacerdotes da segunda ordem,",
+     "voz": "O rei ordenou ao sumo sacerdote Hilquias, e aos sacerdotes da segunda ordem,"
+    },
+    {
+     "tela": "e aos guardas da porta que tirassem do templo de Jeová todos os vasos que tinham sido",
+     "voz": "e aos guardas da porta que tirassem do templo de Jeová todos os vasos que tinham sido"
+    },
+    {
+     "tela": "feitos para Baal, e para a Aserá, e para todo o exército do céu;",
+     "voz": "feitos para Baal, e para a Aserá, e para todo o exército do céu;"
+    },
+    {
+     "tela": "queimou-os fora de Jerusalém, nos campos de Cedrom e levou a cinza deles para Betel.",
+     "voz": "queimou-os fora de Jerusalém, nos campos de Cedrom e levou a cinza deles para Betel."
+    },
+    {
+     "tela": "Aboliu também os sacerdotes idólatras,",
+     "voz": "Aboliu também os sacerdotes idólatras,"
+    },
+    {
+     "tela": "que foram constituídos pelos reis de Judá para queimarem incenso nos altos nas cidades",
+     "voz": "que foram constituídos pelos reis de Judá para queimarem incenso nos altos nas cidades"
+    },
+    {
+     "tela": "de Judá e nos lugares em torno de Jerusalém,",
+     "voz": "de Judá e nos lugares em torno de Jerusalém,"
+    },
+    {
+     "tela": "como também os que queimavam incenso a Baal, ao sol, à lua,",
+     "voz": "como também os que queimavam incenso a Baal, ao sol, à lua,"
+    },
+    {
+     "tela": "aos planetas e a todo o exército do céu.",
+     "voz": "aos planetas e a todo o exército do céu."
+    },
+    {
+     "tela": "Tirou da Casa de Jeová a Aserá, que levou para fora de Jerusalém, à torrente de Cedrom,",
+     "voz": "Tirou da Casa de Jeová a Aserá, que levou para fora de Jerusalém, à torrente de Cedrom,"
+    },
+    {
+     "tela": "junto da qual a queimou e a reduziu a pó, que lançou sobre as sepulturas do vulgacho.",
+     "voz": "junto da qual a queimou e a reduziu a pó, que lançou sobre as sepulturas do vulgacho."
+    },
+    {
+     "tela": "Derrubou as casas dos sodomitas que estavam na Casa de Jeová,",
+     "voz": "Derrubou as casas dos sodomitas que estavam na Casa de Jeová,"
+    },
+    {
+     "tela": "onde as mulheres teciam cortinas para a Aserá.",
+     "voz": "onde as mulheres teciam cortinas para a Aserá."
+    },
+    {
+     "tela": "Das cidades de Judá tirou todos os sacerdotes,",
+     "voz": "Das cidades de Judá tirou todos os sacerdotes,"
+    },
+    {
+     "tela": "e profanou os altos em que os sacerdotes haviam queimado incenso,",
+     "voz": "e profanou os altos em que os sacerdotes haviam queimado incenso,"
+    },
+    {
+     "tela": "desde Geba até Berseba, e derrubou os altos das portas que estavam junto à entrada da",
+     "voz": "desde Geba até Berseba, e derrubou os altos das portas que estavam junto à entrada da"
+    },
+    {
+     "tela": "porta de Josué, governador da cidade, e ficavam à esquerda da porta da cidade.",
+     "voz": "porta de Josué, governador da cidade, e ficavam à esquerda da porta da cidade."
+    },
+    {
+     "tela": "Todavia, os sacerdotes dos altos não subiam ao altar de Jeová em Jerusalém,",
+     "voz": "Todavia, os sacerdotes dos altos não subiam ao altar de Jeová em Jerusalém,"
+    },
+    {
+     "tela": "mas comiam pães asmos no meio de seus irmãos.",
+     "voz": "mas comiam pães asmos no meio de seus irmãos."
+    },
+    {
+     "tela": "Profanou a Tofete, que está no vale dos Filhos de Hinom,",
+     "voz": "Profanou a Tofete, que está no vale dos Filhos de Hinom,"
+    },
+    {
+     "tela": "para que ninguém fizesse passar a seu filho ou a sua filha pelo fogo a Moloque.",
+     "voz": "para que ninguém fizesse passar a seu filho ou a sua filha pelo fogo a Moloque."
+    },
+    {
+     "tela": "Tirou os cavalos que os reis de Judá tinham consagrado ao sol,",
+     "voz": "Tirou os cavalos que os reis de Judá tinham consagrado ao sol,"
+    },
+    {
+     "tela": "à entrada da Casa de Jeová, perto da câmara do camareiro Natã-Meleque,",
+     "voz": "à entrada da Casa de Jeová, perto da câmara do camareiro Natã-Meleque,"
+    },
+    {
+     "tela": "a qual ficara nos recintos;",
+     "voz": "a qual ficara nos recintos;"
+    },
+    {
+     "tela": "e queimou a fogo os carros do sol.",
+     "voz": "e queimou a fogo os carros do sol."
+    },
+    {
+     "tela": "O rei derrubou os altares que estavam sobre o teto da câmara alta de Acaz,",
+     "voz": "O rei derrubou os altares que estavam sobre o teto da câmara alta de Acaz,"
+    },
+    {
+     "tela": "os quais os reis de Judá haviam feito,",
+     "voz": "os quais os reis de Judá haviam feito,"
+    },
+    {
+     "tela": "e os altares que Manassés tinha feito nos dois átrios da Casa de Jeová, e,",
+     "voz": "e os altares que Manassés tinha feito nos dois átrios da Casa de Jeová, e,"
+    },
+    {
+     "tela": "correndo dali, lançou o pó deles na torrente de Cedrom.",
+     "voz": "correndo dali, lançou o pó deles na torrente de Cedrom."
+    },
+    {
+     "tela": "O rei também profanou os altos que estavam defronte de Jerusalém,",
+     "voz": "O rei também profanou os altos que estavam defronte de Jerusalém,"
+    },
+    {
+     "tela": "à direita do monte de Corrupção, que Salomão, rei de Israel,",
+     "voz": "à direita do monte de Corrupção, que Salomão, rei de Israel,"
+    },
+    {
+     "tela": "tinha edificado para Astarote, abominação dos sidônios, e para Camos,",
+     "voz": "tinha edificado para Astarote, abominação dos sidônios, e para Camos,"
+    },
+    {
+     "tela": "abominação de Moabe, e para Milcom, abominação dos filhos de Amom.",
+     "voz": "abominação de Moabe, e para Milcom, abominação dos filhos de Amom."
+    },
+    {
+     "tela": "Fez em pedaços as colunas, e cortou os Aserins, e encheu estes lugares de ossos de homens.",
+     "voz": "Fez em pedaços as colunas, e cortou os Aserins, e encheu estes lugares de ossos de homens."
+    },
+    {
+     "tela": "O altar que estava em Betel, e o alto que tinha edificado Jeroboão, filho de Nebate,",
+     "voz": "O altar que estava em Betel, e o alto que tinha edificado Jeroboão, filho de Nebate,"
+    },
+    {
+     "tela": "que fez pecar a Israel, mesmo aquele altar e o alto, ele os derribou;",
+     "voz": "que fez pecar a Israel, mesmo aquele altar e o alto, ele os derribou;"
+    },
+    {
+     "tela": "queimou o alto, e reduziu-o a pó, e queimou a Aserá.",
+     "voz": "queimou o alto, e reduziu-o a pó, e queimou a Aserá."
+    },
+    {
+     "tela": "Ao voltar-se Josias, viu os sepulcros que estavam ali no monte;",
+     "voz": "Ao voltar-se Josias, viu os sepulcros que estavam ali no monte;"
+    },
+    {
+     "tela": "e mandou tirar dos sepulcros os ossos e queimou-os sobre o altar, profanando-o,",
+     "voz": "e mandou tirar dos sepulcros os ossos e queimou-os sobre o altar, profanando-o,"
+    },
+    {
+     "tela": "conforme a palavra de Jeová, proclamada pelo homem de Deus, que proclamou essas coisas.",
+     "voz": "conforme a palavra de Jeová, proclamada pelo homem de Deus, que proclamou essas coisas."
+    },
+    {
+     "tela": "Então, perguntou: Que monumento é este que eu vejo?",
+     "voz": "Então, perguntou: Que monumento é este que eu vejo?"
+    },
+    {
+     "tela": "Responderam-lhe os homens da cidade:",
+     "voz": "Responderam-lhe os homens da cidade:"
+    },
+    {
+     "tela": "É o sepulcro do homem de Deus, que veio de Judá e proclamou estas coisas que acabas de",
+     "voz": "É o sepulcro do homem de Deus, que veio de Judá e proclamou estas coisas que acabas de"
+    },
+    {
+     "tela": "fazer ao altar de Betel. Josias disse:",
+     "voz": "fazer ao altar de Betel. Josias disse:"
+    },
+    {
+     "tela": "Deixai-o estar, ninguém mova os ossos dele.",
+     "voz": "Deixai-o estar, ninguém mova os ossos dele."
+    },
+    {
+     "tela": "Deixaram, pois, os ossos dele juntamente com os ossos do profeta que tinha vindo de Samaria.",
+     "voz": "Deixaram, pois, os ossos dele juntamente com os ossos do profeta que tinha vindo de Samaria."
+    },
+    {
+     "tela": "Também tirou Josias todas as casas dos altos que havia na cidade de Samaria,",
+     "voz": "Também tirou Josias todas as casas dos altos que havia na cidade de Samaria,"
+    },
+    {
+     "tela": "edificadas pelos reis de Israel para provocarem Jeová à ira,",
+     "voz": "edificadas pelos reis de Israel para provocarem Jeová à ira,"
+    },
+    {
+     "tela": "e fez-lhes conforme tudo o que havia feito em Betel.",
+     "voz": "e fez-lhes conforme tudo o que havia feito em Betel."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 23, versículos 20 a 37",
+   "frases": [
+    {
+     "tela": "A todos os sacerdotes dos altos que estavam ali, matou-os sobre os altares,",
+     "voz": "A todos os sacerdotes dos altos que estavam ali, matou-os sobre os altares,"
+    },
+    {
+     "tela": "onde queimou ossos de homens; e voltou para Jerusalém.",
+     "voz": "onde queimou ossos de homens; e voltou para Jerusalém."
+    },
+    {
+     "tela": "O rei deu ordem a todo o povo, dizendo:",
+     "voz": "O rei deu ordem a todo o povo, dizendo:"
+    },
+    {
+     "tela": "Celebrai a Páscoa a Jeová, vosso Deus, como está escrito neste livro da Aliança.",
+     "voz": "Celebrai a Páscoa a Jeová, vosso Deus, como está escrito neste livro da Aliança."
+    },
+    {
+     "tela": "Por certo, não se celebrou Páscoa tal desde os juízes que julgaram a Israel,",
+     "voz": "Por certo, não se celebrou Páscoa tal desde os juízes que julgaram a Israel,"
+    },
+    {
+     "tela": "nem em todos os dias dos reis de Israel, nem nos dias dos reis de Judá;",
+     "voz": "nem em todos os dias dos reis de Israel, nem nos dias dos reis de Judá;"
+    },
+    {
+     "tela": "porém, no décimo oitavo ano do rei Josias, foi esta Páscoa celebrada a Jeová, em Jerusalém.",
+     "voz": "porém, no décimo oitavo ano do rei Josias, foi esta Páscoa celebrada a Jeová, em Jerusalém."
+    },
+    {
+     "tela": "Aboliu também Josias os que tinham espíritos familiares, os feiticeiros, os terafins,",
+     "voz": "Aboliu também Josias os que tinham espíritos familiares, os feiticeiros, os terafins,"
+    },
+    {
+     "tela": "os ídolos e todas as abominações que foram notadas na terra de Judá e em Jerusalém,",
+     "voz": "os ídolos e todas as abominações que foram notadas na terra de Judá e em Jerusalém,"
+    },
+    {
+     "tela": "para confirmar as palavras da lei escrita no livro que o sacerdote Hilquias achou na",
+     "voz": "para confirmar as palavras da lei escrita no livro que o sacerdote Hilquias achou na"
+    },
+    {
+     "tela": "Casa de Jeová. Não houve antes dele rei que lhe fosse semelhante,",
+     "voz": "Casa de Jeová. Não houve antes dele rei que lhe fosse semelhante,"
+    },
+    {
+     "tela": "que se convertesse a Jeová de todo o seu coração,",
+     "voz": "que se convertesse a Jeová de todo o seu coração,"
+    },
+    {
+     "tela": "de toda a sua alma e de toda a sua força, conforme toda a lei de Moisés;",
+     "voz": "de toda a sua alma e de toda a sua força, conforme toda a lei de Moisés;"
+    },
+    {
+     "tela": "nem depois dele, lhe houve outro semelhante.",
+     "voz": "nem depois dele, lhe houve outro semelhante."
+    },
+    {
+     "tela": "Todavia, Jeová não arrefeceu o ardor da grande ira, que se tinha acendido contra Judá,",
+     "voz": "Todavia, Jeová não arrefeceu o ardor da grande ira, que se tinha acendido contra Judá,"
+    },
+    {
+     "tela": "por causa de todas as provocações com que Manassés o tinha irritado. Jeová disse:",
+     "voz": "por causa de todas as provocações com que Manassés o tinha irritado. Jeová disse:"
+    },
+    {
+     "tela": "Removerei também a Judá de diante de mim, como removi a Israel,",
+     "voz": "Removerei também a Judá de diante de mim, como removi a Israel,"
+    },
+    {
+     "tela": "e rejeitarei a cidade de Jerusalém que escolhi, e a casa da qual eu disse:",
+     "voz": "e rejeitarei a cidade de Jerusalém que escolhi, e a casa da qual eu disse:"
+    },
+    {
+     "tela": "O meu nome estará ali.",
+     "voz": "O meu nome estará ali."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Josias e tudo o que ele fez não estão, porventura,",
+     "voz": "Ora, o restante dos atos de Josias e tudo o que ele fez não estão, porventura,"
+    },
+    {
+     "tela": "escritos no Livro das Crônicas dos Reis de Judá?",
+     "voz": "escritos no Livro das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "Faraó-Neco, rei do Egito, subiu nos seus dias ao rio Eufrates contra o rei da Assíria;",
+     "voz": "Faraó-Neco, rei do Egito, subiu nos seus dias ao rio Eufrates contra o rei da Assíria;"
+    },
+    {
+     "tela": "e o rei Josias, saindo contra ele, foi morto em Megido, após o encontro.",
+     "voz": "e o rei Josias, saindo contra ele, foi morto em Megido, após o encontro."
+    },
+    {
+     "tela": "De Megido os seus servos, em um carro, levaram-no morto, e, transportando-o a Jerusalém,",
+     "voz": "De Megido os seus servos, em um carro, levaram-no morto, e, transportando-o a Jerusalém,"
+    },
+    {
+     "tela": "sepultaram-no no seu sepulcro.",
+     "voz": "sepultaram-no no seu sepulcro."
+    },
+    {
+     "tela": "O povo da terra tomou a Jeoacaz, filho de Josias,",
+     "voz": "O povo da terra tomou a Jeoacaz, filho de Josias,"
+    },
+    {
+     "tela": "e ungiram-no e constituíram-no rei em lugar de seu pai.",
+     "voz": "e ungiram-no e constituíram-no rei em lugar de seu pai."
+    },
+    {
+     "tela": "Jeoacaz tinha vinte e três anos quando começou a reinar e reinou três meses em Jerusalém.",
+     "voz": "Jeoacaz tinha vinte e três anos quando começou a reinar e reinou três meses em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Hamutal, filha de Jeremias, de Libna.",
+     "voz": "Sua mãe chamava-se Hamutal, filha de Jeremias, de Libna."
+    },
+    {
+     "tela": "Ele fez o mal à vista de Jeová, conforme tudo o que haviam feito seus pais.",
+     "voz": "Ele fez o mal à vista de Jeová, conforme tudo o que haviam feito seus pais."
+    },
+    {
+     "tela": "Faraó-Neco prendeu-o em Ribla, na terra de Hamate, para que não reinasse em Jerusalém;",
+     "voz": "Faraó-Neco prendeu-o em Ribla, na terra de Hamate, para que não reinasse em Jerusalém;"
+    },
+    {
+     "tela": "e obrigou a terra a pagar um tributo de cem talentos de prata e de um talento de ouro.",
+     "voz": "e obrigou a terra a pagar um tributo de cem talentos de prata e de um talento de ouro."
+    },
+    {
+     "tela": "Faraó-Neco constituiu rei a Eliaquim, filho de Josias, em lugar de Josias, seu pai,",
+     "voz": "Faraó-Neco constituiu rei a Eliaquim, filho de Josias, em lugar de Josias, seu pai,"
+    },
+    {
+     "tela": "e mudou-lhe o nome em Jeoaquim;",
+     "voz": "e mudou-lhe o nome em Jeoaquim;"
+    },
+    {
+     "tela": "porém levou consigo a Jeoacaz, que foi ao Egito, onde morreu.",
+     "voz": "porém levou consigo a Jeoacaz, que foi ao Egito, onde morreu."
+    },
+    {
+     "tela": "Jeoaquim deu a Faraó prata e ouro,",
+     "voz": "Jeoaquim deu a Faraó prata e ouro,"
+    },
+    {
+     "tela": "porém estabeleceu um imposto sobre a terra para pagar o dinheiro segundo a ordem de Faraó.",
+     "voz": "porém estabeleceu um imposto sobre a terra para pagar o dinheiro segundo a ordem de Faraó."
+    },
+    {
+     "tela": "Do povo da terra exigiu prata e ouro, de cada um segundo o que lhe foi imposto,",
+     "voz": "Do povo da terra exigiu prata e ouro, de cada um segundo o que lhe foi imposto,"
+    },
+    {
+     "tela": "para o dar a Faraó-Neco.",
+     "voz": "para o dar a Faraó-Neco."
+    },
+    {
+     "tela": "Jeoaquim tinha vinte e cinco anos quando começou a reinar e reinou onze anos em Jerusalém.",
+     "voz": "Jeoaquim tinha vinte e cinco anos quando começou a reinar e reinou onze anos em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Zebida, filha de Pedaías, de Ruma.",
+     "voz": "Sua mãe chamava-se Zebida, filha de Pedaías, de Ruma."
+    },
+    {
+     "tela": "Ele fez o mal à vista de Jeová, conforme tudo o que haviam feito seus pais.",
+     "voz": "Ele fez o mal à vista de Jeová, conforme tudo o que haviam feito seus pais."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Depois de Ezequias, o seu filho Manassés começou a reinar com apenas doze anos e reinou",
+     "voz": "Depois de Ezequias, o seu filho Manassés começou a reinar com apenas doze anos e reinou"
+    },
+    {
+     "tela": "cinquenta e cinco anos. Foi o reinado mais longo e um dos piores.",
+     "voz": "cinquenta e cinco anos. Foi o reinado mais longo e um dos piores."
+    },
+    {
+     "tela": "Manassés reconstruiu os altares que o pai tinha derrubado, adorou os astros,",
+     "voz": "Manassés reconstruiu os altares que o pai tinha derrubado, adorou os astros,"
+    },
+    {
+     "tela": "colocou ídolos dentro do próprio templo e até sacrificou um filho.",
+     "voz": "colocou ídolos dentro do próprio templo e até sacrificou um filho."
+    },
+    {
+     "tela": "Ele levou o povo a fazer mais mal do que as nações pagãs.",
+     "voz": "Ele levou o povo a fazer mais mal do que as nações pagãs."
+    },
+    {
+     "tela": "Deus mandou profetas avisar, mas não houve arrependimento.",
+     "voz": "Deus mandou profetas avisar, mas não houve arrependimento."
+    },
+    {
+     "tela": "Depois dele, o seu filho Amom reinou dois anos e seguiu o mesmo caminho.",
+     "voz": "Depois dele, o seu filho Amom reinou dois anos e seguiu o mesmo caminho."
+    },
+    {
+     "tela": "Então veio Josias, com apenas oito anos de idade.",
+     "voz": "Então veio Josias, com apenas oito anos de idade."
+    },
+    {
+     "tela": "A Bíblia diz que ele fez o que era reto aos olhos do Senhor e andou no caminho de Davi,",
+     "voz": "A Bíblia diz que ele fez o que era reto aos olhos do Senhor e andou no caminho de Davi,"
+    },
+    {
+     "tela": "sem se desviar nem para a direita nem para a esquerda.",
+     "voz": "sem se desviar nem para a direita nem para a esquerda."
+    },
+    {
+     "tela": "Quando cresceu, Josias mandou reformar o templo.",
+     "voz": "Quando cresceu, Josias mandou reformar o templo."
+    },
+    {
+     "tela": "Durante a obra, o sumo sacerdote Hilquias encontrou o Livro da Lei, que estava esquecido.",
+     "voz": "Durante a obra, o sumo sacerdote Hilquias encontrou o Livro da Lei, que estava esquecido."
+    },
+    {
+     "tela": "O escrivão Safã leu o livro para o rei.",
+     "voz": "O escrivão Safã leu o livro para o rei."
+    },
+    {
+     "tela": "Ao ouvir as palavras de Deus, Josias rasgou as suas roupas,",
+     "voz": "Ao ouvir as palavras de Deus, Josias rasgou as suas roupas,"
+    },
+    {
+     "tela": "com profunda tristeza pelo pecado do povo.",
+     "voz": "com profunda tristeza pelo pecado do povo."
+    },
+    {
+     "tela": "Mandou consultar a profetisa Hulda, que confirmou que o juízo viria, mas disse que,",
+     "voz": "Mandou consultar a profetisa Hulda, que confirmou que o juízo viria, mas disse que,"
+    },
+    {
+     "tela": "por causa do coração humilde de Josias, ele não veria aquele mal.",
+     "voz": "por causa do coração humilde de Josias, ele não veria aquele mal."
+    },
+    {
+     "tela": "Então Josias reuniu todo o povo,",
+     "voz": "Então Josias reuniu todo o povo,"
+    },
+    {
+     "tela": "leu para todos o livro da aliança e fez um compromisso de seguir o Senhor de todo o coração.",
+     "voz": "leu para todos o livro da aliança e fez um compromisso de seguir o Senhor de todo o coração."
+    },
+    {
+     "tela": "Tirou os ídolos do templo, derrubou os altares pagãos, inclusive o altar de Betel,",
+     "voz": "Tirou os ídolos do templo, derrubou os altares pagãos, inclusive o altar de Betel,"
+    },
+    {
+     "tela": "como o homem de Deus tinha profetizado trezentos anos antes,",
+     "voz": "como o homem de Deus tinha profetizado trezentos anos antes,"
+    },
+    {
+     "tela": "e celebrou uma Páscoa como não se fazia desde os tempos dos juízes.",
+     "voz": "e celebrou uma Páscoa como não se fazia desde os tempos dos juízes."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que a Palavra de Deus pode ser esquecida até dentro da casa de Deus.",
+     "voz": "Aprendemos que a Palavra de Deus pode ser esquecida até dentro da casa de Deus."
+    },
+    {
+     "tela": "O livro estava no templo, mas ninguém o lia.",
+     "voz": "O livro estava no templo, mas ninguém o lia."
+    },
+    {
+     "tela": "Aprendemos que, quando a Palavra é lida e ouvida com o coração,",
+     "voz": "Aprendemos que, quando a Palavra é lida e ouvida com o coração,"
+    },
+    {
+     "tela": "ela traz arrependimento e mudança. Josias não apenas ouviu:",
+     "voz": "ela traz arrependimento e mudança. Josias não apenas ouviu:"
+    },
+    {
+     "tela": "ele chorou, se humilhou e agiu.",
+     "voz": "ele chorou, se humilhou e agiu."
+    },
+    {
+     "tela": "Aprendemos também que não importa a idade para servir a Deus.",
+     "voz": "Aprendemos também que não importa a idade para servir a Deus."
+    },
+    {
+     "tela": "Josias começou criança e foi fiel.",
+     "voz": "Josias começou criança e foi fiel."
+    },
+    {
+     "tela": "E aprendemos que a família não determina o nosso destino.",
+     "voz": "E aprendemos que a família não determina o nosso destino."
+    },
+    {
+     "tela": "O avô e o pai de Josias foram maus, mas ele escolheu seguir o Senhor.",
+     "voz": "O avô e o pai de Josias foram maus, mas ele escolheu seguir o Senhor."
+    },
+    {
+     "tela": "Mesmo depois de anos de pecado, Deus ainda chama de volta.",
+     "voz": "Mesmo depois de anos de pecado, Deus ainda chama de volta."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "A tribo de Judá tinha como símbolo o leão,",
+     "voz": "A tribo de Judá tinha como símbolo o leão,"
+    },
+    {
+     "tela": "e a Bíblia chama Jesus de o Leão da tribo de Judá, o Rei que venceu.",
+     "voz": "e a Bíblia chama Jesus de o Leão da tribo de Judá, o Rei que venceu."
+    },
+    {
+     "tela": "Josias leu a lei e fez o povo voltar à aliança. Jesus não só leu a lei:",
+     "voz": "Josias leu a lei e fez o povo voltar à aliança. Jesus não só leu a lei:"
+    },
+    {
+     "tela": "ele a cumpriu perfeitamente e escreve a lei de Deus no nosso coração pelo Espírito Santo.",
+     "voz": "ele a cumpriu perfeitamente e escreve a lei de Deus no nosso coração pelo Espírito Santo."
+    },
+    {
+     "tela": "Josias celebrou a Páscoa com o povo.",
+     "voz": "Josias celebrou a Páscoa com o povo."
+    },
+    {
+     "tela": "Jesus é o nosso Cordeiro pascal, sacrificado por nós.",
+     "voz": "Jesus é o nosso Cordeiro pascal, sacrificado por nós."
+    },
+    {
+     "tela": "E na última ceia, numa Páscoa, ele disse:",
+     "voz": "E na última ceia, numa Páscoa, ele disse:"
+    },
+    {
+     "tela": "este é o meu sangue, o sangue da nova aliança, derramado por muitos para perdão dos pecados.",
+     "voz": "este é o meu sangue, o sangue da nova aliança, derramado por muitos para perdão dos pecados."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Não deixe a sua Bíblia esquecida.",
+     "voz": "Não deixe a sua Bíblia esquecida."
+    },
+    {
+     "tela": "Leia ou ouça um trecho todos os dias, mesmo que pequeno.",
+     "voz": "Leia ou ouça um trecho todos os dias, mesmo que pequeno."
+    },
+    {
+     "tela": "Se a vista cansa, peça a alguém para ler com você, ou ouça em áudio.",
+     "voz": "Se a vista cansa, peça a alguém para ler com você, ou ouça em áudio."
+    },
+    {
+     "tela": "Quando a Palavra tocar o seu coração, responda com humildade e obediência.",
+     "voz": "Quando a Palavra tocar o seu coração, responda com humildade e obediência."
+    },
+    {
+     "tela": "Se você tem uma história de família difícil,",
+     "voz": "Se você tem uma história de família difícil,"
+    },
+    {
+     "tela": "saiba que em Cristo uma nova história pode começar.",
+     "voz": "saiba que em Cristo uma nova história pode começar."
+    },
+    {
+     "tela": "E ore pelos jovens e crianças da sua família e da igreja:",
+     "voz": "E ore pelos jovens e crianças da sua família e da igreja:"
+    },
+    {
+     "tela": "Deus pode levantar um Josias em qualquer idade.",
+     "voz": "Deus pode levantar um Josias em qualquer idade."
+    }
+   ]
+  }
+ ]
+}

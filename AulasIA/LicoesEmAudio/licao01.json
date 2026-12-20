@@ -1,0 +1,816 @@
+{
+ "numero": 1,
+ "titulo": "Fim do reinado de Davi",
+ "referencia": "1 Reis 1.1 a 2.11",
+ "autor": "Marcia Oliveira",
+ "resumo": "Já idoso, Davi agiu a tempo: fez Salomão rei, como Deus queria, e o aconselhou a andar nos caminhos do Senhor.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o rei Davi idoso, deitado num leito real coberto de mantas, abençoando o jovem Salomão ajoelhado ao lado; Bate-Seba e o profeta Natã de pé, atentos; luz da tarde entrando por uma janela de um palácio antigo de pedra em Jerusalém. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 1, versículos 1 a 18",
+   "frases": [
+    {
+     "tela": "Ora, o rei Davi era já velho e de idade avançada;",
+     "voz": "Ora, o rei Davi era já velho e de idade avançada;"
+    },
+    {
+     "tela": "e, por mais que o cobrissem de roupas, não aquecia.",
+     "voz": "e, por mais que o cobrissem de roupas, não aquecia."
+    },
+    {
+     "tela": "Disseram-lhe os seus servos:",
+     "voz": "Disseram-lhe os seus servos:"
+    },
+    {
+     "tela": "Procure-se para o rei, meu senhor, uma jovem donzela, que esteja diante do rei,",
+     "voz": "Procure-se para o rei, meu senhor, uma jovem donzela, que esteja diante do rei,"
+    },
+    {
+     "tela": "e tenha cuidado dele, e durma no seu seio, para que ele se aqueça.",
+     "voz": "e tenha cuidado dele, e durma no seu seio, para que ele se aqueça."
+    },
+    {
+     "tela": "Assim, procuraram por todos os termos de Israel uma donzela formosa;",
+     "voz": "Assim, procuraram por todos os termos de Israel uma donzela formosa;"
+    },
+    {
+     "tela": "acharam Abisague, sunamita, e trouxeram-na ao rei.",
+     "voz": "acharam Abisague, sunamita, e trouxeram-na ao rei."
+    },
+    {
+     "tela": "Era a donzela sobremaneira formosa;",
+     "voz": "Era a donzela sobremaneira formosa;"
+    },
+    {
+     "tela": "cuidava do rei e lhe assistia;",
+     "voz": "cuidava do rei e lhe assistia;"
+    },
+    {
+     "tela": "porém o rei não a conheceu.",
+     "voz": "porém o rei não a conheceu."
+    },
+    {
+     "tela": "Adonias, filho de Hagite, se exaltou, dizendo: Eu reinarei.",
+     "voz": "Adonias, filho de Hagite, se exaltou, dizendo: Eu reinarei."
+    },
+    {
+     "tela": "Adquiriu para si um carro, cavalos e cinquenta homens que corressem adiante dele.",
+     "voz": "Adquiriu para si um carro, cavalos e cinquenta homens que corressem adiante dele."
+    },
+    {
+     "tela": "Nunca seu pai o contrariou, dizendo: Por que fizeste isso?",
+     "voz": "Nunca seu pai o contrariou, dizendo: Por que fizeste isso?"
+    },
+    {
+     "tela": "Ele era também de boa presença e mais moço do que Absalão.",
+     "voz": "Ele era também de boa presença e mais moço do que Absalão."
+    },
+    {
+     "tela": "Tinha inteligência com Joabe, filho de Zeruia, e com o sacerdote Abiatar, que,",
+     "voz": "Tinha inteligência com Joabe, filho de Zeruia, e com o sacerdote Abiatar, que,"
+    },
+    {
+     "tela": "seguindo a Adonias, o ajudavam.",
+     "voz": "seguindo a Adonias, o ajudavam."
+    },
+    {
+     "tela": "Mas Zadoque, o sacerdote, e Benaia, filho de Joiada, e Natã, o profeta, e Simei, e Reí,",
+     "voz": "Mas Zadoque, o sacerdote, e Benaia, filho de Joiada, e Natã, o profeta, e Simei, e Reí,"
+    },
+    {
+     "tela": "e os valentes que Davi tinha não eram por Adonias.",
+     "voz": "e os valentes que Davi tinha não eram por Adonias."
+    },
+    {
+     "tela": "Adonias imolou ovelhas, e bois, e animais cevados junto à pedra de Zoelete,",
+     "voz": "Adonias imolou ovelhas, e bois, e animais cevados junto à pedra de Zoelete,"
+    },
+    {
+     "tela": "que está perto de En-Rogel.",
+     "voz": "que está perto de En-Rogel."
+    },
+    {
+     "tela": "Convidou todos os seus irmãos, filhos do rei, e todos os homens de Judá, servos do rei,",
+     "voz": "Convidou todos os seus irmãos, filhos do rei, e todos os homens de Judá, servos do rei,"
+    },
+    {
+     "tela": "porém a Natã, o profeta, e a Benaia, e os valentes e a Salomão, seu irmão, não os convidou.",
+     "voz": "porém a Natã, o profeta, e a Benaia, e os valentes e a Salomão, seu irmão, não os convidou."
+    },
+    {
+     "tela": "Então, disse Natã a Bate-Seba, mãe de Salomão:",
+     "voz": "Então, disse Natã a Bate-Seba, mãe de Salomão:"
+    },
+    {
+     "tela": "Não ouviste que Adonias, filho de Hagite, reina e que Davi, nosso senhor, não o sabe?",
+     "voz": "Não ouviste que Adonias, filho de Hagite, reina e que Davi, nosso senhor, não o sabe?"
+    },
+    {
+     "tela": "Vem, agora e permite que eu te dê um conselho,",
+     "voz": "Vem, agora e permite que eu te dê um conselho,"
+    },
+    {
+     "tela": "para que salves a tua vida e a de teu filho Salomão.",
+     "voz": "para que salves a tua vida e a de teu filho Salomão."
+    },
+    {
+     "tela": "Vai, entra ao rei Davi e dize-lhe:",
+     "voz": "Vai, entra ao rei Davi e dize-lhe:"
+    },
+    {
+     "tela": "Não juraste tu, ó rei, meu senhor, à tua escrava, dizendo:",
+     "voz": "Não juraste tu, ó rei, meu senhor, à tua escrava, dizendo:"
+    },
+    {
+     "tela": "Teu filho Salomão há de reinar depois de mim e há de sentar-se no meu trono?",
+     "voz": "Teu filho Salomão há de reinar depois de mim e há de sentar-se no meu trono?"
+    },
+    {
+     "tela": "Por que reina logo Adonias?",
+     "voz": "Por que reina logo Adonias?"
+    },
+    {
+     "tela": "Estando tu lá falando ainda com o rei,",
+     "voz": "Estando tu lá falando ainda com o rei,"
+    },
+    {
+     "tela": "eu também entrarei depois de ti e confirmarei as tuas palavras.",
+     "voz": "eu também entrarei depois de ti e confirmarei as tuas palavras."
+    },
+    {
+     "tela": "Entrou Bate-Seba ao rei na sua câmara.",
+     "voz": "Entrou Bate-Seba ao rei na sua câmara."
+    },
+    {
+     "tela": "O rei estava muito velho, e Abisague, sunamita, lhe assistia.",
+     "voz": "O rei estava muito velho, e Abisague, sunamita, lhe assistia."
+    },
+    {
+     "tela": "Bate-Seba inclinou-se e fez uma reverência ao rei, que perguntou: Que é o que queres?",
+     "voz": "Bate-Seba inclinou-se e fez uma reverência ao rei, que perguntou: Que é o que queres?"
+    },
+    {
+     "tela": "Respondeu-lhe ela: Meu senhor, tu juraste à tua escrava por Jeová, teu Deus, dizendo:",
+     "voz": "Respondeu-lhe ela: Meu senhor, tu juraste à tua escrava por Jeová, teu Deus, dizendo:"
+    },
+    {
+     "tela": "Teu filho Salomão há de reinar depois de mim e há de sentar-se no meu trono.",
+     "voz": "Teu filho Salomão há de reinar depois de mim e há de sentar-se no meu trono."
+    },
+    {
+     "tela": "Agora, eis que Adonias reina;",
+     "voz": "Agora, eis que Adonias reina;"
+    },
+    {
+     "tela": "e tu, ó rei, meu senhor, não o sabes.",
+     "voz": "e tu, ó rei, meu senhor, não o sabes."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 1, versículos 19 a 36",
+   "frases": [
+    {
+     "tela": "Ele imolou bois, e animais cevados, e ovelhas em abundância.",
+     "voz": "Ele imolou bois, e animais cevados, e ovelhas em abundância."
+    },
+    {
+     "tela": "Convidou todos os filhos do rei, e o sacerdote Abiatar, e a Joabe, general do exército,",
+     "voz": "Convidou todos os filhos do rei, e o sacerdote Abiatar, e a Joabe, general do exército,"
+    },
+    {
+     "tela": "mas a Salomão, teu filho, não o convidou.",
+     "voz": "mas a Salomão, teu filho, não o convidou."
+    },
+    {
+     "tela": "Agora, ó rei, meu senhor, os olhos de todo o Israel estão sobre ti,",
+     "voz": "Agora, ó rei, meu senhor, os olhos de todo o Israel estão sobre ti,"
+    },
+    {
+     "tela": "para que lhe declares quem há de sentar-se no teu trono depois de ti.",
+     "voz": "para que lhe declares quem há de sentar-se no teu trono depois de ti."
+    },
+    {
+     "tela": "De outra forma, sucederá que, quando o rei, meu senhor, dormir com seus pais,",
+     "voz": "De outra forma, sucederá que, quando o rei, meu senhor, dormir com seus pais,"
+    },
+    {
+     "tela": "eu e meu filho Salomão seremos tidos por culpados.",
+     "voz": "eu e meu filho Salomão seremos tidos por culpados."
+    },
+    {
+     "tela": "Enquanto ela ainda falava com o rei, entrou o profeta Natã.",
+     "voz": "Enquanto ela ainda falava com o rei, entrou o profeta Natã."
+    },
+    {
+     "tela": "Avisaram ao rei, dizendo:",
+     "voz": "Avisaram ao rei, dizendo:"
+    },
+    {
+     "tela": "Eis aí está o profeta Natã.",
+     "voz": "Eis aí está o profeta Natã."
+    },
+    {
+     "tela": "Tendo entrado à presença do rei, lançou-se com o rosto em terra. E disse Natã:",
+     "voz": "Tendo entrado à presença do rei, lançou-se com o rosto em terra. E disse Natã:"
+    },
+    {
+     "tela": "Ó rei, meu senhor, disseste tu:",
+     "voz": "Ó rei, meu senhor, disseste tu:"
+    },
+    {
+     "tela": "Adonias há de reinar depois de mim e há de sentar-se no meu trono?",
+     "voz": "Adonias há de reinar depois de mim e há de sentar-se no meu trono?"
+    },
+    {
+     "tela": "Pois desceu, hoje, e imolou bois, e animais cevados, e ovelhas em abundância,",
+     "voz": "Pois desceu, hoje, e imolou bois, e animais cevados, e ovelhas em abundância,"
+    },
+    {
+     "tela": "e convidou todos os filhos do rei, e os generais do exército, e ao sacerdote Abiatar.",
+     "voz": "e convidou todos os filhos do rei, e os generais do exército, e ao sacerdote Abiatar."
+    },
+    {
+     "tela": "Eis que estão comendo, e bebendo diante dele, e dizendo: Viva o rei Adonias!",
+     "voz": "Eis que estão comendo, e bebendo diante dele, e dizendo: Viva o rei Adonias!"
+    },
+    {
+     "tela": "Porém não me convidou a mim, que sou servo teu, nem ao sacerdote Zadoque, nem Benaia,",
+     "voz": "Porém não me convidou a mim, que sou servo teu, nem ao sacerdote Zadoque, nem Benaia,"
+    },
+    {
+     "tela": "filho de Joiada, nem ao teu servo Salomão.",
+     "voz": "filho de Joiada, nem ao teu servo Salomão."
+    },
+    {
+     "tela": "Foi feito isso da parte do rei, meu senhor?",
+     "voz": "Foi feito isso da parte do rei, meu senhor?"
+    },
+    {
+     "tela": "Não declaraste ao teu servo quem havia de assentar-se no teu trono depois de ti?",
+     "voz": "Não declaraste ao teu servo quem havia de assentar-se no teu trono depois de ti?"
+    },
+    {
+     "tela": "O rei Davi respondeu: Chamai-me a Bate-Seba.",
+     "voz": "O rei Davi respondeu: Chamai-me a Bate-Seba."
+    },
+    {
+     "tela": "Ela se apresentou ao rei e ficou de pé perante ele. O rei jurou e disse:",
+     "voz": "Ela se apresentou ao rei e ficou de pé perante ele. O rei jurou e disse:"
+    },
+    {
+     "tela": "Pela vida de Jeová, que me livrou a alma de toda a angústia, que,",
+     "voz": "Pela vida de Jeová, que me livrou a alma de toda a angústia, que,"
+    },
+    {
+     "tela": "como te jurei por Jeová, rei de Israel, dizendo:",
+     "voz": "como te jurei por Jeová, rei de Israel, dizendo:"
+    },
+    {
+     "tela": "Teu filho Salomão há de reinar depois de mim e há de sentar-se no meu trono em meu",
+     "voz": "Teu filho Salomão há de reinar depois de mim e há de sentar-se no meu trono em meu"
+    },
+    {
+     "tela": "lugar, assim o hei de cumprir hoje.",
+     "voz": "lugar, assim o hei de cumprir hoje."
+    },
+    {
+     "tela": "Bate-Seba prostrou-se com o rosto em terra, e fez uma reverência ao rei, e disse:",
+     "voz": "Bate-Seba prostrou-se com o rosto em terra, e fez uma reverência ao rei, e disse:"
+    },
+    {
+     "tela": "Viva o rei Davi, meu senhor, para sempre! Disse o rei Davi:",
+     "voz": "Viva o rei Davi, meu senhor, para sempre! Disse o rei Davi:"
+    },
+    {
+     "tela": "Chamai-me a Zadoque, o sacerdote, e a Natã, o profeta, e a Benaia, filho de Joiada.",
+     "voz": "Chamai-me a Zadoque, o sacerdote, e a Natã, o profeta, e a Benaia, filho de Joiada."
+    },
+    {
+     "tela": "Eles entraram à presença do rei. Disse-lhes o rei:",
+     "voz": "Eles entraram à presença do rei. Disse-lhes o rei:"
+    },
+    {
+     "tela": "Tomai convosco os servos do vosso senhor,",
+     "voz": "Tomai convosco os servos do vosso senhor,"
+    },
+    {
+     "tela": "fazei montar na minha mula meu filho Salomão e levai-o a Giom.",
+     "voz": "fazei montar na minha mula meu filho Salomão e levai-o a Giom."
+    },
+    {
+     "tela": "O sacerdote Zadoque e o profeta Natã o unjam ali em rei sobre Israel.",
+     "voz": "O sacerdote Zadoque e o profeta Natã o unjam ali em rei sobre Israel."
+    },
+    {
+     "tela": "Tocai a trombeta e dizei: Viva o rei Salomão!",
+     "voz": "Tocai a trombeta e dizei: Viva o rei Salomão!"
+    },
+    {
+     "tela": "Então, subireis após ele, e ele há de vir e sentar-se no meu trono;",
+     "voz": "Então, subireis após ele, e ele há de vir e sentar-se no meu trono;"
+    },
+    {
+     "tela": "pois há de reinar em meu lugar.",
+     "voz": "pois há de reinar em meu lugar."
+    },
+    {
+     "tela": "A ele designei para ser príncipe sobre Israel e sobre Judá.",
+     "voz": "A ele designei para ser príncipe sobre Israel e sobre Judá."
+    },
+    {
+     "tela": "Benaia, filho de Joiada, respondeu ao rei: Amém!",
+     "voz": "Benaia, filho de Joiada, respondeu ao rei: Amém!"
+    },
+    {
+     "tela": "Assim o diga também Jeová, Deus do rei, meu senhor.",
+     "voz": "Assim o diga também Jeová, Deus do rei, meu senhor."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 1, versículos 37 a 53",
+   "frases": [
+    {
+     "tela": "Bem como Jeová tem sido com o rei, meu senhor,",
+     "voz": "Bem como Jeová tem sido com o rei, meu senhor,"
+    },
+    {
+     "tela": "assim seja ele com Salomão e faça o trono deste maior do que o trono do rei Davi, meu senhor.",
+     "voz": "assim seja ele com Salomão e faça o trono deste maior do que o trono do rei Davi, meu senhor."
+    },
+    {
+     "tela": "Desceu Zadoque, o sacerdote, e Natã, o profeta, e Benaia, filho de Joiada,",
+     "voz": "Desceu Zadoque, o sacerdote, e Natã, o profeta, e Benaia, filho de Joiada,"
+    },
+    {
+     "tela": "e os quereteus, e os peleteus, e fizeram montar a Salomão na mula do rei Davi,",
+     "voz": "e os quereteus, e os peleteus, e fizeram montar a Salomão na mula do rei Davi,"
+    },
+    {
+     "tela": "e levaram-no a Giom. O sacerdote Zadoque tomou da Tenda o chifre do óleo e ungiu a Salomão.",
+     "voz": "e levaram-no a Giom. O sacerdote Zadoque tomou da Tenda o chifre do óleo e ungiu a Salomão."
+    },
+    {
+     "tela": "Tocaram a trombeta e todo o povo disse: Viva o rei Salomão!",
+     "voz": "Tocaram a trombeta e todo o povo disse: Viva o rei Salomão!"
+    },
+    {
+     "tela": "Todo o povo subiu após ele, tocando flauta e alegrando-se com grande alegria,",
+     "voz": "Todo o povo subiu após ele, tocando flauta e alegrando-se com grande alegria,"
+    },
+    {
+     "tela": "de modo que a terra retiniu com o seu clamor.",
+     "voz": "de modo que a terra retiniu com o seu clamor."
+    },
+    {
+     "tela": "Adonias e todos os convidados que com ele estavam o ouviram,",
+     "voz": "Adonias e todos os convidados que com ele estavam o ouviram,"
+    },
+    {
+     "tela": "ao tempo em que tinham acabado de comer.",
+     "voz": "ao tempo em que tinham acabado de comer."
+    },
+    {
+     "tela": "Tendo Joabe ouvido o soar da trombeta, perguntou:",
+     "voz": "Tendo Joabe ouvido o soar da trombeta, perguntou:"
+    },
+    {
+     "tela": "Para que é este ruído da cidade alvoroçada?",
+     "voz": "Para que é este ruído da cidade alvoroçada?"
+    },
+    {
+     "tela": "Ainda ele falava, eis que chegou Jônatas, filho do sacerdote Abiatar; e disse Adonias:",
+     "voz": "Ainda ele falava, eis que chegou Jônatas, filho do sacerdote Abiatar; e disse Adonias:"
+    },
+    {
+     "tela": "Entra, pois tu és homem de bem e trazes boas novas.",
+     "voz": "Entra, pois tu és homem de bem e trazes boas novas."
+    },
+    {
+     "tela": "Respondeu Jônatas a Adonias:",
+     "voz": "Respondeu Jônatas a Adonias:"
+    },
+    {
+     "tela": "O rei Davi, nosso senhor, constituiu rei a Salomão.",
+     "voz": "O rei Davi, nosso senhor, constituiu rei a Salomão."
+    },
+    {
+     "tela": "O rei enviou com ele a Zadoque, o sacerdote, e a Natã, o profeta, e a Benaia,",
+     "voz": "O rei enviou com ele a Zadoque, o sacerdote, e a Natã, o profeta, e a Benaia,"
+    },
+    {
+     "tela": "filho de Joiada, e aos quereteus e aos peleteus, os quais o fizeram montar na mula do rei.",
+     "voz": "filho de Joiada, e aos quereteus e aos peleteus, os quais o fizeram montar na mula do rei."
+    },
+    {
+     "tela": "O sacerdote Zadoque e o profeta Natã ungiram-no rei em Giom;",
+     "voz": "O sacerdote Zadoque e o profeta Natã ungiram-no rei em Giom;"
+    },
+    {
+     "tela": "e dali subiram alegres, de modo que a cidade se alvoroçou.",
+     "voz": "e dali subiram alegres, de modo que a cidade se alvoroçou."
+    },
+    {
+     "tela": "Este é o ruído que ouvistes.",
+     "voz": "Este é o ruído que ouvistes."
+    },
+    {
+     "tela": "Também Salomão já está sentado no trono do reino.",
+     "voz": "Também Salomão já está sentado no trono do reino."
+    },
+    {
+     "tela": "Além disso, os servos do rei foram abençoar o rei Davi, nosso senhor, dizendo:",
+     "voz": "Além disso, os servos do rei foram abençoar o rei Davi, nosso senhor, dizendo:"
+    },
+    {
+     "tela": "Faça Deus o nome de Salomão melhor do que o teu nome e faça o trono dele maior do que o",
+     "voz": "Faça Deus o nome de Salomão melhor do que o teu nome e faça o trono dele maior do que o"
+    },
+    {
+     "tela": "teu trono. Inclinou-se o rei no leito.",
+     "voz": "teu trono. Inclinou-se o rei no leito."
+    },
+    {
+     "tela": "Também assim falou o rei:",
+     "voz": "Também assim falou o rei:"
+    },
+    {
+     "tela": "Bendito seja Jeová, Deus de Israel,",
+     "voz": "Bendito seja Jeová, Deus de Israel,"
+    },
+    {
+     "tela": "que deu quem hoje aos meus olhos se assentasse no meu trono!",
+     "voz": "que deu quem hoje aos meus olhos se assentasse no meu trono!"
+    },
+    {
+     "tela": "Todos os convidados de Adonias tremeram e levantaram-se, e cada um foi para sua parte.",
+     "voz": "Todos os convidados de Adonias tremeram e levantaram-se, e cada um foi para sua parte."
+    },
+    {
+     "tela": "Adonias teve medo por causa de Salomão, e levantou-se, e foi abraçar com os chifres do altar.",
+     "voz": "Adonias teve medo por causa de Salomão, e levantou-se, e foi abraçar com os chifres do altar."
+    },
+    {
+     "tela": "Foi dito a Salomão:",
+     "voz": "Foi dito a Salomão:"
+    },
+    {
+     "tela": "Adonias tem medo de Salomão, pois eis que está agarrado aos chifres do altar, dizendo:",
+     "voz": "Adonias tem medo de Salomão, pois eis que está agarrado aos chifres do altar, dizendo:"
+    },
+    {
+     "tela": "Jure-me, hoje, o rei Salomão que não fará morrer seu servo à espada. Salomão respondeu:",
+     "voz": "Jure-me, hoje, o rei Salomão que não fará morrer seu servo à espada. Salomão respondeu:"
+    },
+    {
+     "tela": "Se ele se houver como homem de bem, não cairá à terra nem um só cabelo seu;",
+     "voz": "Se ele se houver como homem de bem, não cairá à terra nem um só cabelo seu;"
+    },
+    {
+     "tela": "porém, se se achar nele maldade, morrerá.",
+     "voz": "porém, se se achar nele maldade, morrerá."
+    },
+    {
+     "tela": "Enviou o rei Salomão, e fizeram-no descer, tirando-o do altar.",
+     "voz": "Enviou o rei Salomão, e fizeram-no descer, tirando-o do altar."
+    },
+    {
+     "tela": "Adonias veio e fez uma reverência ao rei Salomão, que lhe disse: Vai para tua casa.",
+     "voz": "Adonias veio e fez uma reverência ao rei Salomão, que lhe disse: Vai para tua casa."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 2, versículos 1 a 11",
+   "frases": [
+    {
+     "tela": "Aproximaram-se os dias em que Davi havia de morrer, e deu ele ordem a seu filho Salomão,",
+     "voz": "Aproximaram-se os dias em que Davi havia de morrer, e deu ele ordem a seu filho Salomão,"
+    },
+    {
+     "tela": "dizendo: Eu vou indo pelo caminho de toda a terra.",
+     "voz": "dizendo: Eu vou indo pelo caminho de toda a terra."
+    },
+    {
+     "tela": "Esforça-te, porta-te varonilmente e cumpre o serviço que é devido a Jeová, teu Deus,",
+     "voz": "Esforça-te, porta-te varonilmente e cumpre o serviço que é devido a Jeová, teu Deus,"
+    },
+    {
+     "tela": "andando pelos seus caminhos, guardando os seus estatutos, os seus mandamentos,",
+     "voz": "andando pelos seus caminhos, guardando os seus estatutos, os seus mandamentos,"
+    },
+    {
+     "tela": "os seus juízos e os seus testemunhos, conforme está escrito na lei de Moisés,",
+     "voz": "os seus juízos e os seus testemunhos, conforme está escrito na lei de Moisés,"
+    },
+    {
+     "tela": "para que prosperes em tudo o que fizeres e por onde quer que fores,",
+     "voz": "para que prosperes em tudo o que fizeres e por onde quer que fores,"
+    },
+    {
+     "tela": "a fim de que Jeová confirme a sua palavra que falou acerca de mim, dizendo:",
+     "voz": "a fim de que Jeová confirme a sua palavra que falou acerca de mim, dizendo:"
+    },
+    {
+     "tela": "Se teus filhos vigiarem sobre os seus caminhos, andando diante de mim em verdade,",
+     "voz": "Se teus filhos vigiarem sobre os seus caminhos, andando diante de mim em verdade,"
+    },
+    {
+     "tela": "de todo o seu coração e de toda a sua alma, não te faltará, disse ele,",
+     "voz": "de todo o seu coração e de toda a sua alma, não te faltará, disse ele,"
+    },
+    {
+     "tela": "sucessor ao trono de Israel.",
+     "voz": "sucessor ao trono de Israel."
+    },
+    {
+     "tela": "Tu sabes também o que me fez Joabe, filho de Zeruia, a saber,",
+     "voz": "Tu sabes também o que me fez Joabe, filho de Zeruia, a saber,"
+    },
+    {
+     "tela": "o que fez aos dois generais do exército, a Abner, filho de Ner, e a Amasa,",
+     "voz": "o que fez aos dois generais do exército, a Abner, filho de Ner, e a Amasa,"
+    },
+    {
+     "tela": "filho de Jéter, aos quais ele matou e, em tempo de paz, derramou o sangue de guerra,",
+     "voz": "filho de Jéter, aos quais ele matou e, em tempo de paz, derramou o sangue de guerra,"
+    },
+    {
+     "tela": "tingindo o cinto que trazia sobre os rins e os sapatos que tinha nos pés.",
+     "voz": "tingindo o cinto que trazia sobre os rins e os sapatos que tinha nos pés."
+    },
+    {
+     "tela": "Faze conforme a tua sabedoria e não permitas que as suas cãs desçam em paz à sepultura.",
+     "voz": "Faze conforme a tua sabedoria e não permitas que as suas cãs desçam em paz à sepultura."
+    },
+    {
+     "tela": "Porém usa de misericórdia com os filhos de Barzilai, gileadita,",
+     "voz": "Porém usa de misericórdia com os filhos de Barzilai, gileadita,"
+    },
+    {
+     "tela": "e sejam eles do número dos que comem à tua mesa, porque assim se houveram comigo,",
+     "voz": "e sejam eles do número dos que comem à tua mesa, porque assim se houveram comigo,"
+    },
+    {
+     "tela": "quando eu fugia de diante de Absalão, teu irmão.",
+     "voz": "quando eu fugia de diante de Absalão, teu irmão."
+    },
+    {
+     "tela": "Eis que também contigo está Simei, filho de Gera, homem benjamita, de Baurim,",
+     "voz": "Eis que também contigo está Simei, filho de Gera, homem benjamita, de Baurim,"
+    },
+    {
+     "tela": "que me amaldiçoou com uma cruel maldição no dia em que eu ia a Maanaim.",
+     "voz": "que me amaldiçoou com uma cruel maldição no dia em que eu ia a Maanaim."
+    },
+    {
+     "tela": "Mas ele desceu a encontrar-se comigo junto ao Jordão, e eu lhe jurei por Jeová, dizendo:",
+     "voz": "Mas ele desceu a encontrar-se comigo junto ao Jordão, e eu lhe jurei por Jeová, dizendo:"
+    },
+    {
+     "tela": "Não te matarei à espada. Agora, não o tenhas por inocente, porque és homem sábio;",
+     "voz": "Não te matarei à espada. Agora, não o tenhas por inocente, porque és homem sábio;"
+    },
+    {
+     "tela": "saberás o que lhe hás de fazer e farás que as suas cãs não desçam sem sangue à sepultura.",
+     "voz": "saberás o que lhe hás de fazer e farás que as suas cãs não desçam sem sangue à sepultura."
+    },
+    {
+     "tela": "Davi dormiu com seus pais e foi sepultado na Cidade de Davi.",
+     "voz": "Davi dormiu com seus pais e foi sepultado na Cidade de Davi."
+    },
+    {
+     "tela": "Os dias que Davi reinou sobre Israel foram quarenta anos:",
+     "voz": "Os dias que Davi reinou sobre Israel foram quarenta anos:"
+    },
+    {
+     "tela": "em Hebrom reinou sete anos e em Jerusalém reinou trinta e três anos.",
+     "voz": "em Hebrom reinou sete anos e em Jerusalém reinou trinta e três anos."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "O rei Davi estava velho. Aquele homem valente, que tinha enfrentado o leão, o urso e o gigante,",
+     "voz": "O rei Davi estava velho. Aquele homem valente, que tinha enfrentado o leão, o urso e o gigante,"
+    },
+    {
+     "tela": "agora passava os dias deitado e sentia frio.",
+     "voz": "agora passava os dias deitado e sentia frio."
+    },
+    {
+     "tela": "Enquanto o pai estava fraco, um dos filhos, chamado Adonias, quis tomar o trono à força.",
+     "voz": "Enquanto o pai estava fraco, um dos filhos, chamado Adonias, quis tomar o trono à força."
+    },
+    {
+     "tela": "Ele juntou soldados, fez uma grande festa fora da cidade e se declarou rei.",
+     "voz": "Ele juntou soldados, fez uma grande festa fora da cidade e se declarou rei."
+    },
+    {
+     "tela": "Mas Deus já tinha escolhido Salomão para reinar depois de Davi,",
+     "voz": "Mas Deus já tinha escolhido Salomão para reinar depois de Davi,"
+    },
+    {
+     "tela": "e o próprio Davi tinha prometido isso a Bate-Seba, a mãe de Salomão.",
+     "voz": "e o próprio Davi tinha prometido isso a Bate-Seba, a mãe de Salomão."
+    },
+    {
+     "tela": "O profeta Natã ficou sabendo da festa e avisou Bate-Seba.",
+     "voz": "O profeta Natã ficou sabendo da festa e avisou Bate-Seba."
+    },
+    {
+     "tela": "Os dois foram até o quarto do rei e contaram tudo.",
+     "voz": "Os dois foram até o quarto do rei e contaram tudo."
+    },
+    {
+     "tela": "Davi, mesmo doente, agiu com firmeza.",
+     "voz": "Davi, mesmo doente, agiu com firmeza."
+    },
+    {
+     "tela": "Mandou que Salomão fosse levado montado na mula do rei até a fonte de Giom.",
+     "voz": "Mandou que Salomão fosse levado montado na mula do rei até a fonte de Giom."
+    },
+    {
+     "tela": "Lá, o sacerdote Zadoque e o profeta Natã o ungiram rei.",
+     "voz": "Lá, o sacerdote Zadoque e o profeta Natã o ungiram rei."
+    },
+    {
+     "tela": "As trombetas tocaram e o povo gritou: Viva o rei Salomão!",
+     "voz": "As trombetas tocaram e o povo gritou: Viva o rei Salomão!"
+    },
+    {
+     "tela": "A festa foi tão alegre que a terra parecia tremer.",
+     "voz": "A festa foi tão alegre que a terra parecia tremer."
+    },
+    {
+     "tela": "Quando os convidados de Adonias ouviram o barulho, fugiram com medo.",
+     "voz": "Quando os convidados de Adonias ouviram o barulho, fugiram com medo."
+    },
+    {
+     "tela": "Adonias correu para o altar e pediu misericórdia, e Salomão poupou a sua vida.",
+     "voz": "Adonias correu para o altar e pediu misericórdia, e Salomão poupou a sua vida."
+    },
+    {
+     "tela": "Antes de morrer, Davi chamou o filho e lhe deu conselhos:",
+     "voz": "Antes de morrer, Davi chamou o filho e lhe deu conselhos:"
+    },
+    {
+     "tela": "seja forte, guarde os mandamentos do Senhor e governe com justiça e sabedoria.",
+     "voz": "seja forte, guarde os mandamentos do Senhor e governe com justiça e sabedoria."
+    },
+    {
+     "tela": "Depois de quarenta anos de reinado, Davi descansou com os seus pais.",
+     "voz": "Depois de quarenta anos de reinado, Davi descansou com os seus pais."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus cumpre o que promete, mesmo quando as pessoas tentam atrapalhar.",
+     "voz": "Aprendemos que Deus cumpre o que promete, mesmo quando as pessoas tentam atrapalhar."
+    },
+    {
+     "tela": "Adonias quis passar à frente, mas o plano de Deus continuou firme.",
+     "voz": "Adonias quis passar à frente, mas o plano de Deus continuou firme."
+    },
+    {
+     "tela": "Aprendemos também que as decisões importantes precisam ser tomadas a tempo.",
+     "voz": "Aprendemos também que as decisões importantes precisam ser tomadas a tempo."
+    },
+    {
+     "tela": "Davi tinha um ponto fraco:",
+     "voz": "Davi tinha um ponto fraco:"
+    },
+    {
+     "tela": "muitas vezes ficava calado diante dos erros dos filhos e não os corrigia.",
+     "voz": "muitas vezes ficava calado diante dos erros dos filhos e não os corrigia."
+    },
+    {
+     "tela": "Essa omissão abriu espaço para a confusão.",
+     "voz": "Essa omissão abriu espaço para a confusão."
+    },
+    {
+     "tela": "Quando finalmente agiu, a paz voltou ao reino.",
+     "voz": "Quando finalmente agiu, a paz voltou ao reino."
+    },
+    {
+     "tela": "Vemos ainda o valor de pessoas fiéis por perto.",
+     "voz": "Vemos ainda o valor de pessoas fiéis por perto."
+    },
+    {
+     "tela": "Natã e Bate-Seba não ficaram parados.",
+     "voz": "Natã e Bate-Seba não ficaram parados."
+    },
+    {
+     "tela": "Eles falaram com respeito e coragem, e assim ajudaram o rei a fazer o que era certo.",
+     "voz": "Eles falaram com respeito e coragem, e assim ajudaram o rei a fazer o que era certo."
+    },
+    {
+     "tela": "E aprendemos com os últimos conselhos de Davi.",
+     "voz": "E aprendemos com os últimos conselhos de Davi."
+    },
+    {
+     "tela": "Ele não deixou para o filho só um trono, deixou um caminho:",
+     "voz": "Ele não deixou para o filho só um trono, deixou um caminho:"
+    },
+    {
+     "tela": "obedecer a Deus de todo o coração.",
+     "voz": "obedecer a Deus de todo o coração."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Deus tinha prometido a Davi que da sua família viria um rei cujo reino nunca teria fim.",
+     "voz": "Deus tinha prometido a Davi que da sua família viria um rei cujo reino nunca teria fim."
+    },
+    {
+     "tela": "Salomão foi um rei sábio, mas morreu e o seu reino passou.",
+     "voz": "Salomão foi um rei sábio, mas morreu e o seu reino passou."
+    },
+    {
+     "tela": "Essa promessa só se cumpriu de verdade em Jesus, o Filho de Davi.",
+     "voz": "Essa promessa só se cumpriu de verdade em Jesus, o Filho de Davi."
+    },
+    {
+     "tela": "Adonias tentou tomar o trono pela força.",
+     "voz": "Adonias tentou tomar o trono pela força."
+    },
+    {
+     "tela": "Jesus fez o caminho contrário:",
+     "voz": "Jesus fez o caminho contrário:"
+    },
+    {
+     "tela": "era Rei e se fez servo, e venceu não pela espada, mas pela cruz.",
+     "voz": "era Rei e se fez servo, e venceu não pela espada, mas pela cruz."
+    },
+    {
+     "tela": "Salomão foi ungido com óleo e montou numa mula diante do povo.",
+     "voz": "Salomão foi ungido com óleo e montou numa mula diante do povo."
+    },
+    {
+     "tela": "Séculos depois, Jesus entrou em Jerusalém montado num jumentinho, e o povo gritou:",
+     "voz": "Séculos depois, Jesus entrou em Jerusalém montado num jumentinho, e o povo gritou:"
+    },
+    {
+     "tela": "Hosana ao Filho de Davi!",
+     "voz": "Hosana ao Filho de Davi!"
+    },
+    {
+     "tela": "O reino de Jesus é eterno e de paz, e nele há lugar para todos os que o recebem como Rei.",
+     "voz": "O reino de Jesus é eterno e de paz, e nele há lugar para todos os que o recebem como Rei."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Pense nas decisões que você precisa tomar e que afetam outras pessoas, como a família,",
+     "voz": "Pense nas decisões que você precisa tomar e que afetam outras pessoas, como a família,"
+    },
+    {
+     "tela": "a casa ou os bens. Não deixe para depois.",
+     "voz": "a casa ou os bens. Não deixe para depois."
+    },
+    {
+     "tela": "Ore, peça a direção do Senhor e resolva com amor e clareza, enquanto há tempo.",
+     "voz": "Ore, peça a direção do Senhor e resolva com amor e clareza, enquanto há tempo."
+    },
+    {
+     "tela": "Se você é avô ou avó, lembre-se do exemplo de Davi:",
+     "voz": "Se você é avô ou avó, lembre-se do exemplo de Davi:"
+    },
+    {
+     "tela": "os conselhos que deixamos valem mais do que qualquer herança.",
+     "voz": "os conselhos que deixamos valem mais do que qualquer herança."
+    },
+    {
+     "tela": "Fale aos seus filhos e netos sobre a fidelidade de Deus na sua vida. E confie:",
+     "voz": "Fale aos seus filhos e netos sobre a fidelidade de Deus na sua vida. E confie:"
+    },
+    {
+     "tela": "o Senhor cuida da sua história até o fim.",
+     "voz": "o Senhor cuida da sua história até o fim."
+    },
+    {
+     "tela": "Assim como Davi terminou bem, você também pode terminar a sua carreira guardando a fé,",
+     "voz": "Assim como Davi terminou bem, você também pode terminar a sua carreira guardando a fé,"
+    },
+    {
+     "tela": "firme nas promessas daquele que reina para sempre.",
+     "voz": "firme nas promessas daquele que reina para sempre."
+    }
+   ]
+  }
+ ]
+}

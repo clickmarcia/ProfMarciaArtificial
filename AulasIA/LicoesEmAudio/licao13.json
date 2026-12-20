@@ -1,0 +1,815 @@
+{
+ "numero": 13,
+ "titulo": "Investidas da Síria contra Israel",
+ "referencia": "2 Reis 6 e 7",
+ "autor": "autor não identificado na revista",
+ "resumo": "Cercado pelos sírios, Eliseu disse: são mais os que estão conosco. Deus abriu os olhos do servo e, depois, livrou Samaria da fome.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o profeta Eliseu idoso e o seu jovem servo no alto de uma colina perto da cidade de Dotã, ao amanhecer; abaixo, um exército sírio cerca a cidade, e nos montes em volta brilham carros e cavalos de fogo vistos pelo servo, de olhos arregalados. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 6, versículos 1 a 17",
+   "frases": [
+    {
+     "tela": "Os filhos dos profetas disseram a Eliseu:",
+     "voz": "Os filhos dos profetas disseram a Eliseu:"
+    },
+    {
+     "tela": "Eis que o lugar em que habitamos diante da tua face é estreito demais para nós.",
+     "voz": "Eis que o lugar em que habitamos diante da tua face é estreito demais para nós."
+    },
+    {
+     "tela": "Vamos até o Jordão, tomemos de lá cada um de nós uma viga e edifiquemos ali um lugar em",
+     "voz": "Vamos até o Jordão, tomemos de lá cada um de nós uma viga e edifiquemos ali um lugar em"
+    },
+    {
+     "tela": "que habitemos. Respondeu ele: Ide. Disse um:",
+     "voz": "que habitemos. Respondeu ele: Ide. Disse um:"
+    },
+    {
+     "tela": "Digna-te de ir com os teus servos. Ele tornou: Eu irei. Assim, foi com eles.",
+     "voz": "Digna-te de ir com os teus servos. Ele tornou: Eu irei. Assim, foi com eles."
+    },
+    {
+     "tela": "Chegados ao Jordão, cortavam madeiras.",
+     "voz": "Chegados ao Jordão, cortavam madeiras."
+    },
+    {
+     "tela": "Quando um cortava a sua viga, caiu na água o ferro do machado; ele gritou e disse: Ai!",
+     "voz": "Quando um cortava a sua viga, caiu na água o ferro do machado; ele gritou e disse: Ai!"
+    },
+    {
+     "tela": "Meu senhor! Porque era emprestado.",
+     "voz": "Meu senhor! Porque era emprestado."
+    },
+    {
+     "tela": "Perguntou o homem de Deus: Onde caiu? Ele lhe mostrou o lugar.",
+     "voz": "Perguntou o homem de Deus: Onde caiu? Ele lhe mostrou o lugar."
+    },
+    {
+     "tela": "Então, Eliseu cortou um pau, o lançou ali e fez nadar o ferro. Disse: Levanta-o.",
+     "voz": "Então, Eliseu cortou um pau, o lançou ali e fez nadar o ferro. Disse: Levanta-o."
+    },
+    {
+     "tela": "Estendeu ele a mão e o tomou.",
+     "voz": "Estendeu ele a mão e o tomou."
+    },
+    {
+     "tela": "Ora, o rei da Síria fazia guerra a Israel;",
+     "voz": "Ora, o rei da Síria fazia guerra a Israel;"
+    },
+    {
+     "tela": "teve conselho com os seus servos, dizendo:",
+     "voz": "teve conselho com os seus servos, dizendo:"
+    },
+    {
+     "tela": "Em tal e tal lugar, estará o meu acampamento.",
+     "voz": "Em tal e tal lugar, estará o meu acampamento."
+    },
+    {
+     "tela": "Mandou o homem de Deus dizer ao rei de Israel:",
+     "voz": "Mandou o homem de Deus dizer ao rei de Israel:"
+    },
+    {
+     "tela": "Guarda-te, não passes por tal e tal lugar, porque os siros estão descendo ali.",
+     "voz": "Guarda-te, não passes por tal e tal lugar, porque os siros estão descendo ali."
+    },
+    {
+     "tela": "O rei de Israel enviou ao lugar que o homem de Deus lhe dissera e de que o avisara;",
+     "voz": "O rei de Israel enviou ao lugar que o homem de Deus lhe dissera e de que o avisara;"
+    },
+    {
+     "tela": "assim, se salvou ali não uma nem duas vezes.",
+     "voz": "assim, se salvou ali não uma nem duas vezes."
+    },
+    {
+     "tela": "Turbou-se o coração do rei da Síria por causa disso, chamou os seus servos e disse-lhes:",
+     "voz": "Turbou-se o coração do rei da Síria por causa disso, chamou os seus servos e disse-lhes:"
+    },
+    {
+     "tela": "Não me mostrareis qual de nós é pelo rei de Israel?",
+     "voz": "Não me mostrareis qual de nós é pelo rei de Israel?"
+    },
+    {
+     "tela": "Respondeu um dos seus servos:",
+     "voz": "Respondeu um dos seus servos:"
+    },
+    {
+     "tela": "Não é assim, ó rei, meu senhor;",
+     "voz": "Não é assim, ó rei, meu senhor;"
+    },
+    {
+     "tela": "mas o profeta Eliseu, que está em Israel,",
+     "voz": "mas o profeta Eliseu, que está em Israel,"
+    },
+    {
+     "tela": "refere ao rei de Israel as palavras que falas na tua câmara de dormir. Ele disse:",
+     "voz": "refere ao rei de Israel as palavras que falas na tua câmara de dormir. Ele disse:"
+    },
+    {
+     "tela": "Ide e vede onde está, para que eu envie e faça trazê-lo. Foi-lhe dito:",
+     "voz": "Ide e vede onde está, para que eu envie e faça trazê-lo. Foi-lhe dito:"
+    },
+    {
+     "tela": "Eis que ele está em Dotã.",
+     "voz": "Eis que ele está em Dotã."
+    },
+    {
+     "tela": "Portanto, mandou para lá cavalos e carros e uma tropa numerosa;",
+     "voz": "Portanto, mandou para lá cavalos e carros e uma tropa numerosa;"
+    },
+    {
+     "tela": "chegaram de noite e cercaram a cidade.",
+     "voz": "chegaram de noite e cercaram a cidade."
+    },
+    {
+     "tela": "Tendo-se levantado cedo o servo do homem de Deus e saído para fora,",
+     "voz": "Tendo-se levantado cedo o servo do homem de Deus e saído para fora,"
+    },
+    {
+     "tela": "eis que uma tropa de cavalos e carros estava ao redor da cidade. Disse-lhe o seu servo: Ai!",
+     "voz": "eis que uma tropa de cavalos e carros estava ao redor da cidade. Disse-lhe o seu servo: Ai!"
+    },
+    {
+     "tela": "Meu senhor! Como havemos de fazer? Respondeu ele: Não tenhas medo;",
+     "voz": "Meu senhor! Como havemos de fazer? Respondeu ele: Não tenhas medo;"
+    },
+    {
+     "tela": "pois mais são os que estão conosco do que os que estão com eles. Orou Eliseu e disse:",
+     "voz": "pois mais são os que estão conosco do que os que estão com eles. Orou Eliseu e disse:"
+    },
+    {
+     "tela": "Jeová, abre os seus olhos, para que veja.",
+     "voz": "Jeová, abre os seus olhos, para que veja."
+    },
+    {
+     "tela": "Abriu Jeová os olhos do moço, que viu o monte cheio de cavalos e carros de fogo ao redor",
+     "voz": "Abriu Jeová os olhos do moço, que viu o monte cheio de cavalos e carros de fogo ao redor"
+    },
+    {
+     "tela": "de Eliseu.",
+     "voz": "de Eliseu."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 6, versículos 18 a 33",
+   "frases": [
+    {
+     "tela": "Ao descerem os siros a ele, orou Eliseu a Jeová e disse:",
+     "voz": "Ao descerem os siros a ele, orou Eliseu a Jeová e disse:"
+    },
+    {
+     "tela": "Fere de cegueira a essa gente.",
+     "voz": "Fere de cegueira a essa gente."
+    },
+    {
+     "tela": "Feriu-a de cegueira conforme a palavra de Eliseu. Eliseu disse-lhe:",
+     "voz": "Feriu-a de cegueira conforme a palavra de Eliseu. Eliseu disse-lhe:"
+    },
+    {
+     "tela": "Este não é o caminho, nem esta a cidade;",
+     "voz": "Este não é o caminho, nem esta a cidade;"
+    },
+    {
+     "tela": "segui-me, e guiar-vos-ei ao homem que buscais. Guiou-os a Samaria.",
+     "voz": "segui-me, e guiar-vos-ei ao homem que buscais. Guiou-os a Samaria."
+    },
+    {
+     "tela": "Tendo eles entrado em Samaria, disse Eliseu:",
+     "voz": "Tendo eles entrado em Samaria, disse Eliseu:"
+    },
+    {
+     "tela": "Abre, Jeová, os olhos destes homens para que vejam.",
+     "voz": "Abre, Jeová, os olhos destes homens para que vejam."
+    },
+    {
+     "tela": "Abriu-lhes Jeová os olhos, e viram;",
+     "voz": "Abriu-lhes Jeová os olhos, e viram;"
+    },
+    {
+     "tela": "e eis que estavam no meio de Samaria.",
+     "voz": "e eis que estavam no meio de Samaria."
+    },
+    {
+     "tela": "Quando o rei de Israel os viu, perguntou a Eliseu:",
+     "voz": "Quando o rei de Israel os viu, perguntou a Eliseu:"
+    },
+    {
+     "tela": "Feri-los-ei, feri-los-ei, meu pai? Respondeu ele: Não os ferirás.",
+     "voz": "Feri-los-ei, feri-los-ei, meu pai? Respondeu ele: Não os ferirás."
+    },
+    {
+     "tela": "Acaso, feririas tu os que fazes cativos com a tua espada e com o teu arco?",
+     "voz": "Acaso, feririas tu os que fazes cativos com a tua espada e com o teu arco?"
+    },
+    {
+     "tela": "Manda pôr-lhes diante pão e água, para que comam, e bebam, e tornem ao seu amo.",
+     "voz": "Manda pôr-lhes diante pão e água, para que comam, e bebam, e tornem ao seu amo."
+    },
+    {
+     "tela": "Preparou-se-lhes uma grande quantidade de alimentos;",
+     "voz": "Preparou-se-lhes uma grande quantidade de alimentos;"
+    },
+    {
+     "tela": "tendo eles comido e bebido, despediu-os, e eles voltaram para o seu amo.",
+     "voz": "tendo eles comido e bebido, despediu-os, e eles voltaram para o seu amo."
+    },
+    {
+     "tela": "As tropas da Síria não entraram mais na terra de Israel.",
+     "voz": "As tropas da Síria não entraram mais na terra de Israel."
+    },
+    {
+     "tela": "Depois disso, ajuntou Ben-Hadade, rei da Síria, todo o seu exército, e subiu,",
+     "voz": "Depois disso, ajuntou Ben-Hadade, rei da Síria, todo o seu exército, e subiu,"
+    },
+    {
+     "tela": "e sitiou a Samaria. Houve uma grande fome em Samaria;",
+     "voz": "e sitiou a Samaria. Houve uma grande fome em Samaria;"
+    },
+    {
+     "tela": "eis que a sitiaram, até que se vendeu uma cabeça de jumento por oitenta siclos de prata,",
+     "voz": "eis que a sitiaram, até que se vendeu uma cabeça de jumento por oitenta siclos de prata,"
+    },
+    {
+     "tela": "e a quarta parte dum cabe de esterco de pombas, por cinco siclos de prata.",
+     "voz": "e a quarta parte dum cabe de esterco de pombas, por cinco siclos de prata."
+    },
+    {
+     "tela": "Passando o rei de Israel sobre o muro, gritou-lhe uma mulher, dizendo:",
+     "voz": "Passando o rei de Israel sobre o muro, gritou-lhe uma mulher, dizendo:"
+    },
+    {
+     "tela": "Acode-me, ó rei, meu senhor. Ele disse:",
+     "voz": "Acode-me, ó rei, meu senhor. Ele disse:"
+    },
+    {
+     "tela": "Se Jeová não te acudir, donde te acudirei eu? Da eira ou do lagar? O rei perguntou-lhe:",
+     "voz": "Se Jeová não te acudir, donde te acudirei eu? Da eira ou do lagar? O rei perguntou-lhe:"
+    },
+    {
+     "tela": "Que é o que tens? Respondeu ela: Esta mulher me disse:",
+     "voz": "Que é o que tens? Respondeu ela: Esta mulher me disse:"
+    },
+    {
+     "tela": "Dá teu filho, para o comermos hoje e amanhã comeremos meu filho.",
+     "voz": "Dá teu filho, para o comermos hoje e amanhã comeremos meu filho."
+    },
+    {
+     "tela": "Cozemos meu filho e o comemos;",
+     "voz": "Cozemos meu filho e o comemos;"
+    },
+    {
+     "tela": "e, ao outro dia, lhe disse eu:",
+     "voz": "e, ao outro dia, lhe disse eu:"
+    },
+    {
+     "tela": "Dá teu filho para o comermos;",
+     "voz": "Dá teu filho para o comermos;"
+    },
+    {
+     "tela": "e ela escondeu seu filho.",
+     "voz": "e ela escondeu seu filho."
+    },
+    {
+     "tela": "Tendo o rei ouvido as palavras da mulher,",
+     "voz": "Tendo o rei ouvido as palavras da mulher,"
+    },
+    {
+     "tela": "rasgou os seus vestidos (ora ele ia passando sobre o muro.);",
+     "voz": "rasgou os seus vestidos (ora ele ia passando sobre o muro.);"
+    },
+    {
+     "tela": "o povo olhou e viu que o rei tinha sacos sobre a sua carne. Então, ele disse:",
+     "voz": "o povo olhou e viu que o rei tinha sacos sobre a sua carne. Então, ele disse:"
+    },
+    {
+     "tela": "Assim me faça Deus e ainda mais, se a cabeça de Eliseu, filho de Safate,",
+     "voz": "Assim me faça Deus e ainda mais, se a cabeça de Eliseu, filho de Safate,"
+    },
+    {
+     "tela": "lhe ficar hoje sobre os ombros.",
+     "voz": "lhe ficar hoje sobre os ombros."
+    },
+    {
+     "tela": "Eliseu, porém, estava sentado em sua casa, juntamente com os anciãos.",
+     "voz": "Eliseu, porém, estava sentado em sua casa, juntamente com os anciãos."
+    },
+    {
+     "tela": "Enviou o rei um dos seus assistentes;",
+     "voz": "Enviou o rei um dos seus assistentes;"
+    },
+    {
+     "tela": "mas, antes que o mensageiro chegasse a Eliseu, disse este aos anciãos:",
+     "voz": "mas, antes que o mensageiro chegasse a Eliseu, disse este aos anciãos:"
+    },
+    {
+     "tela": "Vedes como este filho dum homicida mandou tirar-me a cabeça?",
+     "voz": "Vedes como este filho dum homicida mandou tirar-me a cabeça?"
+    },
+    {
+     "tela": "Olhai quando vier o mensageiro, fechai a porta e empurrai-o para fora com a porta.",
+     "voz": "Olhai quando vier o mensageiro, fechai a porta e empurrai-o para fora com a porta."
+    },
+    {
+     "tela": "Porventura, não vem após ele o ruído dos pés do seu amo?",
+     "voz": "Porventura, não vem após ele o ruído dos pés do seu amo?"
+    },
+    {
+     "tela": "Quando Eliseu ainda estava falando com eles, eis que desceu o mensageiro a ter com ele.",
+     "voz": "Quando Eliseu ainda estava falando com eles, eis que desceu o mensageiro a ter com ele."
+    },
+    {
+     "tela": "Disse ele: Eis que este mal vem de Jeová;",
+     "voz": "Disse ele: Eis que este mal vem de Jeová;"
+    },
+    {
+     "tela": "porque me deteria eu mais por causa dele?",
+     "voz": "porque me deteria eu mais por causa dele?"
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 7, versículos 1 a 20",
+   "frases": [
+    {
+     "tela": "Disse Eliseu: Ouvi a palavra de Jeová; assim diz Jeová:",
+     "voz": "Disse Eliseu: Ouvi a palavra de Jeová; assim diz Jeová:"
+    },
+    {
+     "tela": "Amanhã, mais ou menos a estas horas,",
+     "voz": "Amanhã, mais ou menos a estas horas,"
+    },
+    {
+     "tela": "dar-se-á uma medida de flor de farinha por um siclo, e, por um siclo,",
+     "voz": "dar-se-á uma medida de flor de farinha por um siclo, e, por um siclo,"
+    },
+    {
+     "tela": "duas medidas de cevada, na porta de Samaria.",
+     "voz": "duas medidas de cevada, na porta de Samaria."
+    },
+    {
+     "tela": "O capitão, a cuja mão estava o rei encostado, respondeu ao homem de Deus:",
+     "voz": "O capitão, a cuja mão estava o rei encostado, respondeu ao homem de Deus:"
+    },
+    {
+     "tela": "Ainda quando Jeová fizesse janelas no céu, poderia isso suceder? Eliseu disse:",
+     "voz": "Ainda quando Jeová fizesse janelas no céu, poderia isso suceder? Eliseu disse:"
+    },
+    {
+     "tela": "Eis que tu verás com os teus olhos, porém não comerás.",
+     "voz": "Eis que tu verás com os teus olhos, porém não comerás."
+    },
+    {
+     "tela": "Quatro homens leprosos estavam à entrada da porta, os quais disseram uns aos outros:",
+     "voz": "Quatro homens leprosos estavam à entrada da porta, os quais disseram uns aos outros:"
+    },
+    {
+     "tela": "Por que ficamos nós sentados aqui até morrermos? Se dissermos:",
+     "voz": "Por que ficamos nós sentados aqui até morrermos? Se dissermos:"
+    },
+    {
+     "tela": "Entremos na cidade, há fome ali, e morreremos;",
+     "voz": "Entremos na cidade, há fome ali, e morreremos;"
+    },
+    {
+     "tela": "e, se ficarmos sentados aqui, também morreremos.",
+     "voz": "e, se ficarmos sentados aqui, também morreremos."
+    },
+    {
+     "tela": "Vamo-nos e passemo-nos para o arraial dos siros;",
+     "voz": "Vamo-nos e passemo-nos para o arraial dos siros;"
+    },
+    {
+     "tela": "se nos deixarem viver, viveremos;",
+     "voz": "se nos deixarem viver, viveremos;"
+    },
+    {
+     "tela": "e, se nos tirarem a vida, morreremos.",
+     "voz": "e, se nos tirarem a vida, morreremos."
+    },
+    {
+     "tela": "Levantaram-se, no crepúsculo, para irem ao arraial dos siros;",
+     "voz": "Levantaram-se, no crepúsculo, para irem ao arraial dos siros;"
+    },
+    {
+     "tela": "e, tendo eles chegado à entrada do arraial, eis que não havia ali ninguém.",
+     "voz": "e, tendo eles chegado à entrada do arraial, eis que não havia ali ninguém."
+    },
+    {
+     "tela": "Porque o Senhor fizera ouvir no arraial dos siros um estrondo de carros,",
+     "voz": "Porque o Senhor fizera ouvir no arraial dos siros um estrondo de carros,"
+    },
+    {
+     "tela": "um estrondo de cavalos, e um estrondo de um grande exército;",
+     "voz": "um estrondo de cavalos, e um estrondo de um grande exército;"
+    },
+    {
+     "tela": "e disseram uns aos outros:",
+     "voz": "e disseram uns aos outros:"
+    },
+    {
+     "tela": "Eis que o rei de Israel alugou contra nós os reis dos heteus e os reis dos egípcios,",
+     "voz": "Eis que o rei de Israel alugou contra nós os reis dos heteus e os reis dos egípcios,"
+    },
+    {
+     "tela": "para virem sobre nós. Pelo que se levantaram, e fugiram no crepúsculo, deixaram as suas tendas,",
+     "voz": "para virem sobre nós. Pelo que se levantaram, e fugiram no crepúsculo, deixaram as suas tendas,"
+    },
+    {
+     "tela": "e os seus cavalos, e os seus jumentos, o arraial tal como estava,",
+     "voz": "e os seus cavalos, e os seus jumentos, o arraial tal como estava,"
+    },
+    {
+     "tela": "e fugiram para salvarem as suas vidas.",
+     "voz": "e fugiram para salvarem as suas vidas."
+    },
+    {
+     "tela": "Tendo os leprosos chegado à entrada do arraial, entraram numa tenda;",
+     "voz": "Tendo os leprosos chegado à entrada do arraial, entraram numa tenda;"
+    },
+    {
+     "tela": "comeram, e beberam, e levaram dali prata, ouro e vestidos, que foram esconder;",
+     "voz": "comeram, e beberam, e levaram dali prata, ouro e vestidos, que foram esconder;"
+    },
+    {
+     "tela": "e, tendo voltado, entraram em outra tenda, e tiraram dali objetos, que foram esconder.",
+     "voz": "e, tendo voltado, entraram em outra tenda, e tiraram dali objetos, que foram esconder."
+    },
+    {
+     "tela": "Então, disseram uns aos outros: Não fazemos bem;",
+     "voz": "Então, disseram uns aos outros: Não fazemos bem;"
+    },
+    {
+     "tela": "este dia é dia de boas-novas, e nós nos calamos;",
+     "voz": "este dia é dia de boas-novas, e nós nos calamos;"
+    },
+    {
+     "tela": "se esperamos até à luz da manhã, castigo nos sobrevirá.",
+     "voz": "se esperamos até à luz da manhã, castigo nos sobrevirá."
+    },
+    {
+     "tela": "Vinde, agora, vamos informar à casa do rei.",
+     "voz": "Vinde, agora, vamos informar à casa do rei."
+    },
+    {
+     "tela": "Assim, vieram, e chamaram aos porteiros da cidade, e contaram-lhes, dizendo:",
+     "voz": "Assim, vieram, e chamaram aos porteiros da cidade, e contaram-lhes, dizendo:"
+    },
+    {
+     "tela": "Fomos ao arraial dos siros, e eis que não havia ali ninguém, nem voz de homem,",
+     "voz": "Fomos ao arraial dos siros, e eis que não havia ali ninguém, nem voz de homem,"
+    },
+    {
+     "tela": "mas somente os cavalos, e os jumentos atados, e as tendas como estavam.",
+     "voz": "mas somente os cavalos, e os jumentos atados, e as tendas como estavam."
+    },
+    {
+     "tela": "Chamaram os porteiros e fizeram levar a nova ao interior da casa do rei.",
+     "voz": "Chamaram os porteiros e fizeram levar a nova ao interior da casa do rei."
+    },
+    {
+     "tela": "O rei levantou-se de noite e disse aos seus servos:",
+     "voz": "O rei levantou-se de noite e disse aos seus servos:"
+    },
+    {
+     "tela": "Eu vos farei saber o que os siros nos acabam de fazer.",
+     "voz": "Eu vos farei saber o que os siros nos acabam de fazer."
+    },
+    {
+     "tela": "Eles sabem que estamos com fome;",
+     "voz": "Eles sabem que estamos com fome;"
+    },
+    {
+     "tela": "portanto, saíram do arraial para se esconderem no campo, dizendo:",
+     "voz": "portanto, saíram do arraial para se esconderem no campo, dizendo:"
+    },
+    {
+     "tela": "Quando saírem da cidade, os apanharemos vivos e entraremos na cidade.",
+     "voz": "Quando saírem da cidade, os apanharemos vivos e entraremos na cidade."
+    },
+    {
+     "tela": "Respondeu um dos seus servos:",
+     "voz": "Respondeu um dos seus servos:"
+    },
+    {
+     "tela": "Tomem alguns de nós cinco dos cavalos que ainda restam na cidade (Eles estão como toda a",
+     "voz": "Tomem alguns de nós cinco dos cavalos que ainda restam na cidade (Eles estão como toda a"
+    },
+    {
+     "tela": "multidão de Israel que nela fica;",
+     "voz": "multidão de Israel que nela fica;"
+    },
+    {
+     "tela": "eles estão como toda a multidão de Israel, que perece.), e enviemo-los, e vejamos.",
+     "voz": "eles estão como toda a multidão de Israel, que perece.), e enviemo-los, e vejamos."
+    },
+    {
+     "tela": "Tomaram dois carros com cavalos;",
+     "voz": "Tomaram dois carros com cavalos;"
+    },
+    {
+     "tela": "e o rei os enviou após o exército dos siros, dizendo: Ide e vede.",
+     "voz": "e o rei os enviou após o exército dos siros, dizendo: Ide e vede."
+    },
+    {
+     "tela": "Foram após os siros até o Jordão;",
+     "voz": "Foram após os siros até o Jordão;"
+    },
+    {
+     "tela": "e eis que todo o caminho estava cheio de vestidos e vasos,",
+     "voz": "e eis que todo o caminho estava cheio de vestidos e vasos,"
+    },
+    {
+     "tela": "que os siros na sua pressa tinham arrojado.",
+     "voz": "que os siros na sua pressa tinham arrojado."
+    },
+    {
+     "tela": "Voltaram os mensageiros e deram conta ao rei.",
+     "voz": "Voltaram os mensageiros e deram conta ao rei."
+    },
+    {
+     "tela": "Tendo o povo saído, saqueou o arraial dos siros.",
+     "voz": "Tendo o povo saído, saqueou o arraial dos siros."
+    },
+    {
+     "tela": "Assim, uma medida de flor de farinha foi vendida por um siclo, e duas medidas de cevada,",
+     "voz": "Assim, uma medida de flor de farinha foi vendida por um siclo, e duas medidas de cevada,"
+    },
+    {
+     "tela": "por um siclo, conforme a palavra de Jeová.",
+     "voz": "por um siclo, conforme a palavra de Jeová."
+    },
+    {
+     "tela": "O rei deu a guarda da porta ao capitão a cuja mão se encostava;",
+     "voz": "O rei deu a guarda da porta ao capitão a cuja mão se encostava;"
+    },
+    {
+     "tela": "o povo o atropelou na porta, e morreu como dissera o homem de Deus,",
+     "voz": "o povo o atropelou na porta, e morreu como dissera o homem de Deus,"
+    },
+    {
+     "tela": "que falou quando desceu o rei a ter com ele.",
+     "voz": "que falou quando desceu o rei a ter com ele."
+    },
+    {
+     "tela": "Assim, se cumpriu o que o homem de Deus havia dito ao rei:",
+     "voz": "Assim, se cumpriu o que o homem de Deus havia dito ao rei:"
+    },
+    {
+     "tela": "Amanhã, mais ou menos a estas horas,",
+     "voz": "Amanhã, mais ou menos a estas horas,"
+    },
+    {
+     "tela": "se darão na porta de Samaria por um siclo duas medidas de cevada, e, por um siclo,",
+     "voz": "se darão na porta de Samaria por um siclo duas medidas de cevada, e, por um siclo,"
+    },
+    {
+     "tela": "uma medida de flor de farinha;",
+     "voz": "uma medida de flor de farinha;"
+    },
+    {
+     "tela": "e aquele capitão respondeu ao homem de Deus:",
+     "voz": "e aquele capitão respondeu ao homem de Deus:"
+    },
+    {
+     "tela": "Ainda quando Jeová fizesse janelas no céu, poderia isso suceder? E ele disse:",
+     "voz": "Ainda quando Jeová fizesse janelas no céu, poderia isso suceder? E ele disse:"
+    },
+    {
+     "tela": "Eis que tu verás com os teus olhos, porém não comerás.",
+     "voz": "Eis que tu verás com os teus olhos, porém não comerás."
+    },
+    {
+     "tela": "Assim lhe sucedeu, porque o povo o atropelou na porta, e morreu.",
+     "voz": "Assim lhe sucedeu, porque o povo o atropelou na porta, e morreu."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "O rei da Síria estava em guerra contra Israel.",
+     "voz": "O rei da Síria estava em guerra contra Israel."
+    },
+    {
+     "tela": "Toda vez que ele planejava uma emboscada, Eliseu avisava o rei de Israel,",
+     "voz": "Toda vez que ele planejava uma emboscada, Eliseu avisava o rei de Israel,"
+    },
+    {
+     "tela": "porque Deus revelava os planos ao profeta.",
+     "voz": "porque Deus revelava os planos ao profeta."
+    },
+    {
+     "tela": "O rei da Síria pensou que havia um traidor entre os seus oficiais, mas lhe disseram:",
+     "voz": "O rei da Síria pensou que havia um traidor entre os seus oficiais, mas lhe disseram:"
+    },
+    {
+     "tela": "é o profeta Eliseu que conta tudo, até o que o senhor fala no seu quarto.",
+     "voz": "é o profeta Eliseu que conta tudo, até o que o senhor fala no seu quarto."
+    },
+    {
+     "tela": "Então ele mandou um grande exército cercar a cidade de Dotã, onde Eliseu estava.",
+     "voz": "Então ele mandou um grande exército cercar a cidade de Dotã, onde Eliseu estava."
+    },
+    {
+     "tela": "De manhã cedo, o servo de Eliseu saiu e viu a cidade cercada de cavalos e carros.",
+     "voz": "De manhã cedo, o servo de Eliseu saiu e viu a cidade cercada de cavalos e carros."
+    },
+    {
+     "tela": "Com medo, perguntou: ai, meu senhor, o que faremos? Eliseu respondeu:",
+     "voz": "Com medo, perguntou: ai, meu senhor, o que faremos? Eliseu respondeu:"
+    },
+    {
+     "tela": "não tenha medo, porque são mais os que estão conosco do que os que estão com eles. E orou:",
+     "voz": "não tenha medo, porque são mais os que estão conosco do que os que estão com eles. E orou:"
+    },
+    {
+     "tela": "Senhor, abre os olhos dele para que veja.",
+     "voz": "Senhor, abre os olhos dele para que veja."
+    },
+    {
+     "tela": "O servo viu os montes cheios de cavalos e carros de fogo ao redor de Eliseu.",
+     "voz": "O servo viu os montes cheios de cavalos e carros de fogo ao redor de Eliseu."
+    },
+    {
+     "tela": "Deus cegou os soldados sírios, e Eliseu os levou até Samaria.",
+     "voz": "Deus cegou os soldados sírios, e Eliseu os levou até Samaria."
+    },
+    {
+     "tela": "Lá, em vez de matá-los, mandou dar comida e os deixou voltar.",
+     "voz": "Lá, em vez de matá-los, mandou dar comida e os deixou voltar."
+    },
+    {
+     "tela": "Algum tempo depois, a Síria cercou Samaria, e houve uma fome terrível na cidade.",
+     "voz": "Algum tempo depois, a Síria cercou Samaria, e houve uma fome terrível na cidade."
+    },
+    {
+     "tela": "Eliseu anunciou: amanhã, a esta hora, haverá comida barata em Samaria.",
+     "voz": "Eliseu anunciou: amanhã, a esta hora, haverá comida barata em Samaria."
+    },
+    {
+     "tela": "Um oficial do rei duvidou, e Eliseu disse:",
+     "voz": "Um oficial do rei duvidou, e Eliseu disse:"
+    },
+    {
+     "tela": "você verá, mas não comerá.",
+     "voz": "você verá, mas não comerá."
+    },
+    {
+     "tela": "Naquela noite, Deus fez os sírios ouvirem um barulho de carros e cavalos,",
+     "voz": "Naquela noite, Deus fez os sírios ouvirem um barulho de carros e cavalos,"
+    },
+    {
+     "tela": "e eles fugiram, deixando tudo.",
+     "voz": "e eles fugiram, deixando tudo."
+    },
+    {
+     "tela": "Quatro leprosos descobriram o acampamento vazio e foram contar a boa notícia.",
+     "voz": "Quatro leprosos descobriram o acampamento vazio e foram contar a boa notícia."
+    },
+    {
+     "tela": "O povo saiu, e houve comida para todos.",
+     "voz": "O povo saiu, e houve comida para todos."
+    },
+    {
+     "tela": "O oficial que duvidou foi pisoteado na porta da cidade, como o profeta tinha dito.",
+     "voz": "O oficial que duvidou foi pisoteado na porta da cidade, como o profeta tinha dito."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que, mesmo quando tudo parece perdido, Deus está agindo.",
+     "voz": "Aprendemos que, mesmo quando tudo parece perdido, Deus está agindo."
+    },
+    {
+     "tela": "O servo só via o perigo, mas havia um exército de Deus em volta.",
+     "voz": "O servo só via o perigo, mas havia um exército de Deus em volta."
+    },
+    {
+     "tela": "Às vezes precisamos pedir:",
+     "voz": "Às vezes precisamos pedir:"
+    },
+    {
+     "tela": "Senhor, abre os meus olhos.",
+     "voz": "Senhor, abre os meus olhos."
+    },
+    {
+     "tela": "Aprendemos com Eliseu a vencer o mal com o bem:",
+     "voz": "Aprendemos com Eliseu a vencer o mal com o bem:"
+    },
+    {
+     "tela": "ele deu pão aos inimigos.",
+     "voz": "ele deu pão aos inimigos."
+    },
+    {
+     "tela": "Aprendemos que Deus salva por fidelidade, não porque merecemos.",
+     "voz": "Aprendemos que Deus salva por fidelidade, não porque merecemos."
+    },
+    {
+     "tela": "Samaria não foi salva porque o rei era bom, mas porque Deus é fiel.",
+     "voz": "Samaria não foi salva porque o rei era bom, mas porque Deus é fiel."
+    },
+    {
+     "tela": "Aprendemos que Deus usa pessoas improváveis:",
+     "voz": "Aprendemos que Deus usa pessoas improváveis:"
+    },
+    {
+     "tela": "quatro leprosos levaram a boa notícia.",
+     "voz": "quatro leprosos levaram a boa notícia."
+    },
+    {
+     "tela": "E aprendemos que a incredulidade não impede a Palavra de Deus de se cumprir,",
+     "voz": "E aprendemos que a incredulidade não impede a Palavra de Deus de se cumprir,"
+    },
+    {
+     "tela": "mas pode nos deixar de fora da bênção.",
+     "voz": "mas pode nos deixar de fora da bênção."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Eliseu tratou os inimigos com bondade e lhes deu comida. Jesus ensinou:",
+     "voz": "Eliseu tratou os inimigos com bondade e lhes deu comida. Jesus ensinou:"
+    },
+    {
+     "tela": "amai os vossos inimigos, e ele mesmo orou na cruz pelos que o crucificavam: Pai, perdoa-lhes.",
+     "voz": "amai os vossos inimigos, e ele mesmo orou na cruz pelos que o crucificavam: Pai, perdoa-lhes."
+    },
+    {
+     "tela": "Os quatro leprosos disseram:",
+     "voz": "Os quatro leprosos disseram:"
+    },
+    {
+     "tela": "hoje é dia de boas notícias, não podemos ficar calados.",
+     "voz": "hoje é dia de boas notícias, não podemos ficar calados."
+    },
+    {
+     "tela": "O Evangelho é a melhor notícia de todas,",
+     "voz": "O Evangelho é a melhor notícia de todas,"
+    },
+    {
+     "tela": "e quem já foi alcançado por Jesus não pode guardá-la só para si.",
+     "voz": "e quem já foi alcançado por Jesus não pode guardá-la só para si."
+    },
+    {
+     "tela": "E assim como Deus abriu os olhos do servo de Eliseu,",
+     "voz": "E assim como Deus abriu os olhos do servo de Eliseu,"
+    },
+    {
+     "tela": "Jesus abriu os olhos de cegos e abre os olhos do coração de quem crê,",
+     "voz": "Jesus abriu os olhos de cegos e abre os olhos do coração de quem crê,"
+    },
+    {
+     "tela": "para ver que ele está conosco todos os dias.",
+     "voz": "para ver que ele está conosco todos os dias."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Se você está com medo ou se sente cercado de problemas, ore:",
+     "voz": "Se você está com medo ou se sente cercado de problemas, ore:"
+    },
+    {
+     "tela": "Senhor, abre os meus olhos.",
+     "voz": "Senhor, abre os meus olhos."
+    },
+    {
+     "tela": "Lembre-se de que são mais os que estão com você.",
+     "voz": "Lembre-se de que são mais os que estão com você."
+    },
+    {
+     "tela": "Deus cuida de você, mesmo quando você não vê.",
+     "voz": "Deus cuida de você, mesmo quando você não vê."
+    },
+    {
+     "tela": "Pratique a bondade com quem não foi bom com você.",
+     "voz": "Pratique a bondade com quem não foi bom com você."
+    },
+    {
+     "tela": "E não guarde a boa notícia:",
+     "voz": "E não guarde a boa notícia:"
+    },
+    {
+     "tela": "conte a alguém nesta semana o que Jesus fez na sua vida.",
+     "voz": "conte a alguém nesta semana o que Jesus fez na sua vida."
+    },
+    {
+     "tela": "Hoje é dia de boas notícias.",
+     "voz": "Hoje é dia de boas notícias."
+    }
+   ]
+  }
+ ]
+}

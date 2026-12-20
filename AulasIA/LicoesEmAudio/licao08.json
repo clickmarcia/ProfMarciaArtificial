@@ -1,0 +1,655 @@
+{
+ "numero": 8,
+ "titulo": "Elias e os profetas de Baal",
+ "referencia": "1 Reis 18",
+ "autor": "Renan Azevedo",
+ "resumo": "No monte Carmelo, Elias desafiou os profetas de Baal. Deus respondeu com fogo do céu e, depois, mandou a chuva.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: no alto do monte Carmelo, o profeta Elias de braços erguidos ao lado de um altar de doze pedras, enquanto fogo desce do céu sobre o sacrifício; o povo de Israel ajoelhado em volta, cheio de espanto; céu dramático ao entardecer. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 18, versículos 1 a 16",
+   "frases": [
+    {
+     "tela": "Passados muitos dias, veio a palavra de Jeová a Elias, no terceiro ano, dizendo:",
+     "voz": "Passados muitos dias, veio a palavra de Jeová a Elias, no terceiro ano, dizendo:"
+    },
+    {
+     "tela": "Vai mostrar-te a Acabe; e farei cair chuva sobre a terra.",
+     "voz": "Vai mostrar-te a Acabe; e farei cair chuva sobre a terra."
+    },
+    {
+     "tela": "Partiu Elias a se mostrar a Acabe.",
+     "voz": "Partiu Elias a se mostrar a Acabe."
+    },
+    {
+     "tela": "A fome era extrema em Samaria.",
+     "voz": "A fome era extrema em Samaria."
+    },
+    {
+     "tela": "Acabe chamou a Obadias, que estava sobre a sua casa (Ora, Obadias temia muito a Jeová,",
+     "voz": "Acabe chamou a Obadias, que estava sobre a sua casa (Ora, Obadias temia muito a Jeová,"
+    },
+    {
+     "tela": "porque, quando Jezabel exterminava os profetas de Jeová, tomou Obadias cem profetas,",
+     "voz": "porque, quando Jezabel exterminava os profetas de Jeová, tomou Obadias cem profetas,"
+    },
+    {
+     "tela": "e os escondeu cinquenta numa caverna e cinquenta na outra, e os sustentou de pão e água.).",
+     "voz": "e os escondeu cinquenta numa caverna e cinquenta na outra, e os sustentou de pão e água.)."
+    },
+    {
+     "tela": "Disse Acabe a Obadias: Vai, pela terra, a todas as fontes de água e a todas as torrentes;",
+     "voz": "Disse Acabe a Obadias: Vai, pela terra, a todas as fontes de água e a todas as torrentes;"
+    },
+    {
+     "tela": "talvez possamos achar erva e salvar a vida aos cavalos e machos,",
+     "voz": "talvez possamos achar erva e salvar a vida aos cavalos e machos,"
+    },
+    {
+     "tela": "de maneira que não percamos todos os animais.",
+     "voz": "de maneira que não percamos todos os animais."
+    },
+    {
+     "tela": "Repartiram entre si a terra, para a percorrerem;",
+     "voz": "Repartiram entre si a terra, para a percorrerem;"
+    },
+    {
+     "tela": "Acabe foi sozinho por um caminho, e Obadias foi sozinho por outro caminho.",
+     "voz": "Acabe foi sozinho por um caminho, e Obadias foi sozinho por outro caminho."
+    },
+    {
+     "tela": "Quando Obadias estava em caminho, eis que Elias se encontrou com ele.",
+     "voz": "Quando Obadias estava em caminho, eis que Elias se encontrou com ele."
+    },
+    {
+     "tela": "Obadias, reconhecendo-o, prostrou-se com o rosto em terra e disse: És tu, meu senhor Elias?",
+     "voz": "Obadias, reconhecendo-o, prostrou-se com o rosto em terra e disse: És tu, meu senhor Elias?"
+    },
+    {
+     "tela": "Ele respondeu: Sou eu; vai e dize ao teu senhor: Eis aqui está Elias. Ele disse:",
+     "voz": "Ele respondeu: Sou eu; vai e dize ao teu senhor: Eis aqui está Elias. Ele disse:"
+    },
+    {
+     "tela": "Em que pequei, para que tu entregues o teu servo nas mãos de Acabe, para ele me matar?",
+     "voz": "Em que pequei, para que tu entregues o teu servo nas mãos de Acabe, para ele me matar?"
+    },
+    {
+     "tela": "Pela vida de Jeová, teu Deus, que não há nação nem reino,",
+     "voz": "Pela vida de Jeová, teu Deus, que não há nação nem reino,"
+    },
+    {
+     "tela": "aonde o meu senhor não tenha enviado em busca de ti, e, dizendo eles:",
+     "voz": "aonde o meu senhor não tenha enviado em busca de ti, e, dizendo eles:"
+    },
+    {
+     "tela": "Não está aqui, fazia ele jurar a nação e o reino que não te haviam achado. Agora, tu dizes:",
+     "voz": "Não está aqui, fazia ele jurar a nação e o reino que não te haviam achado. Agora, tu dizes:"
+    },
+    {
+     "tela": "Vai e dize ao teu senhor: Eis aqui está Elias.",
+     "voz": "Vai e dize ao teu senhor: Eis aqui está Elias."
+    },
+    {
+     "tela": "Logo que eu me apartar de ti, levar-te-á o Espírito de Jeová para um lugar que ignoro;",
+     "voz": "Logo que eu me apartar de ti, levar-te-á o Espírito de Jeová para um lugar que ignoro;"
+    },
+    {
+     "tela": "quando eu vier e o disser a Acabe, e ele não te puder achar, tirar-me-á a vida.",
+     "voz": "quando eu vier e o disser a Acabe, e ele não te puder achar, tirar-me-á a vida."
+    },
+    {
+     "tela": "Porém eu, teu servo, temo a Jeová desde a minha mocidade.",
+     "voz": "Porém eu, teu servo, temo a Jeová desde a minha mocidade."
+    },
+    {
+     "tela": "Acaso, não se te disse o que fiz quando Jezabel matava os profetas de Jeová, a saber,",
+     "voz": "Acaso, não se te disse o que fiz quando Jezabel matava os profetas de Jeová, a saber,"
+    },
+    {
+     "tela": "como escondi cem dos profetas de Jeová, cinquenta numa caverna e cinquenta na outra,",
+     "voz": "como escondi cem dos profetas de Jeová, cinquenta numa caverna e cinquenta na outra,"
+    },
+    {
+     "tela": "e os sustentei de pão e água? Agora, dizes tu:",
+     "voz": "e os sustentei de pão e água? Agora, dizes tu:"
+    },
+    {
+     "tela": "Vai e dize ao teu senhor: Eis aqui está Elias. Ele me matará. Elias disse:",
+     "voz": "Vai e dize ao teu senhor: Eis aqui está Elias. Ele me matará. Elias disse:"
+    },
+    {
+     "tela": "Pela vida de Jeová, em cuja presença estou, hoje mesmo, me hei de mostrar a ele.",
+     "voz": "Pela vida de Jeová, em cuja presença estou, hoje mesmo, me hei de mostrar a ele."
+    },
+    {
+     "tela": "Foi Obadias encontrar-se com Acabe e avisou-o;",
+     "voz": "Foi Obadias encontrar-se com Acabe e avisou-o;"
+    },
+    {
+     "tela": "e foi Acabe ter com Elias.",
+     "voz": "e foi Acabe ter com Elias."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 18, versículos 17 a 32",
+   "frases": [
+    {
+     "tela": "Vendo-o, disse-lhe: És tu, ó perturbador de Israel? Respondeu Elias:",
+     "voz": "Vendo-o, disse-lhe: És tu, ó perturbador de Israel? Respondeu Elias:"
+    },
+    {
+     "tela": "Eu não tenho perturbado a Israel;",
+     "voz": "Eu não tenho perturbado a Israel;"
+    },
+    {
+     "tela": "mas tu e a casa de teu pai, por terdes deixado os mandamentos de Jeová e por teres tu",
+     "voz": "mas tu e a casa de teu pai, por terdes deixado os mandamentos de Jeová e por teres tu"
+    },
+    {
+     "tela": "seguido os Baalins.",
+     "voz": "seguido os Baalins."
+    },
+    {
+     "tela": "Agora, envia e ajunta a mim todo o Israel no monte Carmelo e os quatrocentos e cinquenta",
+     "voz": "Agora, envia e ajunta a mim todo o Israel no monte Carmelo e os quatrocentos e cinquenta"
+    },
+    {
+     "tela": "profetas de Baal, e os quatrocentos profetas da Aserá, que comem da mesa de Jezabel.",
+     "voz": "profetas de Baal, e os quatrocentos profetas da Aserá, que comem da mesa de Jezabel."
+    },
+    {
+     "tela": "Acabe enviou a todos os filhos de Israel e ajuntou os profetas no monte Carmelo.",
+     "voz": "Acabe enviou a todos os filhos de Israel e ajuntou os profetas no monte Carmelo."
+    },
+    {
+     "tela": "Elias, chegando-se a todo o povo, disse:",
+     "voz": "Elias, chegando-se a todo o povo, disse:"
+    },
+    {
+     "tela": "Até quando claudicareis para duas partes?",
+     "voz": "Até quando claudicareis para duas partes?"
+    },
+    {
+     "tela": "Se Jeová é Deus, segui-o;",
+     "voz": "Se Jeová é Deus, segui-o;"
+    },
+    {
+     "tela": "se, porém, Baal o é, segui-o.",
+     "voz": "se, porém, Baal o é, segui-o."
+    },
+    {
+     "tela": "O povo não lhe respondeu palavra.",
+     "voz": "O povo não lhe respondeu palavra."
+    },
+    {
+     "tela": "Então, disse Elias ao povo:",
+     "voz": "Então, disse Elias ao povo:"
+    },
+    {
+     "tela": "Eu sou o único que fiquei dos profetas de Jeová,",
+     "voz": "Eu sou o único que fiquei dos profetas de Jeová,"
+    },
+    {
+     "tela": "mas os profetas de Baal são quatrocentos e cinquenta homens.",
+     "voz": "mas os profetas de Baal são quatrocentos e cinquenta homens."
+    },
+    {
+     "tela": "Deem-se-nos, portanto, dois novilhos;",
+     "voz": "Deem-se-nos, portanto, dois novilhos;"
+    },
+    {
+     "tela": "escolham eles para si um novilho e, dividindo-o em pedaços, o ponham sobre a lenha,",
+     "voz": "escolham eles para si um novilho e, dividindo-o em pedaços, o ponham sobre a lenha,"
+    },
+    {
+     "tela": "porém não metam fogo por baixo;",
+     "voz": "porém não metam fogo por baixo;"
+    },
+    {
+     "tela": "eu prepararei o outro novilho e pô-lo-ei sobre a lenha, porém não meterei fogo por baixo.",
+     "voz": "eu prepararei o outro novilho e pô-lo-ei sobre a lenha, porém não meterei fogo por baixo."
+    },
+    {
+     "tela": "Invocai vós o nome do vosso deus, e eu invocarei o nome de Jeová;",
+     "voz": "Invocai vós o nome do vosso deus, e eu invocarei o nome de Jeová;"
+    },
+    {
+     "tela": "o Deus que responder por meio do fogo, seja esse o Deus.",
+     "voz": "o Deus que responder por meio do fogo, seja esse o Deus."
+    },
+    {
+     "tela": "Todo o povo, respondendo, disse: É boa a proposta.",
+     "voz": "Todo o povo, respondendo, disse: É boa a proposta."
+    },
+    {
+     "tela": "Disse Elias aos profetas de Baal:",
+     "voz": "Disse Elias aos profetas de Baal:"
+    },
+    {
+     "tela": "Escolhei para vós um novilho, e preparai-o primeiro, porque sois muitos,",
+     "voz": "Escolhei para vós um novilho, e preparai-o primeiro, porque sois muitos,"
+    },
+    {
+     "tela": "e invocai o nome do vosso deus, e não metais fogo por baixo.",
+     "voz": "e invocai o nome do vosso deus, e não metais fogo por baixo."
+    },
+    {
+     "tela": "Tendo eles tomado o novilho que lhes fora dado,",
+     "voz": "Tendo eles tomado o novilho que lhes fora dado,"
+    },
+    {
+     "tela": "prepararam-no e invocaram o nome de Baal desde a manhã até o meio dia, dizendo:",
+     "voz": "prepararam-no e invocaram o nome de Baal desde a manhã até o meio dia, dizendo:"
+    },
+    {
+     "tela": "Baal, responde-nos. Porém não havia voz, nem havia quem respondesse.",
+     "voz": "Baal, responde-nos. Porém não havia voz, nem havia quem respondesse."
+    },
+    {
+     "tela": "Rodeavam, manquejando, o altar que se tinha feito.",
+     "voz": "Rodeavam, manquejando, o altar que se tinha feito."
+    },
+    {
+     "tela": "Ao meio-dia, Elias zombava deles e dizia:",
+     "voz": "Ao meio-dia, Elias zombava deles e dizia:"
+    },
+    {
+     "tela": "Gritai em altas vozes, pois ele é um deus;",
+     "voz": "Gritai em altas vozes, pois ele é um deus;"
+    },
+    {
+     "tela": "ou está meditando, ou está em retiro, ou está em viagem, ou, porventura,",
+     "voz": "ou está meditando, ou está em retiro, ou está em viagem, ou, porventura,"
+    },
+    {
+     "tela": "está dormindo e necessita que o acordem.",
+     "voz": "está dormindo e necessita que o acordem."
+    },
+    {
+     "tela": "Clamavam em altas vozes e, segundo o seu costume, se retalhavam com facas e lancetas,",
+     "voz": "Clamavam em altas vozes e, segundo o seu costume, se retalhavam com facas e lancetas,"
+    },
+    {
+     "tela": "até sair-lhes sangue.",
+     "voz": "até sair-lhes sangue."
+    },
+    {
+     "tela": "Passado o meio-dia, profetizavam até o tempo de se oferecer a oblação da tarde;",
+     "voz": "Passado o meio-dia, profetizavam até o tempo de se oferecer a oblação da tarde;"
+    },
+    {
+     "tela": "porém não havia voz, nem havia quem respondesse, nem atendesse.",
+     "voz": "porém não havia voz, nem havia quem respondesse, nem atendesse."
+    },
+    {
+     "tela": "Então, disse Elias a todo o povo: Chegai-vos a mim.",
+     "voz": "Então, disse Elias a todo o povo: Chegai-vos a mim."
+    },
+    {
+     "tela": "Chegou-se a ele todo o povo.",
+     "voz": "Chegou-se a ele todo o povo."
+    },
+    {
+     "tela": "Elias consertou o altar de Jeová, que tinha sido derrubado.",
+     "voz": "Elias consertou o altar de Jeová, que tinha sido derrubado."
+    },
+    {
+     "tela": "Tomou doze pedras, conforme o número das tribos dos filhos de Jacó,",
+     "voz": "Tomou doze pedras, conforme o número das tribos dos filhos de Jacó,"
+    },
+    {
+     "tela": "a quem viera a palavra de Jeová, dizendo: Israel será o teu nome.",
+     "voz": "a quem viera a palavra de Jeová, dizendo: Israel será o teu nome."
+    },
+    {
+     "tela": "Com as pedras, edificou um altar ao nome de Jeová e fez um sulco capaz de conter duas",
+     "voz": "Com as pedras, edificou um altar ao nome de Jeová e fez um sulco capaz de conter duas"
+    },
+    {
+     "tela": "medidas de semente ao redor do altar.",
+     "voz": "medidas de semente ao redor do altar."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 18, versículos 33 a 46",
+   "frases": [
+    {
+     "tela": "Dispôs a lenha, dividiu o novilho em pedaços e pô-lo sobre a lenha. Ele disse:",
+     "voz": "Dispôs a lenha, dividiu o novilho em pedaços e pô-lo sobre a lenha. Ele disse:"
+    },
+    {
+     "tela": "Enchei de água quatro talhas e entornai-a sobre o holocausto e sobre a lenha. Disse ainda:",
+     "voz": "Enchei de água quatro talhas e entornai-a sobre o holocausto e sobre a lenha. Disse ainda:"
+    },
+    {
+     "tela": "Fazei-o segunda vez; e fizeram-no segunda vez. De novo, disse: Fazei-o terceira vez;",
+     "voz": "Fazei-o segunda vez; e fizeram-no segunda vez. De novo, disse: Fazei-o terceira vez;"
+    },
+    {
+     "tela": "e fizeram-no terceira vez.",
+     "voz": "e fizeram-no terceira vez."
+    },
+    {
+     "tela": "A água corria ao redor do altar;",
+     "voz": "A água corria ao redor do altar;"
+    },
+    {
+     "tela": "ele encheu também de água o sulco.",
+     "voz": "ele encheu também de água o sulco."
+    },
+    {
+     "tela": "Sendo já o tempo de se oferecer a oblação da tarde, chegou-se Elias e disse:",
+     "voz": "Sendo já o tempo de se oferecer a oblação da tarde, chegou-se Elias e disse:"
+    },
+    {
+     "tela": "Ó Jeová, Deus de Abraão, de Isaque e de Israel, seja manifestado, hoje,",
+     "voz": "Ó Jeová, Deus de Abraão, de Isaque e de Israel, seja manifestado, hoje,"
+    },
+    {
+     "tela": "que tu és Deus em Israel, e que eu sou teu servo,",
+     "voz": "que tu és Deus em Israel, e que eu sou teu servo,"
+    },
+    {
+     "tela": "e que por tua ordem tenho feito todas essas coisas. Responde-me, Jeová!",
+     "voz": "e que por tua ordem tenho feito todas essas coisas. Responde-me, Jeová!"
+    },
+    {
+     "tela": "Responde-me para que este povo conheça que tu, Jeová, és Deus,",
+     "voz": "Responde-me para que este povo conheça que tu, Jeová, és Deus,"
+    },
+    {
+     "tela": "porque fizeste voltar para trás o seu coração!",
+     "voz": "porque fizeste voltar para trás o seu coração!"
+    },
+    {
+     "tela": "Caiu o fogo de Jeová, e consumiu o holocausto, e a lenha, e as pedras, e o pó,",
+     "voz": "Caiu o fogo de Jeová, e consumiu o holocausto, e a lenha, e as pedras, e o pó,"
+    },
+    {
+     "tela": "e sorveu a água que estava no sulco.",
+     "voz": "e sorveu a água que estava no sulco."
+    },
+    {
+     "tela": "O que tendo visto todo o povo, prostraram-se com o rosto em terra e disseram: Jeová é o Deus;",
+     "voz": "O que tendo visto todo o povo, prostraram-se com o rosto em terra e disseram: Jeová é o Deus;"
+    },
+    {
+     "tela": "Jeová é o Deus. Disse-lhes Elias:",
+     "voz": "Jeová é o Deus. Disse-lhes Elias:"
+    },
+    {
+     "tela": "Agarrai os profetas de Baal; que nenhum deles escape. Agarraram-nos.",
+     "voz": "Agarrai os profetas de Baal; que nenhum deles escape. Agarraram-nos."
+    },
+    {
+     "tela": "Elias fê-los descer à torrente de Quisom e ali os matou. Disse Elias a Acabe:",
+     "voz": "Elias fê-los descer à torrente de Quisom e ali os matou. Disse Elias a Acabe:"
+    },
+    {
+     "tela": "Sobe, come e bebe, porque se ouve o ruído duma grande chuva.",
+     "voz": "Sobe, come e bebe, porque se ouve o ruído duma grande chuva."
+    },
+    {
+     "tela": "Subiu Acabe a comer e a beber.",
+     "voz": "Subiu Acabe a comer e a beber."
+    },
+    {
+     "tela": "Elias subiu ao cume do Carmelo e, inclinado por terra, meteu o rosto entre os joelhos.",
+     "voz": "Elias subiu ao cume do Carmelo e, inclinado por terra, meteu o rosto entre os joelhos."
+    },
+    {
+     "tela": "Disse ao seu criado: Sobe agora e olha para a banda do mar. Subiu, olhou e disse: Não há nada.",
+     "voz": "Disse ao seu criado: Sobe agora e olha para a banda do mar. Subiu, olhou e disse: Não há nada."
+    },
+    {
+     "tela": "Elias disse-lhe: Torna a ir sete vezes. À sétima vez, disse:",
+     "voz": "Elias disse-lhe: Torna a ir sete vezes. À sétima vez, disse:"
+    },
+    {
+     "tela": "Eis que se levanta do mar uma nuvem, ao tamanho da mão dum homem. Disse-lhe Elias:",
+     "voz": "Eis que se levanta do mar uma nuvem, ao tamanho da mão dum homem. Disse-lhe Elias:"
+    },
+    {
+     "tela": "Sobe e dize a Acabe:",
+     "voz": "Sobe e dize a Acabe:"
+    },
+    {
+     "tela": "Manda aprontar o teu carro e desce, para que a chuva não te impeça de o fazer.",
+     "voz": "Manda aprontar o teu carro e desce, para que a chuva não te impeça de o fazer."
+    },
+    {
+     "tela": "Em pouco tempo, o céu enegreceu de nuvens e de vento, e caiu uma grande chuva.",
+     "voz": "Em pouco tempo, o céu enegreceu de nuvens e de vento, e caiu uma grande chuva."
+    },
+    {
+     "tela": "Acabe subiu ao carro e foi para Jezreel.",
+     "voz": "Acabe subiu ao carro e foi para Jezreel."
+    },
+    {
+     "tela": "A mão de Jeová foi sobre Elias, que cingiu os lombos e correu adiante de Acabe até a",
+     "voz": "A mão de Jeová foi sobre Elias, que cingiu os lombos e correu adiante de Acabe até a"
+    },
+    {
+     "tela": "entrada de Jezreel.",
+     "voz": "entrada de Jezreel."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Depois de três anos sem chuva, Deus mandou Elias se apresentar ao rei Acabe,",
+     "voz": "Depois de três anos sem chuva, Deus mandou Elias se apresentar ao rei Acabe,"
+    },
+    {
+     "tela": "porque ia mandar chuva sobre a terra.",
+     "voz": "porque ia mandar chuva sobre a terra."
+    },
+    {
+     "tela": "No caminho, Elias encontrou Obadias, o administrador do palácio.",
+     "voz": "No caminho, Elias encontrou Obadias, o administrador do palácio."
+    },
+    {
+     "tela": "Obadias temia ao Senhor e tinha escondido cem profetas em cavernas,",
+     "voz": "Obadias temia ao Senhor e tinha escondido cem profetas em cavernas,"
+    },
+    {
+     "tela": "dando-lhes pão e água, quando Jezabel queria matá-los.",
+     "voz": "dando-lhes pão e água, quando Jezabel queria matá-los."
+    },
+    {
+     "tela": "Quando Acabe viu Elias, disse:",
+     "voz": "Quando Acabe viu Elias, disse:"
+    },
+    {
+     "tela": "é você o perturbador de Israel? Elias respondeu:",
+     "voz": "é você o perturbador de Israel? Elias respondeu:"
+    },
+    {
+     "tela": "não sou eu, é você, porque abandonou os mandamentos do Senhor.",
+     "voz": "não sou eu, é você, porque abandonou os mandamentos do Senhor."
+    },
+    {
+     "tela": "Então Elias reuniu todo o povo no monte Carmelo,",
+     "voz": "Então Elias reuniu todo o povo no monte Carmelo,"
+    },
+    {
+     "tela": "com os quatrocentos e cinquenta profetas de Baal. E perguntou:",
+     "voz": "com os quatrocentos e cinquenta profetas de Baal. E perguntou:"
+    },
+    {
+     "tela": "até quando vocês vão ficar mancando entre dois lados?",
+     "voz": "até quando vocês vão ficar mancando entre dois lados?"
+    },
+    {
+     "tela": "Se o Senhor é Deus, sigam-no; se é Baal, sigam a Baal. O povo ficou calado. Elias propôs:",
+     "voz": "Se o Senhor é Deus, sigam-no; se é Baal, sigam a Baal. O povo ficou calado. Elias propôs:"
+    },
+    {
+     "tela": "cada lado prepara um boi sobre a lenha, sem fogo.",
+     "voz": "cada lado prepara um boi sobre a lenha, sem fogo."
+    },
+    {
+     "tela": "O deus que responder com fogo, esse é Deus.",
+     "voz": "O deus que responder com fogo, esse é Deus."
+    },
+    {
+     "tela": "Os profetas de Baal clamaram da manhã até a tarde,",
+     "voz": "Os profetas de Baal clamaram da manhã até a tarde,"
+    },
+    {
+     "tela": "pulando em volta do altar e se cortando, mas não houve voz nem resposta.",
+     "voz": "pulando em volta do altar e se cortando, mas não houve voz nem resposta."
+    },
+    {
+     "tela": "Elias então reconstruiu o altar do Senhor com doze pedras,",
+     "voz": "Elias então reconstruiu o altar do Senhor com doze pedras,"
+    },
+    {
+     "tela": "cavou um rego em volta e mandou derramar água três vezes sobre o sacrifício.",
+     "voz": "cavou um rego em volta e mandou derramar água três vezes sobre o sacrifício."
+    },
+    {
+     "tela": "Depois orou com simplicidade:",
+     "voz": "Depois orou com simplicidade:"
+    },
+    {
+     "tela": "Senhor, que hoje se saiba que tu és Deus em Israel.",
+     "voz": "Senhor, que hoje se saiba que tu és Deus em Israel."
+    },
+    {
+     "tela": "Responde-me, para que este povo saiba que tu és o Senhor.",
+     "voz": "Responde-me, para que este povo saiba que tu és o Senhor."
+    },
+    {
+     "tela": "Então caiu fogo do céu e consumiu tudo, até a água.",
+     "voz": "Então caiu fogo do céu e consumiu tudo, até a água."
+    },
+    {
+     "tela": "O povo se prostrou e gritou: o Senhor é Deus!",
+     "voz": "O povo se prostrou e gritou: o Senhor é Deus!"
+    },
+    {
+     "tela": "Depois, Elias subiu ao alto do monte e orou sete vezes,",
+     "voz": "Depois, Elias subiu ao alto do monte e orou sete vezes,"
+    },
+    {
+     "tela": "até aparecer uma nuvem pequena como a mão de um homem. E veio uma grande chuva.",
+     "voz": "até aparecer uma nuvem pequena como a mão de um homem. E veio uma grande chuva."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que não dá para servir a dois senhores.",
+     "voz": "Aprendemos que não dá para servir a dois senhores."
+    },
+    {
+     "tela": "O povo queria Deus e Baal ao mesmo tempo, e Elias os chamou a uma decisão.",
+     "voz": "O povo queria Deus e Baal ao mesmo tempo, e Elias os chamou a uma decisão."
+    },
+    {
+     "tela": "Aprendemos com Obadias que podemos ser fiéis a Deus mesmo em lugares difíceis,",
+     "voz": "Aprendemos com Obadias que podemos ser fiéis a Deus mesmo em lugares difíceis,"
+    },
+    {
+     "tela": "servindo em silêncio. Aprendemos com a oração de Elias, simples e curta,",
+     "voz": "servindo em silêncio. Aprendemos com a oração de Elias, simples e curta,"
+    },
+    {
+     "tela": "que buscava antes de tudo a glória de Deus, e não a dele.",
+     "voz": "que buscava antes de tudo a glória de Deus, e não a dele."
+    },
+    {
+     "tela": "E aprendemos a perseverar na oração.",
+     "voz": "E aprendemos a perseverar na oração."
+    },
+    {
+     "tela": "Elias orou sete vezes, até ver a pequena nuvem.",
+     "voz": "Elias orou sete vezes, até ver a pequena nuvem."
+    },
+    {
+     "tela": "Deus responde no tempo dele, e a resposta vem.",
+     "voz": "Deus responde no tempo dele, e a resposta vem."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Elias reconstruiu o altar e colocou o sacrifício sobre ele.",
+     "voz": "Elias reconstruiu o altar e colocou o sacrifício sobre ele."
+    },
+    {
+     "tela": "O fogo de Deus caiu sobre o sacrifício, e não sobre o povo.",
+     "voz": "O fogo de Deus caiu sobre o sacrifício, e não sobre o povo."
+    },
+    {
+     "tela": "Na cruz, aconteceu algo parecido e ainda maior.",
+     "voz": "Na cruz, aconteceu algo parecido e ainda maior."
+    },
+    {
+     "tela": "O castigo que nós merecíamos caiu sobre Jesus, o sacrifício perfeito, em nosso lugar.",
+     "voz": "O castigo que nós merecíamos caiu sobre Jesus, o sacrifício perfeito, em nosso lugar."
+    },
+    {
+     "tela": "A pergunta de Elias, até quando ficarão mancando entre dois lados, ecoa nas palavras de Jesus:",
+     "voz": "A pergunta de Elias, até quando ficarão mancando entre dois lados, ecoa nas palavras de Jesus:"
+    },
+    {
+     "tela": "ninguém pode servir a dois senhores.",
+     "voz": "ninguém pode servir a dois senhores."
+    },
+    {
+     "tela": "E, assim como Obadias guardou e alimentou os profetas, Jesus é o bom pastor,",
+     "voz": "E, assim como Obadias guardou e alimentou os profetas, Jesus é o bom pastor,"
+    },
+    {
+     "tela": "que guarda as suas ovelhas e não deixa nenhuma se perder.",
+     "voz": "que guarda as suas ovelhas e não deixa nenhuma se perder."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Examine o seu coração: existe algo que divide a sua lealdade a Deus?",
+     "voz": "Examine o seu coração: existe algo que divide a sua lealdade a Deus?"
+    },
+    {
+     "tela": "Decida hoje seguir o Senhor por inteiro.",
+     "voz": "Decida hoje seguir o Senhor por inteiro."
+    },
+    {
+     "tela": "Ore com simplicidade e confiança,",
+     "voz": "Ore com simplicidade e confiança,"
+    },
+    {
+     "tela": "pedindo que o nome de Deus seja honrado na sua vida e na sua família. Não desista da oração:",
+     "voz": "pedindo que o nome de Deus seja honrado na sua vida e na sua família. Não desista da oração:"
+    },
+    {
+     "tela": "se você está esperando uma resposta, continue orando, como Elias, até ver a nuvem pequenina.",
+     "voz": "se você está esperando uma resposta, continue orando, como Elias, até ver a nuvem pequenina."
+    },
+    {
+     "tela": "E agradeça a Jesus, que recebeu o castigo em seu lugar.",
+     "voz": "E agradeça a Jesus, que recebeu o castigo em seu lugar."
+    },
+    {
+     "tela": "O Senhor é Deus, e ele ainda responde.",
+     "voz": "O Senhor é Deus, e ele ainda responde."
+    }
+   ]
+  }
+ ]
+}

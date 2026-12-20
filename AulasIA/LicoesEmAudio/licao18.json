@@ -1,0 +1,586 @@
+{
+ "numero": 18,
+ "titulo": "O livramento e o orgulho de Ezequias",
+ "referencia": "2 Reis 19.20 a 20.21",
+ "autor": "autor não identificado na revista",
+ "resumo": "Deus livrou Jerusalém da Assíria e curou Ezequias, dando-lhe mais quinze anos. Mas o rei mostrou os seus tesouros com orgulho.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o rei Ezequias idoso, deitado numa cama com o rosto voltado para a parede, chorando em oração; o profeta Isaías entra pela porta com expressão serena e esperançosa; um relógio de sol com escadaria visível pela janela ao fundo. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 19, versículos 20 a 37",
+   "frases": [
+    {
+     "tela": "Então, Isaías, filho de Amós, mandou dizer a Ezequias:",
+     "voz": "Então, Isaías, filho de Amós, mandou dizer a Ezequias:"
+    },
+    {
+     "tela": "Assim diz Jeová, Deus de Israel:",
+     "voz": "Assim diz Jeová, Deus de Israel:"
+    },
+    {
+     "tela": "Já que me fizeste a tua súplica contra Senaqueribe, rei da Assíria, eu te ouvi.",
+     "voz": "Já que me fizeste a tua súplica contra Senaqueribe, rei da Assíria, eu te ouvi."
+    },
+    {
+     "tela": "Esta é a palavra que Jeová falou acerca dele:",
+     "voz": "Esta é a palavra que Jeová falou acerca dele:"
+    },
+    {
+     "tela": "A virgem filha de Sião te desprezou e te escarneceu;",
+     "voz": "A virgem filha de Sião te desprezou e te escarneceu;"
+    },
+    {
+     "tela": "a filha de Jerusalém contra ti meneou a cabeça.",
+     "voz": "a filha de Jerusalém contra ti meneou a cabeça."
+    },
+    {
+     "tela": "A quem afrontaste e blasfemaste?",
+     "voz": "A quem afrontaste e blasfemaste?"
+    },
+    {
+     "tela": "Contra quem levantaste a tua voz e ergueste os teus olhos ao alto?",
+     "voz": "Contra quem levantaste a tua voz e ergueste os teus olhos ao alto?"
+    },
+    {
+     "tela": "Contra o Santo de Israel.",
+     "voz": "Contra o Santo de Israel."
+    },
+    {
+     "tela": "Por meio dos teus mensageiros, afrontaste a Jeová e disseste:",
+     "voz": "Por meio dos teus mensageiros, afrontaste a Jeová e disseste:"
+    },
+    {
+     "tela": "Com a multidão dos meus carros, subi eu ao alto dos montes, ao interior do Líbano;",
+     "voz": "Com a multidão dos meus carros, subi eu ao alto dos montes, ao interior do Líbano;"
+    },
+    {
+     "tela": "eu deitarei abaixo os seus altos cedros e os seus mais formosos ciprestes,",
+     "voz": "eu deitarei abaixo os seus altos cedros e os seus mais formosos ciprestes,"
+    },
+    {
+     "tela": "entrarei na sua mais distante pousada, no bosque do seu campo fértil.",
+     "voz": "entrarei na sua mais distante pousada, no bosque do seu campo fértil."
+    },
+    {
+     "tela": "Eu tenho cavado e bebido águas estranhas e, com as plantas dos meus pés,",
+     "voz": "Eu tenho cavado e bebido águas estranhas e, com as plantas dos meus pés,"
+    },
+    {
+     "tela": "secarei todos os rios do Egito.",
+     "voz": "secarei todos os rios do Egito."
+    },
+    {
+     "tela": "Não ouviste como fiz isso já há muito tempo e o formei desde dias antigos?",
+     "voz": "Não ouviste como fiz isso já há muito tempo e o formei desde dias antigos?"
+    },
+    {
+     "tela": "Agora, o executei, para que fosses tu o que reduzisses cidades fortificadas a montões de",
+     "voz": "Agora, o executei, para que fosses tu o que reduzisses cidades fortificadas a montões de"
+    },
+    {
+     "tela": "ruínas. Por isso, os que nelas habitavam tinham pouca força, ficaram pasmados e confundidos;",
+     "voz": "ruínas. Por isso, os que nelas habitavam tinham pouca força, ficaram pasmados e confundidos;"
+    },
+    {
+     "tela": "tornaram-se como a erva do campo, e como a relva verde, e como o feno dos telhados,",
+     "voz": "tornaram-se como a erva do campo, e como a relva verde, e como o feno dos telhados,"
+    },
+    {
+     "tela": "e como o trigo queimado antes de amadurecer.",
+     "voz": "e como o trigo queimado antes de amadurecer."
+    },
+    {
+     "tela": "Mas sei o teu assentar, o teu sair, o teu entrar e o teu furor contra mim.",
+     "voz": "Mas sei o teu assentar, o teu sair, o teu entrar e o teu furor contra mim."
+    },
+    {
+     "tela": "Por causa do teu furor contra mim e porque a tua arrogância subiu aos meus ouvidos,",
+     "voz": "Por causa do teu furor contra mim e porque a tua arrogância subiu aos meus ouvidos,"
+    },
+    {
+     "tela": "portanto porei o meu anzol no teu nariz e o meu freio nos teus beiços e te farei voltar",
+     "voz": "portanto porei o meu anzol no teu nariz e o meu freio nos teus beiços e te farei voltar"
+    },
+    {
+     "tela": "pelo caminho pelo qual vieste. Isto te será por sinal:",
+     "voz": "pelo caminho pelo qual vieste. Isto te será por sinal:"
+    },
+    {
+     "tela": "este ano comereis o que nascer por si mesmo, e, no segundo ano, o que daí proceder, e,",
+     "voz": "este ano comereis o que nascer por si mesmo, e, no segundo ano, o que daí proceder, e,"
+    },
+    {
+     "tela": "no terceiro ano, semeai e colhei, e plantai vinhas, e comei o seu fruto.",
+     "voz": "no terceiro ano, semeai e colhei, e plantai vinhas, e comei o seu fruto."
+    },
+    {
+     "tela": "O resto que escapar da casa de Judá tornará a lançar raízes para baixo e dará fruto para cima.",
+     "voz": "O resto que escapar da casa de Judá tornará a lançar raízes para baixo e dará fruto para cima."
+    },
+    {
+     "tela": "Porque de Jerusalém sairá um resto, e do monte de Sião os que escaparem;",
+     "voz": "Porque de Jerusalém sairá um resto, e do monte de Sião os que escaparem;"
+    },
+    {
+     "tela": "o zelo de Jeová fará isso.",
+     "voz": "o zelo de Jeová fará isso."
+    },
+    {
+     "tela": "Portanto, assim diz Jeová acerca do rei da Assíria:",
+     "voz": "Portanto, assim diz Jeová acerca do rei da Assíria:"
+    },
+    {
+     "tela": "Não chegará a esta cidade, nem atirará aqui uma seta;",
+     "voz": "Não chegará a esta cidade, nem atirará aqui uma seta;"
+    },
+    {
+     "tela": "tampouco virá perante ela com escudo, nem contra ela levantará uma trincheira.",
+     "voz": "tampouco virá perante ela com escudo, nem contra ela levantará uma trincheira."
+    },
+    {
+     "tela": "Pelo caminho pelo qual veio, por ele mesmo voltará e não chegará a esta cidade, diz Jeová.",
+     "voz": "Pelo caminho pelo qual veio, por ele mesmo voltará e não chegará a esta cidade, diz Jeová."
+    },
+    {
+     "tela": "Pois defenderei esta cidade para a salvar, por amor de mim e por amor do meu servo Davi.",
+     "voz": "Pois defenderei esta cidade para a salvar, por amor de mim e por amor do meu servo Davi."
+    },
+    {
+     "tela": "Naquela noite, saiu o Anjo de Jeová e feriu no arraial dos assírios cento e oitenta e",
+     "voz": "Naquela noite, saiu o Anjo de Jeová e feriu no arraial dos assírios cento e oitenta e"
+    },
+    {
+     "tela": "cinco mil homens; e, ao levantarem-se pela manhã cedo, viram que todos eram cadáveres.",
+     "voz": "cinco mil homens; e, ao levantarem-se pela manhã cedo, viram que todos eram cadáveres."
+    },
+    {
+     "tela": "Então, se retirou Senaqueribe, rei da Assíria, e foi, e voltou, e habitou em Nínive.",
+     "voz": "Então, se retirou Senaqueribe, rei da Assíria, e foi, e voltou, e habitou em Nínive."
+    },
+    {
+     "tela": "Quando ele adorava na casa de Nisroque, seu deus,",
+     "voz": "Quando ele adorava na casa de Nisroque, seu deus,"
+    },
+    {
+     "tela": "feriram-no à espada Adrameleque e Sarezer, que escaparam para a terra de Ararate.",
+     "voz": "feriram-no à espada Adrameleque e Sarezer, que escaparam para a terra de Ararate."
+    },
+    {
+     "tela": "Em seu lugar reinou seu filho, Esar-Hadom.",
+     "voz": "Em seu lugar reinou seu filho, Esar-Hadom."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 20, versículos 1 a 21",
+   "frases": [
+    {
+     "tela": "Naqueles dias, adoeceu Ezequias de morte.",
+     "voz": "Naqueles dias, adoeceu Ezequias de morte."
+    },
+    {
+     "tela": "O profeta Isaías, filho de Amós, veio ter com ele e disse-lhe: Assim diz o Senhor:",
+     "voz": "O profeta Isaías, filho de Amós, veio ter com ele e disse-lhe: Assim diz o Senhor:"
+    },
+    {
+     "tela": "Põe em ordem a tua casa, porque morrerás e não viverás.",
+     "voz": "Põe em ordem a tua casa, porque morrerás e não viverás."
+    },
+    {
+     "tela": "O rei virou o rosto para a parede e orou a Jeová, dizendo:",
+     "voz": "O rei virou o rosto para a parede e orou a Jeová, dizendo:"
+    },
+    {
+     "tela": "Lembra-te, agora, Jeová, te peço,",
+     "voz": "Lembra-te, agora, Jeová, te peço,"
+    },
+    {
+     "tela": "de que modo tenho andado diante de ti em verdade e com um coração perfeito e tenho feito",
+     "voz": "de que modo tenho andado diante de ti em verdade e com um coração perfeito e tenho feito"
+    },
+    {
+     "tela": "o que é do teu agrado. Derramou Ezequias grande cópia de lágrimas.",
+     "voz": "o que é do teu agrado. Derramou Ezequias grande cópia de lágrimas."
+    },
+    {
+     "tela": "Antes que Isaías tivesse chegado à parte central da cidade, veio-lhe a palavra de Jeová,",
+     "voz": "Antes que Isaías tivesse chegado à parte central da cidade, veio-lhe a palavra de Jeová,"
+    },
+    {
+     "tela": "dizendo: Volta e dize a Ezequias, príncipe do meu povo:",
+     "voz": "dizendo: Volta e dize a Ezequias, príncipe do meu povo:"
+    },
+    {
+     "tela": "Assim diz Jeová, Deus de teu pai Davi:",
+     "voz": "Assim diz Jeová, Deus de teu pai Davi:"
+    },
+    {
+     "tela": "Eu ouvi a tua oração e vi as tuas lágrimas. Eis que te sararei;",
+     "voz": "Eu ouvi a tua oração e vi as tuas lágrimas. Eis que te sararei;"
+    },
+    {
+     "tela": "ao terceiro dia, subirás à Casa de Jeová.",
+     "voz": "ao terceiro dia, subirás à Casa de Jeová."
+    },
+    {
+     "tela": "Acrescentarei aos teus dias quinze anos;",
+     "voz": "Acrescentarei aos teus dias quinze anos;"
+    },
+    {
+     "tela": "das mãos do rei da Assíria te livrarei a ti e a toda esta cidade,",
+     "voz": "das mãos do rei da Assíria te livrarei a ti e a toda esta cidade,"
+    },
+    {
+     "tela": "que defenderei por amor de mim e por amor do meu servo Davi. Disse Isaías:",
+     "voz": "que defenderei por amor de mim e por amor do meu servo Davi. Disse Isaías:"
+    },
+    {
+     "tela": "Tomai uma pasta de figos.",
+     "voz": "Tomai uma pasta de figos."
+    },
+    {
+     "tela": "Tomaram-na e puseram-na sobre a úlcera; e o rei sarou.",
+     "voz": "Tomaram-na e puseram-na sobre a úlcera; e o rei sarou."
+    },
+    {
+     "tela": "Perguntou Ezequias a Isaías:",
+     "voz": "Perguntou Ezequias a Isaías:"
+    },
+    {
+     "tela": "Qual será o sinal de que Jeová me sarará e de que, ao terceiro dia, subirei à Casa de Jeová?",
+     "voz": "Qual será o sinal de que Jeová me sarará e de que, ao terceiro dia, subirei à Casa de Jeová?"
+    },
+    {
+     "tela": "Respondeu Isaías: Isto te será por sinal da parte de Jeová, de que ele cumprirá o que falou:",
+     "voz": "Respondeu Isaías: Isto te será por sinal da parte de Jeová, de que ele cumprirá o que falou:"
+    },
+    {
+     "tela": "adiantará dez degraus ou voltará a sombra dez degraus atrás? Ezequias disse:",
+     "voz": "adiantará dez degraus ou voltará a sombra dez degraus atrás? Ezequias disse:"
+    },
+    {
+     "tela": "É fácil que a sombra adiante dez degraus;",
+     "voz": "É fácil que a sombra adiante dez degraus;"
+    },
+    {
+     "tela": "não seja assim, mas volte ela dez degraus atrás.",
+     "voz": "não seja assim, mas volte ela dez degraus atrás."
+    },
+    {
+     "tela": "O profeta Isaías clamou a Jeová;",
+     "voz": "O profeta Isaías clamou a Jeová;"
+    },
+    {
+     "tela": "e Jeová fez que a sombra voltasse dez degraus que já tinha adiantado sobre os degraus de Acaz.",
+     "voz": "e Jeová fez que a sombra voltasse dez degraus que já tinha adiantado sobre os degraus de Acaz."
+    },
+    {
+     "tela": "Nesse tempo, Berodaque-Baladã, filho de Baladã, rei da Babilônia,",
+     "voz": "Nesse tempo, Berodaque-Baladã, filho de Baladã, rei da Babilônia,"
+    },
+    {
+     "tela": "enviou cartas e um presente a Ezequias, por ter sabido que ele havia estado doente.",
+     "voz": "enviou cartas e um presente a Ezequias, por ter sabido que ele havia estado doente."
+    },
+    {
+     "tela": "Ezequias deu-lhes audiência e mostrou-lhes a casa toda de suas preciosidades, a prata,",
+     "voz": "Ezequias deu-lhes audiência e mostrou-lhes a casa toda de suas preciosidades, a prata,"
+    },
+    {
+     "tela": "e o ouro, e as especiarias, e o azeite precioso, e a sua casa de armas,",
+     "voz": "e o ouro, e as especiarias, e o azeite precioso, e a sua casa de armas,"
+    },
+    {
+     "tela": "e tudo o que se achava nos seus tesouros;",
+     "voz": "e tudo o que se achava nos seus tesouros;"
+    },
+    {
+     "tela": "não houve nada em sua casa e em todo o seu domínio que Ezequias não lhes mostrasse.",
+     "voz": "não houve nada em sua casa e em todo o seu domínio que Ezequias não lhes mostrasse."
+    },
+    {
+     "tela": "Veio o profeta Isaías ao rei Ezequias e perguntou-lhe:",
+     "voz": "Veio o profeta Isaías ao rei Ezequias e perguntou-lhe:"
+    },
+    {
+     "tela": "Que disseram estes homens?",
+     "voz": "Que disseram estes homens?"
+    },
+    {
+     "tela": "E donde vieram ter contigo? Respondeu Ezequias:",
+     "voz": "E donde vieram ter contigo? Respondeu Ezequias:"
+    },
+    {
+     "tela": "Vieram de um país longínquo, da Babilônia. Disse ele: Que viram em tua casa?",
+     "voz": "Vieram de um país longínquo, da Babilônia. Disse ele: Que viram em tua casa?"
+    },
+    {
+     "tela": "Respondeu Ezequias: Viram tudo quanto há em minha casa;",
+     "voz": "Respondeu Ezequias: Viram tudo quanto há em minha casa;"
+    },
+    {
+     "tela": "não há nada nos meus tesouros que eu não lhes mostrasse. Disse Isaías a Ezequias:",
+     "voz": "não há nada nos meus tesouros que eu não lhes mostrasse. Disse Isaías a Ezequias:"
+    },
+    {
+     "tela": "Ouve a palavra de Jeová:",
+     "voz": "Ouve a palavra de Jeová:"
+    },
+    {
+     "tela": "Eis que vêm dias em que será levado para a Babilônia tudo o que há em tua casa e o que",
+     "voz": "Eis que vêm dias em que será levado para a Babilônia tudo o que há em tua casa e o que"
+    },
+    {
+     "tela": "teus pais têm entesourado até o dia de hoje;",
+     "voz": "teus pais têm entesourado até o dia de hoje;"
+    },
+    {
+     "tela": "não ficará coisa alguma, diz Jeová.",
+     "voz": "não ficará coisa alguma, diz Jeová."
+    },
+    {
+     "tela": "Serão levados alguns de teus filhos que saírem de ti e que gerares,",
+     "voz": "Serão levados alguns de teus filhos que saírem de ti e que gerares,"
+    },
+    {
+     "tela": "e serão eunucos no palácio do rei da Babilônia.",
+     "voz": "e serão eunucos no palácio do rei da Babilônia."
+    },
+    {
+     "tela": "Ezequias respondeu a Isaías:",
+     "voz": "Ezequias respondeu a Isaías:"
+    },
+    {
+     "tela": "Boa é a palavra de Jeová que acabas de falar. Disse mais:",
+     "voz": "Boa é a palavra de Jeová que acabas de falar. Disse mais:"
+    },
+    {
+     "tela": "Pois não é assim, desde que vai haver paz e verdade nos meus dias?",
+     "voz": "Pois não é assim, desde que vai haver paz e verdade nos meus dias?"
+    },
+    {
+     "tela": "Ora, o restante dos atos de Ezequias, e todo o seu poder,",
+     "voz": "Ora, o restante dos atos de Ezequias, e todo o seu poder,"
+    },
+    {
+     "tela": "e de que modo fez a piscina e o aqueduto e trouxe água para dentro da cidade não estão,",
+     "voz": "e de que modo fez a piscina e o aqueduto e trouxe água para dentro da cidade não estão,"
+    },
+    {
+     "tela": "porventura, escritos no Livro das Crônicas dos Reis de Judá?",
+     "voz": "porventura, escritos no Livro das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "Adormeceu Ezequias com seus pais, e, em seu lugar, reinou seu filho Manassés.",
+     "voz": "Adormeceu Ezequias com seus pais, e, em seu lugar, reinou seu filho Manassés."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Ezequias orou, e Deus respondeu por meio do profeta Isaías: ouvi a sua oração.",
+     "voz": "Ezequias orou, e Deus respondeu por meio do profeta Isaías: ouvi a sua oração."
+    },
+    {
+     "tela": "O rei da Assíria se gabava das suas conquistas,",
+     "voz": "O rei da Assíria se gabava das suas conquistas,"
+    },
+    {
+     "tela": "mas Deus disse que conhecia todos os seus passos e colocaria um freio na sua boca.",
+     "voz": "mas Deus disse que conhecia todos os seus passos e colocaria um freio na sua boca."
+    },
+    {
+     "tela": "Senaqueribe não entraria em Jerusalém, nem atiraria ali uma só flecha.",
+     "voz": "Senaqueribe não entraria em Jerusalém, nem atiraria ali uma só flecha."
+    },
+    {
+     "tela": "Deus defenderia a cidade por amor de si mesmo e por amor de Davi.",
+     "voz": "Deus defenderia a cidade por amor de si mesmo e por amor de Davi."
+    },
+    {
+     "tela": "Naquela mesma noite, o anjo do Senhor feriu o acampamento dos assírios,",
+     "voz": "Naquela mesma noite, o anjo do Senhor feriu o acampamento dos assírios,"
+    },
+    {
+     "tela": "e Senaqueribe voltou para casa, em Nínive.",
+     "voz": "e Senaqueribe voltou para casa, em Nínive."
+    },
+    {
+     "tela": "Mais tarde, foi morto pelos próprios filhos enquanto adorava o seu deus.",
+     "voz": "Mais tarde, foi morto pelos próprios filhos enquanto adorava o seu deus."
+    },
+    {
+     "tela": "Algum tempo depois, Ezequias ficou muito doente, e Isaías disse:",
+     "voz": "Algum tempo depois, Ezequias ficou muito doente, e Isaías disse:"
+    },
+    {
+     "tela": "ponha em ordem a sua casa, porque você vai morrer.",
+     "voz": "ponha em ordem a sua casa, porque você vai morrer."
+    },
+    {
+     "tela": "Ezequias virou o rosto para a parede, orou e chorou muito.",
+     "voz": "Ezequias virou o rosto para a parede, orou e chorou muito."
+    },
+    {
+     "tela": "Antes que Isaías saísse do pátio do palácio, Deus mandou o profeta voltar e dizer:",
+     "voz": "Antes que Isaías saísse do pátio do palácio, Deus mandou o profeta voltar e dizer:"
+    },
+    {
+     "tela": "ouvi a sua oração e vi as suas lágrimas.",
+     "voz": "ouvi a sua oração e vi as suas lágrimas."
+    },
+    {
+     "tela": "Eu vou curar você e acrescentar quinze anos à sua vida.",
+     "voz": "Eu vou curar você e acrescentar quinze anos à sua vida."
+    },
+    {
+     "tela": "Isaías mandou colocar uma pasta de figos sobre a ferida, e o rei sarou.",
+     "voz": "Isaías mandou colocar uma pasta de figos sobre a ferida, e o rei sarou."
+    },
+    {
+     "tela": "Como sinal, a sombra voltou dez degraus no relógio de sol.",
+     "voz": "Como sinal, a sombra voltou dez degraus no relógio de sol."
+    },
+    {
+     "tela": "Depois, chegaram mensageiros da Babilônia com cartas e presentes.",
+     "voz": "Depois, chegaram mensageiros da Babilônia com cartas e presentes."
+    },
+    {
+     "tela": "Ezequias ficou contente e mostrou a eles todos os seus tesouros:",
+     "voz": "Ezequias ficou contente e mostrou a eles todos os seus tesouros:"
+    },
+    {
+     "tela": "prata, ouro, perfumes e armas.",
+     "voz": "prata, ouro, perfumes e armas."
+    },
+    {
+     "tela": "Isaías então avisou que um dia tudo aquilo seria levado para a Babilônia. Ezequias respondeu:",
+     "voz": "Isaías então avisou que um dia tudo aquilo seria levado para a Babilônia. Ezequias respondeu:"
+    },
+    {
+     "tela": "ao menos haverá paz nos meus dias.",
+     "voz": "ao menos haverá paz nos meus dias."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que nenhum poder humano é maior que Deus.",
+     "voz": "Aprendemos que nenhum poder humano é maior que Deus."
+    },
+    {
+     "tela": "Os impérios passam, mas o Senhor governa a história.",
+     "voz": "Os impérios passam, mas o Senhor governa a história."
+    },
+    {
+     "tela": "Aprendemos que Deus ouve a oração e vê as nossas lágrimas,",
+     "voz": "Aprendemos que Deus ouve a oração e vê as nossas lágrimas,"
+    },
+    {
+     "tela": "no grande problema da nação e também na dor pessoal, na doença e no leito.",
+     "voz": "no grande problema da nação e também na dor pessoal, na doença e no leito."
+    },
+    {
+     "tela": "Vemos ainda que Deus usou um remédio simples, a pasta de figos:",
+     "voz": "Vemos ainda que Deus usou um remédio simples, a pasta de figos:"
+    },
+    {
+     "tela": "ele cura também por meio dos meios que dá, como médicos e remédios.",
+     "voz": "ele cura também por meio dos meios que dá, como médicos e remédios."
+    },
+    {
+     "tela": "Mas aprendemos com o fim da história um alerta.",
+     "voz": "Mas aprendemos com o fim da história um alerta."
+    },
+    {
+     "tela": "Depois de tantas bênçãos, Ezequias mostrou os seus tesouros com orgulho,",
+     "voz": "Depois de tantas bênçãos, Ezequias mostrou os seus tesouros com orgulho,"
+    },
+    {
+     "tela": "em vez de mostrar a grandeza de Deus.",
+     "voz": "em vez de mostrar a grandeza de Deus."
+    },
+    {
+     "tela": "E pensou só nos seus dias, sem se preocupar com as gerações seguintes.",
+     "voz": "E pensou só nos seus dias, sem se preocupar com as gerações seguintes."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Deus livrou Jerusalém por amor de Davi, o seu servo.",
+     "voz": "Deus livrou Jerusalém por amor de Davi, o seu servo."
+    },
+    {
+     "tela": "Esse amor aponta para Jesus, o Filho de Davi.",
+     "voz": "Esse amor aponta para Jesus, o Filho de Davi."
+    },
+    {
+     "tela": "Em Jesus, Deus nos livra não de um exército humano, mas do pecado e da morte.",
+     "voz": "Em Jesus, Deus nos livra não de um exército humano, mas do pecado e da morte."
+    },
+    {
+     "tela": "Ezequias recebeu mais quinze anos de vida.",
+     "voz": "Ezequias recebeu mais quinze anos de vida."
+    },
+    {
+     "tela": "Em Jesus, recebemos algo maior:",
+     "voz": "Em Jesus, recebemos algo maior:"
+    },
+    {
+     "tela": "a vida eterna, que nunca termina.",
+     "voz": "a vida eterna, que nunca termina."
+    },
+    {
+     "tela": "E onde Ezequias mostrou os seus tesouros com orgulho,",
+     "voz": "E onde Ezequias mostrou os seus tesouros com orgulho,"
+    },
+    {
+     "tela": "Jesus nos ensina a ajuntar tesouros no céu e a deixar a nossa luz brilhar,",
+     "voz": "Jesus nos ensina a ajuntar tesouros no céu e a deixar a nossa luz brilhar,"
+    },
+    {
+     "tela": "para que as pessoas vejam as boas obras e glorifiquem ao Pai que está nos céus.",
+     "voz": "para que as pessoas vejam as boas obras e glorifiquem ao Pai que está nos céus."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Leve a Deus os seus problemas grandes e pequenos. Ele vê as suas lágrimas.",
+     "voz": "Leve a Deus os seus problemas grandes e pequenos. Ele vê as suas lágrimas."
+    },
+    {
+     "tela": "Se você está doente, ore com confiança e também cuide do tratamento que Deus coloca ao",
+     "voz": "Se você está doente, ore com confiança e também cuide do tratamento que Deus coloca ao"
+    },
+    {
+     "tela": "seu alcance. Quando receber uma bênção, conte o que Deus fez, e não o que você conquistou.",
+     "voz": "seu alcance. Quando receber uma bênção, conte o que Deus fez, e não o que você conquistou."
+    },
+    {
+     "tela": "E pense nas próximas gerações:",
+     "voz": "E pense nas próximas gerações:"
+    },
+    {
+     "tela": "ore pelos filhos, netos e bisnetos, e deixe para eles um testemunho de fé.",
+     "voz": "ore pelos filhos, netos e bisnetos, e deixe para eles um testemunho de fé."
+    },
+    {
+     "tela": "Cada dia que Deus nos dá é presente dele.",
+     "voz": "Cada dia que Deus nos dá é presente dele."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,896 @@
+{
+ "numero": 15,
+ "titulo": "Reforma de Joás e o fim do ministério de Eliseu",
+ "referencia": "2 Reis 11 a 13",
+ "autor": "autor não identificado na revista",
+ "resumo": "Deus protegeu o menino Joás, escondido no templo, e o fez rei. Eliseu terminou o seu ministério, e até depois da sua morte Deus mostrou o seu poder.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o sacerdote idoso Joiada apresentando o menino Joás, de uns sete anos, com uma pequena coroa e um rolo da lei nas mãos, diante do povo reunido no pátio do templo de Jerusalém, cercado por guardas; ar de alegria e esperança. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 11, versículos 1 a 21",
+   "frases": [
+    {
+     "tela": "Vendo Atalia, mãe de Acazias, que seu filho era morto,",
+     "voz": "Vendo Atalia, mãe de Acazias, que seu filho era morto,"
+    },
+    {
+     "tela": "levantou-se e destruiu toda a descendência real.",
+     "voz": "levantou-se e destruiu toda a descendência real."
+    },
+    {
+     "tela": "Mas Jeoseba, filha do rei Jeorão, irmã de Acazias, tomou a Joás, filho de Acazias, e,",
+     "voz": "Mas Jeoseba, filha do rei Jeorão, irmã de Acazias, tomou a Joás, filho de Acazias, e,"
+    },
+    {
+     "tela": "do meio dos filhos do rei que foram mortos, furtou-o com sua ama, e pô-lo na câmara;",
+     "voz": "do meio dos filhos do rei que foram mortos, furtou-o com sua ama, e pô-lo na câmara;"
+    },
+    {
+     "tela": "esconderam-no de Atalia, de maneira que não foi morto.",
+     "voz": "esconderam-no de Atalia, de maneira que não foi morto."
+    },
+    {
+     "tela": "Esteve com ela escondido seis anos na Casa de Jeová;",
+     "voz": "Esteve com ela escondido seis anos na Casa de Jeová;"
+    },
+    {
+     "tela": "e Atalia reinou sobre a terra.",
+     "voz": "e Atalia reinou sobre a terra."
+    },
+    {
+     "tela": "No sétimo ano, enviou Joiada, e mandou vir os centuriões dos caritas e da guarda,",
+     "voz": "No sétimo ano, enviou Joiada, e mandou vir os centuriões dos caritas e da guarda,"
+    },
+    {
+     "tela": "e fê-los entrar à sua presença na Casa de Jeová;",
+     "voz": "e fê-los entrar à sua presença na Casa de Jeová;"
+    },
+    {
+     "tela": "fez com eles aliança e, ajuramentando-os na Casa de Jeová, mostrou-lhes o filho do rei.",
+     "voz": "fez com eles aliança e, ajuramentando-os na Casa de Jeová, mostrou-lhes o filho do rei."
+    },
+    {
+     "tela": "Ordenou-lhes, dizendo: Esta é a coisa que haveis de fazer:",
+     "voz": "Ordenou-lhes, dizendo: Esta é a coisa que haveis de fazer:"
+    },
+    {
+     "tela": "uma terça parte de vós, os que entrais no sábado, fará a guarda da casa do rei;",
+     "voz": "uma terça parte de vós, os que entrais no sábado, fará a guarda da casa do rei;"
+    },
+    {
+     "tela": "outra terça parte ficará à porta de Sur;",
+     "voz": "outra terça parte ficará à porta de Sur;"
+    },
+    {
+     "tela": "e a outra terça parte, à porta detrás do quartel da guarda.",
+     "voz": "e a outra terça parte, à porta detrás do quartel da guarda."
+    },
+    {
+     "tela": "Assim, fareis a guarda da casa e servireis de barreira.",
+     "voz": "Assim, fareis a guarda da casa e servireis de barreira."
+    },
+    {
+     "tela": "As duas companhias, a saber, todos os que saem no sábado,",
+     "voz": "As duas companhias, a saber, todos os que saem no sábado,"
+    },
+    {
+     "tela": "farão a guarda da Casa de Jeová, junto ao rei.",
+     "voz": "farão a guarda da Casa de Jeová, junto ao rei."
+    },
+    {
+     "tela": "Rodeareis o rei, cada um com as suas armas na mão;",
+     "voz": "Rodeareis o rei, cada um com as suas armas na mão;"
+    },
+    {
+     "tela": "e aquele que entrar dentro das fileiras, seja morto.",
+     "voz": "e aquele que entrar dentro das fileiras, seja morto."
+    },
+    {
+     "tela": "Estai com o rei quando sair e quando entrar.",
+     "voz": "Estai com o rei quando sair e quando entrar."
+    },
+    {
+     "tela": "Fizeram os centuriões conforme tudo o que ordenara o sacerdote Joiada.",
+     "voz": "Fizeram os centuriões conforme tudo o que ordenara o sacerdote Joiada."
+    },
+    {
+     "tela": "Tomando cada um os seus homens, os que haviam de entrar no sábado juntamente com os que",
+     "voz": "Tomando cada um os seus homens, os que haviam de entrar no sábado juntamente com os que"
+    },
+    {
+     "tela": "haviam de sair no sábado, vieram ter com o sacerdote Joiada.",
+     "voz": "haviam de sair no sábado, vieram ter com o sacerdote Joiada."
+    },
+    {
+     "tela": "O sacerdote entregou aos centuriões as lanças e os escudos que haviam sido do rei Davi,",
+     "voz": "O sacerdote entregou aos centuriões as lanças e os escudos que haviam sido do rei Davi,"
+    },
+    {
+     "tela": "os quais estavam na Casa de Jeová.",
+     "voz": "os quais estavam na Casa de Jeová."
+    },
+    {
+     "tela": "Os da guarda puseram-se à roda do rei, cada um com as armas na mão,",
+     "voz": "Os da guarda puseram-se à roda do rei, cada um com as armas na mão,"
+    },
+    {
+     "tela": "desde o lado direito até o lado esquerdo da casa, ao longo do altar e da casa.",
+     "voz": "desde o lado direito até o lado esquerdo da casa, ao longo do altar e da casa."
+    },
+    {
+     "tela": "Então, Joiada lhes apresentou o filho do rei, pôs-lhe a coroa e deu-lhe o Testemunho.",
+     "voz": "Então, Joiada lhes apresentou o filho do rei, pôs-lhe a coroa e deu-lhe o Testemunho."
+    },
+    {
+     "tela": "Eles o constituíram rei e o ungiram;",
+     "voz": "Eles o constituíram rei e o ungiram;"
+    },
+    {
+     "tela": "bateram as mãos e disseram: Viva o rei!",
+     "voz": "bateram as mãos e disseram: Viva o rei!"
+    },
+    {
+     "tela": "Ouvindo Atalia o clamor da guarda e do povo, entrou ao povo na Casa de Jeová;",
+     "voz": "Ouvindo Atalia o clamor da guarda e do povo, entrou ao povo na Casa de Jeová;"
+    },
+    {
+     "tela": "olhou, e eis que o rei estava junto à coluna, como era o costume,",
+     "voz": "olhou, e eis que o rei estava junto à coluna, como era o costume,"
+    },
+    {
+     "tela": "e os capitães e as trombetas, perto do rei;",
+     "voz": "e os capitães e as trombetas, perto do rei;"
+    },
+    {
+     "tela": "todo o povo da terra estava alegre e tocava as trombetas.",
+     "voz": "todo o povo da terra estava alegre e tocava as trombetas."
+    },
+    {
+     "tela": "Atalia rasgou os seus vestidos, e gritou: Traição! traição!",
+     "voz": "Atalia rasgou os seus vestidos, e gritou: Traição! traição!"
+    },
+    {
+     "tela": "Joiada, o sacerdote, ordenou aos centuriões que comandavam as tropas e disse-lhes:",
+     "voz": "Joiada, o sacerdote, ordenou aos centuriões que comandavam as tropas e disse-lhes:"
+    },
+    {
+     "tela": "Levai-a para fora das fileiras;",
+     "voz": "Levai-a para fora das fileiras;"
+    },
+    {
+     "tela": "aquele que a seguir, matai-o à espada, porque o sacerdote disse:",
+     "voz": "aquele que a seguir, matai-o à espada, porque o sacerdote disse:"
+    },
+    {
+     "tela": "Não seja ela morta na Casa de Jeová.",
+     "voz": "Não seja ela morta na Casa de Jeová."
+    },
+    {
+     "tela": "Abriram caminho para ela;",
+     "voz": "Abriram caminho para ela;"
+    },
+    {
+     "tela": "ela foi, pelo caminho da entrada dos cavalos, à casa do rei; e ali foi morta.",
+     "voz": "ela foi, pelo caminho da entrada dos cavalos, à casa do rei; e ali foi morta."
+    },
+    {
+     "tela": "Joiada fez aliança entre Jeová, e o rei, e o povo, para serem eles o povo de Jeová;",
+     "voz": "Joiada fez aliança entre Jeová, e o rei, e o povo, para serem eles o povo de Jeová;"
+    },
+    {
+     "tela": "também fez aliança entre o rei e o povo.",
+     "voz": "também fez aliança entre o rei e o povo."
+    },
+    {
+     "tela": "Todo o povo da terra foi à casa de Baal, e a derrubaram;",
+     "voz": "Todo o povo da terra foi à casa de Baal, e a derrubaram;"
+    },
+    {
+     "tela": "fizeram em pedaços os altares e as imagens de Baal e mataram a Matã, sacerdote de Baal,",
+     "voz": "fizeram em pedaços os altares e as imagens de Baal e mataram a Matã, sacerdote de Baal,"
+    },
+    {
+     "tela": "diante dos altares. O sacerdote pôs oficiais sobre a Casa de Jeová.",
+     "voz": "diante dos altares. O sacerdote pôs oficiais sobre a Casa de Jeová."
+    },
+    {
+     "tela": "Tomou os centuriões, os caritas, os da guarda e todo o povo da terra;",
+     "voz": "Tomou os centuriões, os caritas, os da guarda e todo o povo da terra;"
+    },
+    {
+     "tela": "conduziram da Casa de Jeová o rei e foram à casa do rei pelo caminho da porta dos da guarda.",
+     "voz": "conduziram da Casa de Jeová o rei e foram à casa do rei pelo caminho da porta dos da guarda."
+    },
+    {
+     "tela": "O rei sentou-se sobre o trono dos reis.",
+     "voz": "O rei sentou-se sobre o trono dos reis."
+    },
+    {
+     "tela": "E todo o povo da terra se alegrou, e a cidade ficou em paz;",
+     "voz": "E todo o povo da terra se alegrou, e a cidade ficou em paz;"
+    },
+    {
+     "tela": "e mataram a Atalia à espada na casa do rei.",
+     "voz": "e mataram a Atalia à espada na casa do rei."
+    },
+    {
+     "tela": "Tinha Joás sete anos quando começou a reinar.",
+     "voz": "Tinha Joás sete anos quando começou a reinar."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 12, versículos 1 a 21",
+   "frases": [
+    {
+     "tela": "No sétimo ano de Jeú, começou Joás a reinar e reinou quarenta anos em Jerusalém.",
+     "voz": "No sétimo ano de Jeú, começou Joás a reinar e reinou quarenta anos em Jerusalém."
+    },
+    {
+     "tela": "A sua mãe chamava-se Zíbia, de Berseba.",
+     "voz": "A sua mãe chamava-se Zíbia, de Berseba."
+    },
+    {
+     "tela": "Fez Joás o que era reto aos olhos de Jeová todo o tempo em que Joiada, o sacerdote, o instruiu.",
+     "voz": "Fez Joás o que era reto aos olhos de Jeová todo o tempo em que Joiada, o sacerdote, o instruiu."
+    },
+    {
+     "tela": "Todavia, não foram tirados os altos;",
+     "voz": "Todavia, não foram tirados os altos;"
+    },
+    {
+     "tela": "o povo ainda oferecia sacrifícios e queimava incenso nos altos.",
+     "voz": "o povo ainda oferecia sacrifícios e queimava incenso nos altos."
+    },
+    {
+     "tela": "Disse Joás aos sacerdotes:",
+     "voz": "Disse Joás aos sacerdotes:"
+    },
+    {
+     "tela": "Todo o dinheiro das coisas consagradas que for trazido à Casa de Jeová,",
+     "voz": "Todo o dinheiro das coisas consagradas que for trazido à Casa de Jeová,"
+    },
+    {
+     "tela": "em moeda corrente, o dinheiro das pessoas para quem se fizer avaliação e todo o dinheiro",
+     "voz": "em moeda corrente, o dinheiro das pessoas para quem se fizer avaliação e todo o dinheiro"
+    },
+    {
+     "tela": "que alguém resolver no seu coração trazer à Casa de Jeová, recebam-no os sacerdotes,",
+     "voz": "que alguém resolver no seu coração trazer à Casa de Jeová, recebam-no os sacerdotes,"
+    },
+    {
+     "tela": "cada um das mãos dos seus conhecidos.",
+     "voz": "cada um das mãos dos seus conhecidos."
+    },
+    {
+     "tela": "Repararão eles os estragos da casa, onde quer que se encontrar qualquer estrago.",
+     "voz": "Repararão eles os estragos da casa, onde quer que se encontrar qualquer estrago."
+    },
+    {
+     "tela": "Sucedeu, porém, que, no ano vigésimo terceiro do rei Joás,",
+     "voz": "Sucedeu, porém, que, no ano vigésimo terceiro do rei Joás,"
+    },
+    {
+     "tela": "os sacerdotes ainda não tinham reparado os estragos da casa.",
+     "voz": "os sacerdotes ainda não tinham reparado os estragos da casa."
+    },
+    {
+     "tela": "Então, o rei Joás chamou ao sacerdote Joiada e os mais sacerdotes e lhes disse:",
+     "voz": "Então, o rei Joás chamou ao sacerdote Joiada e os mais sacerdotes e lhes disse:"
+    },
+    {
+     "tela": "Por que não reparais os estragos da casa?",
+     "voz": "Por que não reparais os estragos da casa?"
+    },
+    {
+     "tela": "Agora, não recebais mais dinheiro das mãos dos vossos conhecidos,",
+     "voz": "Agora, não recebais mais dinheiro das mãos dos vossos conhecidos,"
+    },
+    {
+     "tela": "mas entregai-o para os reparos dos estragos da casa.",
+     "voz": "mas entregai-o para os reparos dos estragos da casa."
+    },
+    {
+     "tela": "Consentiram os sacerdotes em não receberem mais dinheiro do povo,",
+     "voz": "Consentiram os sacerdotes em não receberem mais dinheiro do povo,"
+    },
+    {
+     "tela": "nem em repararem os estragos da casa.",
+     "voz": "nem em repararem os estragos da casa."
+    },
+    {
+     "tela": "Mas o sacerdote Joiada tomou uma caixa,",
+     "voz": "Mas o sacerdote Joiada tomou uma caixa,"
+    },
+    {
+     "tela": "fez-lhe um buraco na tampa e pô-la junto ao altar, à direita de quem entra na Casa de Jeová.",
+     "voz": "fez-lhe um buraco na tampa e pô-la junto ao altar, à direita de quem entra na Casa de Jeová."
+    },
+    {
+     "tela": "Os sacerdotes que guardavam a porta deitavam ali todo o dinheiro que se trazia à Casa de Jeová.",
+     "voz": "Os sacerdotes que guardavam a porta deitavam ali todo o dinheiro que se trazia à Casa de Jeová."
+    },
+    {
+     "tela": "Quando viam que havia muito dinheiro na caixa,",
+     "voz": "Quando viam que havia muito dinheiro na caixa,"
+    },
+    {
+     "tela": "vinham o escrivão do rei e o sumo sacerdote, e ensacavam,",
+     "voz": "vinham o escrivão do rei e o sumo sacerdote, e ensacavam,"
+    },
+    {
+     "tela": "e contavam o dinheiro que se achava na Casa de Jeová.",
+     "voz": "e contavam o dinheiro que se achava na Casa de Jeová."
+    },
+    {
+     "tela": "Punham o dinheiro, depois de pesado,",
+     "voz": "Punham o dinheiro, depois de pesado,"
+    },
+    {
+     "tela": "nas mãos dos que faziam a obra e que tinham a seu cargo a Casa de Jeová;",
+     "voz": "nas mãos dos que faziam a obra e que tinham a seu cargo a Casa de Jeová;"
+    },
+    {
+     "tela": "estes o despendiam com os carpinteiros,",
+     "voz": "estes o despendiam com os carpinteiros,"
+    },
+    {
+     "tela": "e com os edificadores que trabalhavam na Casa de Jeová, e com os pedreiros,",
+     "voz": "e com os edificadores que trabalhavam na Casa de Jeová, e com os pedreiros,"
+    },
+    {
+     "tela": "e com os que cortavam as pedras de cantaria e para comprarem as madeiras e pedras de",
+     "voz": "e com os que cortavam as pedras de cantaria e para comprarem as madeiras e pedras de"
+    },
+    {
+     "tela": "cantaria, a fim de repararem os estragos da Casa de Jeová,",
+     "voz": "cantaria, a fim de repararem os estragos da Casa de Jeová,"
+    },
+    {
+     "tela": "e com tudo o que se gastava para se reparar a casa.",
+     "voz": "e com tudo o que se gastava para se reparar a casa."
+    },
+    {
+     "tela": "Mas, do dinheiro que se trazia à Casa de Jeová, não foram feitos nem taças de prata,",
+     "voz": "Mas, do dinheiro que se trazia à Casa de Jeová, não foram feitos nem taças de prata,"
+    },
+    {
+     "tela": "nem espevitadeiras, nem bacias, nem trombetas, nenhum vaso de ouro ou vaso de prata,",
+     "voz": "nem espevitadeiras, nem bacias, nem trombetas, nenhum vaso de ouro ou vaso de prata,"
+    },
+    {
+     "tela": "para a Casa de Jeová, porque o davam aos que faziam a obra, reparando com ele a Casa de Jeová.",
+     "voz": "para a Casa de Jeová, porque o davam aos que faziam a obra, reparando com ele a Casa de Jeová."
+    },
+    {
+     "tela": "Não se tomava conta aos homens em cujas mãos entregavam o dinheiro para o distribuir",
+     "voz": "Não se tomava conta aos homens em cujas mãos entregavam o dinheiro para o distribuir"
+    },
+    {
+     "tela": "pelos que faziam a obra; porque eles se haviam com fidelidade.",
+     "voz": "pelos que faziam a obra; porque eles se haviam com fidelidade."
+    },
+    {
+     "tela": "O dinheiro para as ofertas pela culpa,",
+     "voz": "O dinheiro para as ofertas pela culpa,"
+    },
+    {
+     "tela": "e o dinheiro para as ofertas pelo pecado não era trazido à Casa de Jeová; era dos sacerdotes.",
+     "voz": "e o dinheiro para as ofertas pelo pecado não era trazido à Casa de Jeová; era dos sacerdotes."
+    },
+    {
+     "tela": "Então, subiu Hazael, rei da Síria, pelejou contra Gate e a tomou;",
+     "voz": "Então, subiu Hazael, rei da Síria, pelejou contra Gate e a tomou;"
+    },
+    {
+     "tela": "e fez rosto para marchar contra Jerusalém.",
+     "voz": "e fez rosto para marchar contra Jerusalém."
+    },
+    {
+     "tela": "Joás, rei de Judá, tomou todas as coisas consagradas que Josafá, Jeorão e Acazias,",
+     "voz": "Joás, rei de Judá, tomou todas as coisas consagradas que Josafá, Jeorão e Acazias,"
+    },
+    {
+     "tela": "seus pais, reis de Judá, tinham dedicado, e tudo o que ele mesmo tinha oferecido,",
+     "voz": "seus pais, reis de Judá, tinham dedicado, e tudo o que ele mesmo tinha oferecido,"
+    },
+    {
+     "tela": "e todo o ouro que se achava nos tesouros da Casa de Jeová e da casa do rei e o enviou a",
+     "voz": "e todo o ouro que se achava nos tesouros da Casa de Jeová e da casa do rei e o enviou a"
+    },
+    {
+     "tela": "Hazael, rei da Síria; e este se retirou de Jerusalém.",
+     "voz": "Hazael, rei da Síria; e este se retirou de Jerusalém."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Joás e tudo o que ele fez não estão, porventura,",
+     "voz": "Ora, o restante dos atos de Joás e tudo o que ele fez não estão, porventura,"
+    },
+    {
+     "tela": "escritos no Livro das Crônicas dos Reis de Judá?",
+     "voz": "escritos no Livro das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "Levantaram-se os seus servos, fizeram uma conspiração e feriram a Joás na casa de Milo,",
+     "voz": "Levantaram-se os seus servos, fizeram uma conspiração e feriram a Joás na casa de Milo,"
+    },
+    {
+     "tela": "no caminho que desce para Sila.",
+     "voz": "no caminho que desce para Sila."
+    },
+    {
+     "tela": "Jozacar, filho de Simeate, e Jozabade, filho de Somer, seus servos, feriram-no, e ele morreu;",
+     "voz": "Jozacar, filho de Simeate, e Jozabade, filho de Somer, seus servos, feriram-no, e ele morreu;"
+    },
+    {
+     "tela": "sepultaram-no com seus pais na cidade de Davi.",
+     "voz": "sepultaram-no com seus pais na cidade de Davi."
+    },
+    {
+     "tela": "Em seu lugar, reinou Amazias, seu filho.",
+     "voz": "Em seu lugar, reinou Amazias, seu filho."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 13, versículos 1 a 13",
+   "frases": [
+    {
+     "tela": "No ano vinte e três de Joás, filho de Acazias, rei de Judá, começou Jeoacaz,",
+     "voz": "No ano vinte e três de Joás, filho de Acazias, rei de Judá, começou Jeoacaz,"
+    },
+    {
+     "tela": "filho de Jeú, a reinar sobre Israel, em Samaria, e reinou dezessete anos.",
+     "voz": "filho de Jeú, a reinar sobre Israel, em Samaria, e reinou dezessete anos."
+    },
+    {
+     "tela": "Fez o mal à vista de Jeová e seguiu os pecados de Jeroboão, filho de Nebate,",
+     "voz": "Fez o mal à vista de Jeová e seguiu os pecados de Jeroboão, filho de Nebate,"
+    },
+    {
+     "tela": "com os quais este fez pecar a Israel; não se apartou deles.",
+     "voz": "com os quais este fez pecar a Israel; não se apartou deles."
+    },
+    {
+     "tela": "Acendeu-se contra Israel a ira de Jeová,",
+     "voz": "Acendeu-se contra Israel a ira de Jeová,"
+    },
+    {
+     "tela": "que o entregou continuadamente nas mãos de Hazael, rei da Síria,",
+     "voz": "que o entregou continuadamente nas mãos de Hazael, rei da Síria,"
+    },
+    {
+     "tela": "e nas mãos de Ben-Hadade, filho de Hazael.",
+     "voz": "e nas mãos de Ben-Hadade, filho de Hazael."
+    },
+    {
+     "tela": "Jeoacaz suplicou a Jeová, que o ouviu,",
+     "voz": "Jeoacaz suplicou a Jeová, que o ouviu,"
+    },
+    {
+     "tela": "pois viu a opressão com que o rei da Síria oprimia a Israel (Jeová deu um libertador a",
+     "voz": "pois viu a opressão com que o rei da Síria oprimia a Israel (Jeová deu um libertador a"
+    },
+    {
+     "tela": "Israel, de modo que saiu de sob a mão dos siros;",
+     "voz": "Israel, de modo que saiu de sob a mão dos siros;"
+    },
+    {
+     "tela": "e os filhos de Israel habitaram nas suas tendas como dantes.",
+     "voz": "e os filhos de Israel habitaram nas suas tendas como dantes."
+    },
+    {
+     "tela": "Contudo, não se apartaram dos pecados da casa de Jeroboão,",
+     "voz": "Contudo, não se apartaram dos pecados da casa de Jeroboão,"
+    },
+    {
+     "tela": "com os quais este fez pecar a Israel, mas andaram neles;",
+     "voz": "com os quais este fez pecar a Israel, mas andaram neles;"
+    },
+    {
+     "tela": "e também ficou Aserá em Samaria.).",
+     "voz": "e também ficou Aserá em Samaria.)."
+    },
+    {
+     "tela": "Pois a Jeoacaz não deixou do povo senão cinquenta cavaleiros, e dez carros,",
+     "voz": "Pois a Jeoacaz não deixou do povo senão cinquenta cavaleiros, e dez carros,"
+    },
+    {
+     "tela": "e dez mil homens de pé; porque o rei da Síria os destruiu e os fez como pó que se pisa.",
+     "voz": "e dez mil homens de pé; porque o rei da Síria os destruiu e os fez como pó que se pisa."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Jeoacaz e tudo o que ele fez, e o seu poder não estão,",
+     "voz": "Ora, o restante dos atos de Jeoacaz e tudo o que ele fez, e o seu poder não estão,"
+    },
+    {
+     "tela": "porventura, escritos no Livro das Crônicas dos Reis de Israel?",
+     "voz": "porventura, escritos no Livro das Crônicas dos Reis de Israel?"
+    },
+    {
+     "tela": "Adormeceu Jeoacaz com seus pais, e sepultaram-no em Samaria.",
+     "voz": "Adormeceu Jeoacaz com seus pais, e sepultaram-no em Samaria."
+    },
+    {
+     "tela": "Em seu lugar, reinou seu filho Jeoás.",
+     "voz": "Em seu lugar, reinou seu filho Jeoás."
+    },
+    {
+     "tela": "No ano trinta e sete de Joás, rei de Judá, começou Jeoás, filho de Jeoacaz,",
+     "voz": "No ano trinta e sete de Joás, rei de Judá, começou Jeoás, filho de Jeoacaz,"
+    },
+    {
+     "tela": "a reinar sobre Israel em Samaria, e reinou dezesseis anos.",
+     "voz": "a reinar sobre Israel em Samaria, e reinou dezesseis anos."
+    },
+    {
+     "tela": "Fez o mal à vista de Jeová;",
+     "voz": "Fez o mal à vista de Jeová;"
+    },
+    {
+     "tela": "não se apartou de todos os pecados de Jeroboão, filho de Nebate,",
+     "voz": "não se apartou de todos os pecados de Jeroboão, filho de Nebate,"
+    },
+    {
+     "tela": "com os quais este fez pecar a Israel, porém andou neles.",
+     "voz": "com os quais este fez pecar a Israel, porém andou neles."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Jeoás, e tudo o que ele fez,",
+     "voz": "Ora, o restante dos atos de Jeoás, e tudo o que ele fez,"
+    },
+    {
+     "tela": "e o seu poder com que pelejou contra Amazias, rei de Judá, não estão, porventura,",
+     "voz": "e o seu poder com que pelejou contra Amazias, rei de Judá, não estão, porventura,"
+    },
+    {
+     "tela": "escritos no Livro das Crônicas dos Reis de Israel?",
+     "voz": "escritos no Livro das Crônicas dos Reis de Israel?"
+    },
+    {
+     "tela": "Adormeceu Jeoás com seus pais, e sobre o seu trono sentou-se Jeroboão.",
+     "voz": "Adormeceu Jeoás com seus pais, e sobre o seu trono sentou-se Jeroboão."
+    },
+    {
+     "tela": "Jeoás foi sepultado em Samaria com os reis de Israel.",
+     "voz": "Jeoás foi sepultado em Samaria com os reis de Israel."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 13, versículos 14 a 25",
+   "frases": [
+    {
+     "tela": "Ora, Eliseu estava doente da enfermidade de que morreu;",
+     "voz": "Ora, Eliseu estava doente da enfermidade de que morreu;"
+    },
+    {
+     "tela": "e Jeoás, rei de Israel, desceu a visitá-lo, chorou sobre ele e disse: Meu pai, meu pai!",
+     "voz": "e Jeoás, rei de Israel, desceu a visitá-lo, chorou sobre ele e disse: Meu pai, meu pai!"
+    },
+    {
+     "tela": "Carros de Israel e seus cavaleiros! Eliseu disse-lhe: Toma arco e flechas;",
+     "voz": "Carros de Israel e seus cavaleiros! Eliseu disse-lhe: Toma arco e flechas;"
+    },
+    {
+     "tela": "ele tomou arco e flechas. Disse ao rei de Israel:",
+     "voz": "ele tomou arco e flechas. Disse ao rei de Israel:"
+    },
+    {
+     "tela": "Põe tua mão sobre o arco, e, tendo ele posto a mão,",
+     "voz": "Põe tua mão sobre o arco, e, tendo ele posto a mão,"
+    },
+    {
+     "tela": "Eliseu colocou as suas mãos sobre as do rei. Acrescentou:",
+     "voz": "Eliseu colocou as suas mãos sobre as do rei. Acrescentou:"
+    },
+    {
+     "tela": "Abre a janela para o oriente; ele a abriu. Disse Eliseu: Atira! Ele atirou. Prosseguiu:",
+     "voz": "Abre a janela para o oriente; ele a abriu. Disse Eliseu: Atira! Ele atirou. Prosseguiu:"
+    },
+    {
+     "tela": "Flecha da vitória de Jeová, flecha da vitória sobre a Síria,",
+     "voz": "Flecha da vitória de Jeová, flecha da vitória sobre a Síria,"
+    },
+    {
+     "tela": "pois hás de ferir os siros em Afeca, até que os tenhas consumido. Ele disse: Toma as flechas.",
+     "voz": "pois hás de ferir os siros em Afeca, até que os tenhas consumido. Ele disse: Toma as flechas."
+    },
+    {
+     "tela": "Tomou-as. Disse ao rei de Israel: Fere a terra.",
+     "voz": "Tomou-as. Disse ao rei de Israel: Fere a terra."
+    },
+    {
+     "tela": "Feriu-a três vezes e cessou.",
+     "voz": "Feriu-a três vezes e cessou."
+    },
+    {
+     "tela": "O homem de Deus irou-se contra ele e disse:",
+     "voz": "O homem de Deus irou-se contra ele e disse:"
+    },
+    {
+     "tela": "Cinco ou seis vezes a deverias ter ferido;",
+     "voz": "Cinco ou seis vezes a deverias ter ferido;"
+    },
+    {
+     "tela": "então, terias ferido a Síria até a teres consumido;",
+     "voz": "então, terias ferido a Síria até a teres consumido;"
+    },
+    {
+     "tela": "mas, agora, só três vezes a ferirás.",
+     "voz": "mas, agora, só três vezes a ferirás."
+    },
+    {
+     "tela": "Morreu Eliseu e sepultaram-no.",
+     "voz": "Morreu Eliseu e sepultaram-no."
+    },
+    {
+     "tela": "Ora, as tropas dos moabitas invadiram a terra, à entrada do ano.",
+     "voz": "Ora, as tropas dos moabitas invadiram a terra, à entrada do ano."
+    },
+    {
+     "tela": "Aconteceu que, enquanto estavam enterrando um homem,",
+     "voz": "Aconteceu que, enquanto estavam enterrando um homem,"
+    },
+    {
+     "tela": "viram uma tropa e lançaram o homem no sepulcro de Eliseu;",
+     "voz": "viram uma tropa e lançaram o homem no sepulcro de Eliseu;"
+    },
+    {
+     "tela": "tanto que ele tocou os ossos de Eliseu, reviveu e se levantou sobre os seus pés.",
+     "voz": "tanto que ele tocou os ossos de Eliseu, reviveu e se levantou sobre os seus pés."
+    },
+    {
+     "tela": "Hazael, rei da Síria, oprimiu a Israel todos os dias de Jeoacaz.",
+     "voz": "Hazael, rei da Síria, oprimiu a Israel todos os dias de Jeoacaz."
+    },
+    {
+     "tela": "Porém Jeová teve misericórdia deles, deles se compadeceu e tornou-se para eles,",
+     "voz": "Porém Jeová teve misericórdia deles, deles se compadeceu e tornou-se para eles,"
+    },
+    {
+     "tela": "por causa da sua aliança com Abraão, Isaque e Jacó;",
+     "voz": "por causa da sua aliança com Abraão, Isaque e Jacó;"
+    },
+    {
+     "tela": "não os quis destruir, nem os lançou ainda da sua presença.",
+     "voz": "não os quis destruir, nem os lançou ainda da sua presença."
+    },
+    {
+     "tela": "Morreu Hazael, rei da Síria, e, em seu lugar, reinou seu filho Ben-Hadade.",
+     "voz": "Morreu Hazael, rei da Síria, e, em seu lugar, reinou seu filho Ben-Hadade."
+    },
+    {
+     "tela": "Jeoás, filho de Jeoacaz, tornou a tomar das mãos de Ben-Hadade, filho de Hazael,",
+     "voz": "Jeoás, filho de Jeoacaz, tornou a tomar das mãos de Ben-Hadade, filho de Hazael,"
+    },
+    {
+     "tela": "as cidades que este havia tomado em guerra das mãos de seu pai Jeoacaz.",
+     "voz": "as cidades que este havia tomado em guerra das mãos de seu pai Jeoacaz."
+    },
+    {
+     "tela": "Três vezes Jeoás o feriu e recuperou as cidades de Israel.",
+     "voz": "Três vezes Jeoás o feriu e recuperou as cidades de Israel."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Quando o rei Acazias de Judá morreu, a sua mãe, Atalia,",
+     "voz": "Quando o rei Acazias de Judá morreu, a sua mãe, Atalia,"
+    },
+    {
+     "tela": "quis ficar com o trono e mandou matar todos os netos da família real.",
+     "voz": "quis ficar com o trono e mandou matar todos os netos da família real."
+    },
+    {
+     "tela": "Mas Jeoseba, tia de um dos meninos, escondeu o pequeno Joás, que ainda era bebê.",
+     "voz": "Mas Jeoseba, tia de um dos meninos, escondeu o pequeno Joás, que ainda era bebê."
+    },
+    {
+     "tela": "Durante seis anos, ele ficou escondido no templo, cuidado pelo sacerdote Joiada.",
+     "voz": "Durante seis anos, ele ficou escondido no templo, cuidado pelo sacerdote Joiada."
+    },
+    {
+     "tela": "No sétimo ano, Joiada reuniu os guardas, trouxe o menino,",
+     "voz": "No sétimo ano, Joiada reuniu os guardas, trouxe o menino,"
+    },
+    {
+     "tela": "colocou a coroa na sua cabeça e lhe entregou o livro da aliança.",
+     "voz": "colocou a coroa na sua cabeça e lhe entregou o livro da aliança."
+    },
+    {
+     "tela": "O povo bateu palmas e gritou: Viva o rei! Atalia gritou: traição!",
+     "voz": "O povo bateu palmas e gritou: Viva o rei! Atalia gritou: traição!"
+    },
+    {
+     "tela": "Mas o seu governo terminou.",
+     "voz": "Mas o seu governo terminou."
+    },
+    {
+     "tela": "Joiada fez uma aliança para que o rei e o povo fossem do Senhor,",
+     "voz": "Joiada fez uma aliança para que o rei e o povo fossem do Senhor,"
+    },
+    {
+     "tela": "e o templo de Baal foi derrubado.",
+     "voz": "e o templo de Baal foi derrubado."
+    },
+    {
+     "tela": "Joás fez o que era reto enquanto Joiada o orientava.",
+     "voz": "Joás fez o que era reto enquanto Joiada o orientava."
+    },
+    {
+     "tela": "Ele quis restaurar o templo, que estava estragado.",
+     "voz": "Ele quis restaurar o templo, que estava estragado."
+    },
+    {
+     "tela": "Como a obra demorava, mandou fazer uma caixa com um furo na tampa, ao lado do altar,",
+     "voz": "Como a obra demorava, mandou fazer uma caixa com um furo na tampa, ao lado do altar,"
+    },
+    {
+     "tela": "para recolher as ofertas.",
+     "voz": "para recolher as ofertas."
+    },
+    {
+     "tela": "O dinheiro ia direto para os trabalhadores,",
+     "voz": "O dinheiro ia direto para os trabalhadores,"
+    },
+    {
+     "tela": "que eram tão honestos que nem precisavam prestar contas.",
+     "voz": "que eram tão honestos que nem precisavam prestar contas."
+    },
+    {
+     "tela": "Mas, no fim da vida, Joás entregou os tesouros do templo ao rei da Síria e foi morto",
+     "voz": "Mas, no fim da vida, Joás entregou os tesouros do templo ao rei da Síria e foi morto"
+    },
+    {
+     "tela": "pelos seus próprios servos.",
+     "voz": "pelos seus próprios servos."
+    },
+    {
+     "tela": "Em Israel, o profeta Eliseu ficou doente, já idoso.",
+     "voz": "Em Israel, o profeta Eliseu ficou doente, já idoso."
+    },
+    {
+     "tela": "O rei Jeoás foi visitá-lo e chorou.",
+     "voz": "O rei Jeoás foi visitá-lo e chorou."
+    },
+    {
+     "tela": "Eliseu mandou o rei atirar uma flecha pela janela e bater com as flechas no chão.",
+     "voz": "Eliseu mandou o rei atirar uma flecha pela janela e bater com as flechas no chão."
+    },
+    {
+     "tela": "O rei bateu só três vezes, e por isso teria só três vitórias. Eliseu morreu.",
+     "voz": "O rei bateu só três vezes, e por isso teria só três vitórias. Eliseu morreu."
+    },
+    {
+     "tela": "Tempos depois, jogaram um homem morto na sepultura dele.",
+     "voz": "Tempos depois, jogaram um homem morto na sepultura dele."
+    },
+    {
+     "tela": "Quando o corpo tocou nos ossos de Eliseu, o homem reviveu e se levantou.",
+     "voz": "Quando o corpo tocou nos ossos de Eliseu, o homem reviveu e se levantou."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus guarda as suas promessas, mesmo quando tudo parece perdido.",
+     "voz": "Aprendemos que Deus guarda as suas promessas, mesmo quando tudo parece perdido."
+    },
+    {
+     "tela": "A família de Davi quase foi apagada, mas Deus preservou um menino escondido no templo.",
+     "voz": "A família de Davi quase foi apagada, mas Deus preservou um menino escondido no templo."
+    },
+    {
+     "tela": "Aprendemos o valor de um bom conselheiro, como Joiada.",
+     "voz": "Aprendemos o valor de um bom conselheiro, como Joiada."
+    },
+    {
+     "tela": "Enquanto Joás o ouviu, foi bem.",
+     "voz": "Enquanto Joás o ouviu, foi bem."
+    },
+    {
+     "tela": "Aprendemos também lições de honestidade:",
+     "voz": "Aprendemos também lições de honestidade:"
+    },
+    {
+     "tela": "a obra de Deus precisa de organização, transparência e pessoas íntegras.",
+     "voz": "a obra de Deus precisa de organização, transparência e pessoas íntegras."
+    },
+    {
+     "tela": "E aprendemos com Joás que começar bem não basta, é preciso permanecer fiel até o fim.",
+     "voz": "E aprendemos com Joás que começar bem não basta, é preciso permanecer fiel até o fim."
+    },
+    {
+     "tela": "Com o rei que bateu só três vezes, aprendemos a não ter uma fé pequena: Deus queria dar mais.",
+     "voz": "Com o rei que bateu só três vezes, aprendemos a não ter uma fé pequena: Deus queria dar mais."
+    },
+    {
+     "tela": "E Eliseu nos ensina que Deus é fiel até o último dia da vida dos seus servos.",
+     "voz": "E Eliseu nos ensina que Deus é fiel até o último dia da vida dos seus servos."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "O menino Joás foi salvo da morte e escondido para que a linhagem de Davi continuasse.",
+     "voz": "O menino Joás foi salvo da morte e escondido para que a linhagem de Davi continuasse."
+    },
+    {
+     "tela": "Séculos depois, outro rei mau, Herodes, mandou matar os meninos de Belém,",
+     "voz": "Séculos depois, outro rei mau, Herodes, mandou matar os meninos de Belém,"
+    },
+    {
+     "tela": "mas Deus protegeu o menino Jesus, o verdadeiro herdeiro de Davi.",
+     "voz": "mas Deus protegeu o menino Jesus, o verdadeiro herdeiro de Davi."
+    },
+    {
+     "tela": "Joás recebeu a coroa e o livro da aliança.",
+     "voz": "Joás recebeu a coroa e o livro da aliança."
+    },
+    {
+     "tela": "Jesus é o Rei que cumpriu toda a aliança e fez uma aliança nova com o seu sangue.",
+     "voz": "Jesus é o Rei que cumpriu toda a aliança e fez uma aliança nova com o seu sangue."
+    },
+    {
+     "tela": "E o homem que tocou nos ossos de Eliseu e reviveu aponta para a vitória de Jesus sobre a morte.",
+     "voz": "E o homem que tocou nos ossos de Eliseu e reviveu aponta para a vitória de Jesus sobre a morte."
+    },
+    {
+     "tela": "Jesus não ficou no sepulcro:",
+     "voz": "Jesus não ficou no sepulcro:"
+    },
+    {
+     "tela": "ele ressuscitou, e quem está unido a ele também viverá.",
+     "voz": "ele ressuscitou, e quem está unido a ele também viverá."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Agradeça a Deus pelas pessoas que guiaram você na fé, como Joiada guiou Joás. E pergunte:",
+     "voz": "Agradeça a Deus pelas pessoas que guiaram você na fé, como Joiada guiou Joás. E pergunte:"
+    },
+    {
+     "tela": "quem eu posso orientar hoje?",
+     "voz": "quem eu posso orientar hoje?"
+    },
+    {
+     "tela": "Seja fiel e honesto nas coisas de Deus, nas ofertas e no serviço.",
+     "voz": "Seja fiel e honesto nas coisas de Deus, nas ofertas e no serviço."
+    },
+    {
+     "tela": "Não se contente com uma fé pequena:",
+     "voz": "Não se contente com uma fé pequena:"
+    },
+    {
+     "tela": "peça mais a Deus, ore com perseverança.",
+     "voz": "peça mais a Deus, ore com perseverança."
+    },
+    {
+     "tela": "E se você está numa idade avançada, como Eliseu,",
+     "voz": "E se você está numa idade avançada, como Eliseu,"
+    },
+    {
+     "tela": "saiba que o Senhor ainda pode usar você para abençoar outras pessoas até o fim.",
+     "voz": "saiba que o Senhor ainda pode usar você para abençoar outras pessoas até o fim."
+    },
+    {
+     "tela": "Em Jesus, a morte não tem a última palavra.",
+     "voz": "Em Jesus, a morte não tem a última palavra."
+    }
+   ]
+  }
+ ]
+}

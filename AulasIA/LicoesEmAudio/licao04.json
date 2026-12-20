@@ -1,0 +1,1347 @@
+{
+ "numero": 4,
+ "titulo": "Dedicação do templo e a riqueza de Salomão",
+ "referencia": "1 Reis 8 a 10",
+ "autor": "Lilian Faé",
+ "resumo": "Na dedicação do templo, a glória de Deus encheu a casa. Salomão orou, e Deus prometeu ouvir quem o buscasse de coração.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o rei Salomão ajoelhado diante do altar no pátio do templo de Jerusalém, com as mãos erguidas para o céu, enquanto uma nuvem luminosa e dourada enche a entrada do templo; uma grande multidão do povo de Israel reunida em reverência. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 8, versículos 1 a 22",
+   "frases": [
+    {
+     "tela": "Então, o rei Salomão congregou junto a si, em Jerusalém,",
+     "voz": "Então, o rei Salomão congregou junto a si, em Jerusalém,"
+    },
+    {
+     "tela": "os anciãos de Israel e todos os cabeças das tribos,",
+     "voz": "os anciãos de Israel e todos os cabeças das tribos,"
+    },
+    {
+     "tela": "príncipes das casas paternas dos filhos de Israel, para fazerem subir da Cidade de Davi,",
+     "voz": "príncipes das casas paternas dos filhos de Israel, para fazerem subir da Cidade de Davi,"
+    },
+    {
+     "tela": "que é Sião, a arca da Aliança de Jeová.",
+     "voz": "que é Sião, a arca da Aliança de Jeová."
+    },
+    {
+     "tela": "Todos os homens de Israel se congregaram junto ao rei Salomão na ocasião da festa,",
+     "voz": "Todos os homens de Israel se congregaram junto ao rei Salomão na ocasião da festa,"
+    },
+    {
+     "tela": "no mês de etanim, que é o sétimo mês.",
+     "voz": "no mês de etanim, que é o sétimo mês."
+    },
+    {
+     "tela": "Chegaram todos os anciãos de Israel, e os sacerdotes tomaram a arca.",
+     "voz": "Chegaram todos os anciãos de Israel, e os sacerdotes tomaram a arca."
+    },
+    {
+     "tela": "Fizeram subir a arca de Jeová, e a tenda da revelação,",
+     "voz": "Fizeram subir a arca de Jeová, e a tenda da revelação,"
+    },
+    {
+     "tela": "e todos os santos vasos que havia na tenda;",
+     "voz": "e todos os santos vasos que havia na tenda;"
+    },
+    {
+     "tela": "foram os sacerdotes e os levitas que os fizeram subir.",
+     "voz": "foram os sacerdotes e os levitas que os fizeram subir."
+    },
+    {
+     "tela": "O rei Salomão, com toda a congregação de Israel que tinha concorrido a ele,",
+     "voz": "O rei Salomão, com toda a congregação de Israel que tinha concorrido a ele,"
+    },
+    {
+     "tela": "estava diante da arca, sacrificando ovelhas e bois, que, de tão numerosos,",
+     "voz": "estava diante da arca, sacrificando ovelhas e bois, que, de tão numerosos,"
+    },
+    {
+     "tela": "se não podiam contar, nem numerar.",
+     "voz": "se não podiam contar, nem numerar."
+    },
+    {
+     "tela": "Puseram os sacerdotes a arca no seu lugar, no oráculo da casa, no Santo dos Santos,",
+     "voz": "Puseram os sacerdotes a arca no seu lugar, no oráculo da casa, no Santo dos Santos,"
+    },
+    {
+     "tela": "debaixo das asas dos querubins.",
+     "voz": "debaixo das asas dos querubins."
+    },
+    {
+     "tela": "Pois os querubins estendiam as suas asas sobre o lugar da arca e cobriam de cima a arca",
+     "voz": "Pois os querubins estendiam as suas asas sobre o lugar da arca e cobriam de cima a arca"
+    },
+    {
+     "tela": "e os seus varais. Os varais sobressaíam tanto, que já do santuário, diante do oráculo,",
+     "voz": "e os seus varais. Os varais sobressaíam tanto, que já do santuário, diante do oráculo,"
+    },
+    {
+     "tela": "eram vistas as suas pontas;",
+     "voz": "eram vistas as suas pontas;"
+    },
+    {
+     "tela": "porém de fora não se viam.",
+     "voz": "porém de fora não se viam."
+    },
+    {
+     "tela": "Ali estão até o dia de hoje.",
+     "voz": "Ali estão até o dia de hoje."
+    },
+    {
+     "tela": "Na arca não havia senão as duas tábuas de pedra que Moisés nela metera em Horebe,",
+     "voz": "Na arca não havia senão as duas tábuas de pedra que Moisés nela metera em Horebe,"
+    },
+    {
+     "tela": "quando Jeová fez aliança com os filhos de Israel, ao saírem da terra do Egito.",
+     "voz": "quando Jeová fez aliança com os filhos de Israel, ao saírem da terra do Egito."
+    },
+    {
+     "tela": "Tendo os sacerdotes saído do santuário, uma nuvem encheu a Casa de Jeová,",
+     "voz": "Tendo os sacerdotes saído do santuário, uma nuvem encheu a Casa de Jeová,"
+    },
+    {
+     "tela": "de modo tal que os sacerdotes não podiam ter-se em pé para ministrarem por causa da nuvem.",
+     "voz": "de modo tal que os sacerdotes não podiam ter-se em pé para ministrarem por causa da nuvem."
+    },
+    {
+     "tela": "Pois a glória de Jeová encheu a Casa de Jeová. Então, falou Salomão:",
+     "voz": "Pois a glória de Jeová encheu a Casa de Jeová. Então, falou Salomão:"
+    },
+    {
+     "tela": "Jeová disse que habitaria na escuridão.",
+     "voz": "Jeová disse que habitaria na escuridão."
+    },
+    {
+     "tela": "Na verdade, edifiquei uma casa para a tua morada, lugar de tua habitação para sempre.",
+     "voz": "Na verdade, edifiquei uma casa para a tua morada, lugar de tua habitação para sempre."
+    },
+    {
+     "tela": "O rei voltou o rosto e abençoou toda a congregação de Israel, que estava de pé. Salomão disse:",
+     "voz": "O rei voltou o rosto e abençoou toda a congregação de Israel, que estava de pé. Salomão disse:"
+    },
+    {
+     "tela": "Bendito seja Jeová, Deus de Israel, que falou pela sua boca a Davi, meu pai,",
+     "voz": "Bendito seja Jeová, Deus de Israel, que falou pela sua boca a Davi, meu pai,"
+    },
+    {
+     "tela": "e pela sua mão cumpriu o que disse:",
+     "voz": "e pela sua mão cumpriu o que disse:"
+    },
+    {
+     "tela": "Desde o dia em que tirei do Egito o meu povo de Israel,",
+     "voz": "Desde o dia em que tirei do Egito o meu povo de Israel,"
+    },
+    {
+     "tela": "não escolhi cidade alguma de todas as tribos de Israel para edificar uma casa,",
+     "voz": "não escolhi cidade alguma de todas as tribos de Israel para edificar uma casa,"
+    },
+    {
+     "tela": "a fim de que estivesse ali o meu nome;",
+     "voz": "a fim de que estivesse ali o meu nome;"
+    },
+    {
+     "tela": "mas escolhi a Davi para ser o chefe sobre o meu povo de Israel.",
+     "voz": "mas escolhi a Davi para ser o chefe sobre o meu povo de Israel."
+    },
+    {
+     "tela": "Ora, meu pai Davi desejava edificar uma casa ao nome de Jeová, Deus de Israel.",
+     "voz": "Ora, meu pai Davi desejava edificar uma casa ao nome de Jeová, Deus de Israel."
+    },
+    {
+     "tela": "Mas Jeová disse a Davi, meu pai:",
+     "voz": "Mas Jeová disse a Davi, meu pai:"
+    },
+    {
+     "tela": "Já que desejaste edificar uma casa ao meu nome, fizeste bem em o desejar;",
+     "voz": "Já que desejaste edificar uma casa ao meu nome, fizeste bem em o desejar;"
+    },
+    {
+     "tela": "todavia, tu não edificarás a casa ao meu nome, porém teu filho,",
+     "voz": "todavia, tu não edificarás a casa ao meu nome, porém teu filho,"
+    },
+    {
+     "tela": "que há de sair de teus lombos, esse edificará a casa a meu nome.",
+     "voz": "que há de sair de teus lombos, esse edificará a casa a meu nome."
+    },
+    {
+     "tela": "Jeová cumpriu a palavra que falou, pois eu fui suscitado em lugar de Davi, meu pai,",
+     "voz": "Jeová cumpriu a palavra que falou, pois eu fui suscitado em lugar de Davi, meu pai,"
+    },
+    {
+     "tela": "me assento no trono de Israel como Jeová prometeu, e edifiquei a casa ao nome de Jeová,",
+     "voz": "me assento no trono de Israel como Jeová prometeu, e edifiquei a casa ao nome de Jeová,"
+    },
+    {
+     "tela": "Deus de Israel. Ali, constituí um lugar para a arca, em que está a Aliança de Jeová,",
+     "voz": "Deus de Israel. Ali, constituí um lugar para a arca, em que está a Aliança de Jeová,"
+    },
+    {
+     "tela": "que ele fez com nossos pais quando os tirou da terra do Egito.",
+     "voz": "que ele fez com nossos pais quando os tirou da terra do Egito."
+    },
+    {
+     "tela": "Pôs-se Salomão diante do altar de Jeová, na presença de toda a congregação de Israel,",
+     "voz": "Pôs-se Salomão diante do altar de Jeová, na presença de toda a congregação de Israel,"
+    },
+    {
+     "tela": "estendeu as mãos para o céu",
+     "voz": "estendeu as mãos para o céu"
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 8, versículos 23 a 44",
+   "frases": [
+    {
+     "tela": "e disse: Jeová, Deus de Israel, não há Deus como tu em cima no céu nem embaixo na terra.",
+     "voz": "e disse: Jeová, Deus de Israel, não há Deus como tu em cima no céu nem embaixo na terra."
+    },
+    {
+     "tela": "Tu guardas a aliança e a misericórdia para com os teus servos que andam diante de ti de",
+     "voz": "Tu guardas a aliança e a misericórdia para com os teus servos que andam diante de ti de"
+    },
+    {
+     "tela": "todo o seu coração. Tu guardaste ao teu servo Davi, meu pai, o que lhe prometeste;",
+     "voz": "todo o seu coração. Tu guardaste ao teu servo Davi, meu pai, o que lhe prometeste;"
+    },
+    {
+     "tela": "pela tua boca o disseste e pela tua mão o cumpriste, assim como hoje se vê.",
+     "voz": "pela tua boca o disseste e pela tua mão o cumpriste, assim como hoje se vê."
+    },
+    {
+     "tela": "Agora, Jeová, Deus de Israel, guarda ao teu servo Davi, meu pai, o que lhe prometeste, dizendo:",
+     "voz": "Agora, Jeová, Deus de Israel, guarda ao teu servo Davi, meu pai, o que lhe prometeste, dizendo:"
+    },
+    {
+     "tela": "Não te faltará diante de mim um sucessor, que se assente no trono de Israel,",
+     "voz": "Não te faltará diante de mim um sucessor, que se assente no trono de Israel,"
+    },
+    {
+     "tela": "contanto que seus filhos tomem cuidado com os seus caminhos,",
+     "voz": "contanto que seus filhos tomem cuidado com os seus caminhos,"
+    },
+    {
+     "tela": "para andarem diante de mim como tu o fizeste.",
+     "voz": "para andarem diante de mim como tu o fizeste."
+    },
+    {
+     "tela": "Agora, Jeová, Deus de Israel, cumpra-se a tua palavra que disseste ao teu servo Davi, meu pai.",
+     "voz": "Agora, Jeová, Deus de Israel, cumpra-se a tua palavra que disseste ao teu servo Davi, meu pai."
+    },
+    {
+     "tela": "Porém habitará verdadeiramente Deus sobre a terra?",
+     "voz": "Porém habitará verdadeiramente Deus sobre a terra?"
+    },
+    {
+     "tela": "Eis que o céu e o céu dos céus não te podem conter;",
+     "voz": "Eis que o céu e o céu dos céus não te podem conter;"
+    },
+    {
+     "tela": "quanto menos esta casa que edifiquei!",
+     "voz": "quanto menos esta casa que edifiquei!"
+    },
+    {
+     "tela": "Contudo, atende, Jeová, meu Deus, a oração do teu servo e à sua súplica,",
+     "voz": "Contudo, atende, Jeová, meu Deus, a oração do teu servo e à sua súplica,"
+    },
+    {
+     "tela": "para ouvires o clamor e a oração que o teu servo faz hoje diante de ti,",
+     "voz": "para ouvires o clamor e a oração que o teu servo faz hoje diante de ti,"
+    },
+    {
+     "tela": "a fim de que os teus olhos estejam abertos de noite e de dia sobre esta casa,",
+     "voz": "a fim de que os teus olhos estejam abertos de noite e de dia sobre esta casa,"
+    },
+    {
+     "tela": "sobre este lugar, do qual disseste: O meu nome estará ali;",
+     "voz": "sobre este lugar, do qual disseste: O meu nome estará ali;"
+    },
+    {
+     "tela": "para ouvires a oração que o teu servo fará, voltado para este lugar.",
+     "voz": "para ouvires a oração que o teu servo fará, voltado para este lugar."
+    },
+    {
+     "tela": "Ouve a súplica do teu servo e do teu povo de Israel, quando orarem voltados para este lugar.",
+     "voz": "Ouve a súplica do teu servo e do teu povo de Israel, quando orarem voltados para este lugar."
+    },
+    {
+     "tela": "Ouve no céu, lugar da tua habitação;",
+     "voz": "Ouve no céu, lugar da tua habitação;"
+    },
+    {
+     "tela": "e, quando ouvires, perdoa.",
+     "voz": "e, quando ouvires, perdoa."
+    },
+    {
+     "tela": "Se alguém pecar contra o seu próximo, e lhe for exigido que jure,",
+     "voz": "Se alguém pecar contra o seu próximo, e lhe for exigido que jure,"
+    },
+    {
+     "tela": "e ele vier a jurar diante do teu altar nesta casa, ouve no céu,",
+     "voz": "e ele vier a jurar diante do teu altar nesta casa, ouve no céu,"
+    },
+    {
+     "tela": "move-te e julga os teus servos, condenando ao ímpio,",
+     "voz": "move-te e julga os teus servos, condenando ao ímpio,"
+    },
+    {
+     "tela": "para fazeres recair o seu proceder sobre a sua cabeça e justificando ao justo,",
+     "voz": "para fazeres recair o seu proceder sobre a sua cabeça e justificando ao justo,"
+    },
+    {
+     "tela": "para lhe retribuíres conforme a sua justiça.",
+     "voz": "para lhe retribuíres conforme a sua justiça."
+    },
+    {
+     "tela": "Quando o teu povo de Israel tiver sido derrotado diante do inimigo,",
+     "voz": "Quando o teu povo de Israel tiver sido derrotado diante do inimigo,"
+    },
+    {
+     "tela": "por ter pecado contra ti, se se voltarem a ti, e confessarem o teu nome, e orarem,",
+     "voz": "por ter pecado contra ti, se se voltarem a ti, e confessarem o teu nome, e orarem,"
+    },
+    {
+     "tela": "e fizerem súplicas a ti, voltados para esta casa;",
+     "voz": "e fizerem súplicas a ti, voltados para esta casa;"
+    },
+    {
+     "tela": "então, ouve no céu, perdoa o pecado do teu povo de Israel e torna a levá-los à terra que",
+     "voz": "então, ouve no céu, perdoa o pecado do teu povo de Israel e torna a levá-los à terra que"
+    },
+    {
+     "tela": "deste a seus pais.",
+     "voz": "deste a seus pais."
+    },
+    {
+     "tela": "Quando o céu se tiver fechado, e não houver chuva, por terem pecado contra ti,",
+     "voz": "Quando o céu se tiver fechado, e não houver chuva, por terem pecado contra ti,"
+    },
+    {
+     "tela": "se orarem voltados para este lugar,",
+     "voz": "se orarem voltados para este lugar,"
+    },
+    {
+     "tela": "confessarem o teu nome e se converterem dos seus pecados, quando os afligires, então,",
+     "voz": "confessarem o teu nome e se converterem dos seus pecados, quando os afligires, então,"
+    },
+    {
+     "tela": "ouve no céu e perdoa os pecados dos teus servos, do teu povo de Israel,",
+     "voz": "ouve no céu e perdoa os pecados dos teus servos, do teu povo de Israel,"
+    },
+    {
+     "tela": "quando lhes ensinares o bom caminho em que andem;",
+     "voz": "quando lhes ensinares o bom caminho em que andem;"
+    },
+    {
+     "tela": "envia chuva sobre a tua terra que deste ao teu povo em herança.",
+     "voz": "envia chuva sobre a tua terra que deste ao teu povo em herança."
+    },
+    {
+     "tela": "Se houver na terra fome ou peste, se houver crestamento ou mangra, gafanhotos ou lagarta;",
+     "voz": "Se houver na terra fome ou peste, se houver crestamento ou mangra, gafanhotos ou lagarta;"
+    },
+    {
+     "tela": "se o seu inimigo os sitiar na terra das suas cidades, seja qual for a praga que houver,",
+     "voz": "se o seu inimigo os sitiar na terra das suas cidades, seja qual for a praga que houver,"
+    },
+    {
+     "tela": "seja qual for a enfermidade que houver,",
+     "voz": "seja qual for a enfermidade que houver,"
+    },
+    {
+     "tela": "toda oração e súplica que qualquer homem ou todo o povo de Israel fizer,",
+     "voz": "toda oração e súplica que qualquer homem ou todo o povo de Israel fizer,"
+    },
+    {
+     "tela": "conhecendo cada um a chaga do seu coração e estendendo as mãos para esta casa,",
+     "voz": "conhecendo cada um a chaga do seu coração e estendendo as mãos para esta casa,"
+    },
+    {
+     "tela": "ouve no céu, lugar da tua habitação, perdoa,",
+     "voz": "ouve no céu, lugar da tua habitação, perdoa,"
+    },
+    {
+     "tela": "move-te e retribui a cada um conforme os seus caminhos e segundo vires o seu coração",
+     "voz": "move-te e retribui a cada um conforme os seus caminhos e segundo vires o seu coração"
+    },
+    {
+     "tela": "(pois tu, só tu, conheces os corações de todos os filhos dos homens.),",
+     "voz": "(pois tu, só tu, conheces os corações de todos os filhos dos homens.),"
+    },
+    {
+     "tela": "para que se temam todos os dias em que viverem na terra que deste a nossos pais.",
+     "voz": "para que se temam todos os dias em que viverem na terra que deste a nossos pais."
+    },
+    {
+     "tela": "Também, quanto ao estrangeiro, que não é do teu povo de Israel,",
+     "voz": "Também, quanto ao estrangeiro, que não é do teu povo de Israel,"
+    },
+    {
+     "tela": "quando vier dum país longínquo por causa do teu nome (porque hão de ouvir do teu grande",
+     "voz": "quando vier dum país longínquo por causa do teu nome (porque hão de ouvir do teu grande"
+    },
+    {
+     "tela": "nome, e da tua mão poderosa, e do teu braço estendido.);",
+     "voz": "nome, e da tua mão poderosa, e do teu braço estendido.);"
+    },
+    {
+     "tela": "quando vier e orar voltado para este lugar, então, ouve no céu, lugar da tua habitação,",
+     "voz": "quando vier e orar voltado para este lugar, então, ouve no céu, lugar da tua habitação,"
+    },
+    {
+     "tela": "e faze tudo o que o estrangeiro te pedir,",
+     "voz": "e faze tudo o que o estrangeiro te pedir,"
+    },
+    {
+     "tela": "para que todos os povos da terra conheçam o teu nome, temendo-te,",
+     "voz": "para que todos os povos da terra conheçam o teu nome, temendo-te,"
+    },
+    {
+     "tela": "como faz o teu povo de Israel, e para que saibam que o teu nome foi invocado sobre esta",
+     "voz": "como faz o teu povo de Israel, e para que saibam que o teu nome foi invocado sobre esta"
+    },
+    {
+     "tela": "casa que edifiquei. Se o teu povo sair à guerra contra os seus inimigos,",
+     "voz": "casa que edifiquei. Se o teu povo sair à guerra contra os seus inimigos,"
+    },
+    {
+     "tela": "seja qual for o caminho por que o enviares,",
+     "voz": "seja qual for o caminho por que o enviares,"
+    },
+    {
+     "tela": "e orarem a Jeová voltados para a cidade que escolheste e para a casa que edifiquei ao teu nome,",
+     "voz": "e orarem a Jeová voltados para a cidade que escolheste e para a casa que edifiquei ao teu nome,"
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 8, versículos 45 a 66",
+   "frases": [
+    {
+     "tela": "ouve, no céu, a sua oração e a sua súplica e defende a sua causa.",
+     "voz": "ouve, no céu, a sua oração e a sua súplica e defende a sua causa."
+    },
+    {
+     "tela": "Se pecarem contra ti (pois não há homem que não peque.),",
+     "voz": "Se pecarem contra ti (pois não há homem que não peque.),"
+    },
+    {
+     "tela": "e estiveres irado contra eles e os entregares nas mãos dos seus inimigos,",
+     "voz": "e estiveres irado contra eles e os entregares nas mãos dos seus inimigos,"
+    },
+    {
+     "tela": "de sorte que os levem cativos para a terra do inimigo, quer longe quer perto;",
+     "voz": "de sorte que os levem cativos para a terra do inimigo, quer longe quer perto;"
+    },
+    {
+     "tela": "todavia, se, na terra para onde forem levados cativos, caírem em si, e se converterem,",
+     "voz": "todavia, se, na terra para onde forem levados cativos, caírem em si, e se converterem,"
+    },
+    {
+     "tela": "e orarem a ti na terra dos que os levaram cativos, dizendo:",
+     "voz": "e orarem a ti na terra dos que os levaram cativos, dizendo:"
+    },
+    {
+     "tela": "Pecamos, obramos perversamente, procedemos iniquamente;",
+     "voz": "Pecamos, obramos perversamente, procedemos iniquamente;"
+    },
+    {
+     "tela": "se voltarem a ti de todo o seu coração e de toda a sua alma, na terra dos seus inimigos,",
+     "voz": "se voltarem a ti de todo o seu coração e de toda a sua alma, na terra dos seus inimigos,"
+    },
+    {
+     "tela": "que os levaram cativos, e orarem a ti voltados para a sua terra, que deste a seus pais,",
+     "voz": "que os levaram cativos, e orarem a ti voltados para a sua terra, que deste a seus pais,"
+    },
+    {
+     "tela": "para a cidade que escolheste e para a casa que edifiquei ao teu nome, ouve, no céu,",
+     "voz": "para a cidade que escolheste e para a casa que edifiquei ao teu nome, ouve, no céu,"
+    },
+    {
+     "tela": "lugar da tua habitação, a sua oração e a sua súplica, defende a sua causa,",
+     "voz": "lugar da tua habitação, a sua oração e a sua súplica, defende a sua causa,"
+    },
+    {
+     "tela": "perdoa ao teu povo que houver pecado contra ti e bem assim todas as transgressões que",
+     "voz": "perdoa ao teu povo que houver pecado contra ti e bem assim todas as transgressões que"
+    },
+    {
+     "tela": "tiverem cometido contra ti e dá-lhes mover a compaixão aos que os levarem cativos,",
+     "voz": "tiverem cometido contra ti e dá-lhes mover a compaixão aos que os levarem cativos,"
+    },
+    {
+     "tela": "para que estes se compadeçam deles ( pois são o teu povo e a tua herança que tiraste do",
+     "voz": "para que estes se compadeçam deles ( pois são o teu povo e a tua herança que tiraste do"
+    },
+    {
+     "tela": "Egito, do meio da fornalha de ferro.) para que os teus olhos estejam abertos à súplica",
+     "voz": "Egito, do meio da fornalha de ferro.) para que os teus olhos estejam abertos à súplica"
+    },
+    {
+     "tela": "do teu povo de Israel, a fim de os ouvires sempre que a ti clamarem.",
+     "voz": "do teu povo de Israel, a fim de os ouvires sempre que a ti clamarem."
+    },
+    {
+     "tela": "Porque tu, ó Senhor Jeová, os separaste dentre todos os povos da terra,",
+     "voz": "Porque tu, ó Senhor Jeová, os separaste dentre todos os povos da terra,"
+    },
+    {
+     "tela": "para tua herança, como falaste por intermédio do teu servo Moisés,",
+     "voz": "para tua herança, como falaste por intermédio do teu servo Moisés,"
+    },
+    {
+     "tela": "quando tiraste do Egito a nossos pais.",
+     "voz": "quando tiraste do Egito a nossos pais."
+    },
+    {
+     "tela": "Tendo Salomão acabado de fazer a Jeová toda esta oração e súplica,",
+     "voz": "Tendo Salomão acabado de fazer a Jeová toda esta oração e súplica,"
+    },
+    {
+     "tela": "levantou-se de diante do altar de Jeová,",
+     "voz": "levantou-se de diante do altar de Jeová,"
+    },
+    {
+     "tela": "onde estava ajoelhado com as mãos estendidas para o céu.",
+     "voz": "onde estava ajoelhado com as mãos estendidas para o céu."
+    },
+    {
+     "tela": "Pôs-se em pé e abençoou a toda a congregação de Israel em alta voz, dizendo:",
+     "voz": "Pôs-se em pé e abençoou a toda a congregação de Israel em alta voz, dizendo:"
+    },
+    {
+     "tela": "Bendito seja Jeová, que deu descanso ao seu povo de Israel, segundo tudo o que prometeu!",
+     "voz": "Bendito seja Jeová, que deu descanso ao seu povo de Israel, segundo tudo o que prometeu!"
+    },
+    {
+     "tela": "Não falhou nem sequer uma palavra de toda a boa promessa que fez por intermédio do seu",
+     "voz": "Não falhou nem sequer uma palavra de toda a boa promessa que fez por intermédio do seu"
+    },
+    {
+     "tela": "servo Moisés. Seja conosco Jeová, nosso Deus, assim como foi com nossos pais;",
+     "voz": "servo Moisés. Seja conosco Jeová, nosso Deus, assim como foi com nossos pais;"
+    },
+    {
+     "tela": "não nos deixe, nem nos abandone, para que incline a si os nossos corações,",
+     "voz": "não nos deixe, nem nos abandone, para que incline a si os nossos corações,"
+    },
+    {
+     "tela": "a fim de que andemos nos seus caminhos e guardemos os seus mandamentos,",
+     "voz": "a fim de que andemos nos seus caminhos e guardemos os seus mandamentos,"
+    },
+    {
+     "tela": "os seus estatutos e os seus juízos, que ordenou a nossos pais.",
+     "voz": "os seus estatutos e os seus juízos, que ordenou a nossos pais."
+    },
+    {
+     "tela": "Que estas minhas palavras, com que supliquei diante de Jeová,",
+     "voz": "Que estas minhas palavras, com que supliquei diante de Jeová,"
+    },
+    {
+     "tela": "estejam presentes de dia e de noite a Jeová, nosso Deus,",
+     "voz": "estejam presentes de dia e de noite a Jeová, nosso Deus,"
+    },
+    {
+     "tela": "para que defenda ele a causa do seu servo e a causa do seu povo de Israel,",
+     "voz": "para que defenda ele a causa do seu servo e a causa do seu povo de Israel,"
+    },
+    {
+     "tela": "como cada dia o exigir; a fim de que todos os povos da terra saibam que Jeová é Deus;",
+     "voz": "como cada dia o exigir; a fim de que todos os povos da terra saibam que Jeová é Deus;"
+    },
+    {
+     "tela": "não há outro. Seja perfeito o vosso coração com Jeová, nosso Deus,",
+     "voz": "não há outro. Seja perfeito o vosso coração com Jeová, nosso Deus,"
+    },
+    {
+     "tela": "para andardes nos seus estatutos e guardardes os seus mandamentos, como hoje o fazeis.",
+     "voz": "para andardes nos seus estatutos e guardardes os seus mandamentos, como hoje o fazeis."
+    },
+    {
+     "tela": "O rei e todo o Israel com ele ofereceram sacrifícios diante de Jeová.",
+     "voz": "O rei e todo o Israel com ele ofereceram sacrifícios diante de Jeová."
+    },
+    {
+     "tela": "Para o sacrifício de ofertas pacíficas, que fez a Jeová,",
+     "voz": "Para o sacrifício de ofertas pacíficas, que fez a Jeová,"
+    },
+    {
+     "tela": "ofereceu Salomão vinte e dois mil bois e cento e vinte mil ovelhas.",
+     "voz": "ofereceu Salomão vinte e dois mil bois e cento e vinte mil ovelhas."
+    },
+    {
+     "tela": "Assim, o rei e todos os filhos de Israel dedicaram a Casa de Jeová.",
+     "voz": "Assim, o rei e todos os filhos de Israel dedicaram a Casa de Jeová."
+    },
+    {
+     "tela": "No mesmo dia, consagrou o rei o meio do átrio que estava diante da Casa de Jeová,",
+     "voz": "No mesmo dia, consagrou o rei o meio do átrio que estava diante da Casa de Jeová,"
+    },
+    {
+     "tela": "pois ali ofereceu o holocausto, a oferta de cereais e a gordura das ofertas pacíficas,",
+     "voz": "pois ali ofereceu o holocausto, a oferta de cereais e a gordura das ofertas pacíficas,"
+    },
+    {
+     "tela": "porque o altar de bronze que estava diante de Jeová era pequeno demais para nele caberem",
+     "voz": "porque o altar de bronze que estava diante de Jeová era pequeno demais para nele caberem"
+    },
+    {
+     "tela": "o holocausto, a oferta de cereais e a gordura das ofertas pacíficas.",
+     "voz": "o holocausto, a oferta de cereais e a gordura das ofertas pacíficas."
+    },
+    {
+     "tela": "Nesse tempo, celebrou a festa Salomão, e, com ele, todo o Israel,",
+     "voz": "Nesse tempo, celebrou a festa Salomão, e, com ele, todo o Israel,"
+    },
+    {
+     "tela": "congregado em grande número desde a entrada de Hamate até a torrente do Egito,",
+     "voz": "congregado em grande número desde a entrada de Hamate até a torrente do Egito,"
+    },
+    {
+     "tela": "diante de Jeová, nosso Deus, por sete dias e mais sete dias, a saber, quatorze dias.",
+     "voz": "diante de Jeová, nosso Deus, por sete dias e mais sete dias, a saber, quatorze dias."
+    },
+    {
+     "tela": "Ao oitavo dia, despediu ele o povo,",
+     "voz": "Ao oitavo dia, despediu ele o povo,"
+    },
+    {
+     "tela": "que abençoou ao rei e se foi para as suas tendas alegre e de coração contente por toda a",
+     "voz": "que abençoou ao rei e se foi para as suas tendas alegre e de coração contente por toda a"
+    },
+    {
+     "tela": "bondade que Jeová manifestara a Davi, seu servo, e a Israel, seu povo.",
+     "voz": "bondade que Jeová manifestara a Davi, seu servo, e a Israel, seu povo."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 9, versículos 1 a 14",
+   "frases": [
+    {
+     "tela": "Tendo Salomão acabado de edificar a Casa de Jeová, e a casa do rei,",
+     "voz": "Tendo Salomão acabado de edificar a Casa de Jeová, e a casa do rei,"
+    },
+    {
+     "tela": "e tudo o que desejara e quisera fazer, apareceu-lhe Jeová segunda vez,",
+     "voz": "e tudo o que desejara e quisera fazer, apareceu-lhe Jeová segunda vez,"
+    },
+    {
+     "tela": "como lhe tinha aparecido em Gibeão. Jeová disse-lhe:",
+     "voz": "como lhe tinha aparecido em Gibeão. Jeová disse-lhe:"
+    },
+    {
+     "tela": "Ouvi a oração e a súplica que fizeste diante de mim;",
+     "voz": "Ouvi a oração e a súplica que fizeste diante de mim;"
+    },
+    {
+     "tela": "santifiquei esta casa que edificaste, para nela pôr o meu nome para sempre;",
+     "voz": "santifiquei esta casa que edificaste, para nela pôr o meu nome para sempre;"
+    },
+    {
+     "tela": "e nela estarão os meus olhos e o meu coração todos os dias.",
+     "voz": "e nela estarão os meus olhos e o meu coração todos os dias."
+    },
+    {
+     "tela": "Quanto a ti, se andares diante de mim, como andou teu pai Davi,",
+     "voz": "Quanto a ti, se andares diante de mim, como andou teu pai Davi,"
+    },
+    {
+     "tela": "em integridade de coração e em equidade, fazendo conforme tudo o que hei ordenado,",
+     "voz": "em integridade de coração e em equidade, fazendo conforme tudo o que hei ordenado,"
+    },
+    {
+     "tela": "e se guardares os meus estatutos e os meus juízos,",
+     "voz": "e se guardares os meus estatutos e os meus juízos,"
+    },
+    {
+     "tela": "estabelecerei o trono do teu reino sobre Israel para sempre,",
+     "voz": "estabelecerei o trono do teu reino sobre Israel para sempre,"
+    },
+    {
+     "tela": "como prometi a teu pai Davi, dizendo:",
+     "voz": "como prometi a teu pai Davi, dizendo:"
+    },
+    {
+     "tela": "Não te faltará um sucessor sobre o trono de Israel.",
+     "voz": "Não te faltará um sucessor sobre o trono de Israel."
+    },
+    {
+     "tela": "Porém, se vos desviardes, vós e vossos filhos, e não me seguirdes,",
+     "voz": "Porém, se vos desviardes, vós e vossos filhos, e não me seguirdes,"
+    },
+    {
+     "tela": "nem guardardes os meus mandamentos e os meus estatutos que vos tenho proposto;",
+     "voz": "nem guardardes os meus mandamentos e os meus estatutos que vos tenho proposto;"
+    },
+    {
+     "tela": "mas, se fordes servir a outros deuses e lhes derdes culto,",
+     "voz": "mas, se fordes servir a outros deuses e lhes derdes culto,"
+    },
+    {
+     "tela": "exterminarei a Israel da terra que lhe dei;",
+     "voz": "exterminarei a Israel da terra que lhe dei;"
+    },
+    {
+     "tela": "e esta casa, que santifiquei ao meu nome, lançá-la-ei longe da minha presença,",
+     "voz": "e esta casa, que santifiquei ao meu nome, lançá-la-ei longe da minha presença,"
+    },
+    {
+     "tela": "e Israel virá a ser provérbio e motejo de todos os povos.",
+     "voz": "e Israel virá a ser provérbio e motejo de todos os povos."
+    },
+    {
+     "tela": "Embora esta casa seja tão alta, todavia, todo o que por ela passar pasmará e assobiará,",
+     "voz": "Embora esta casa seja tão alta, todavia, todo o que por ela passar pasmará e assobiará,"
+    },
+    {
+     "tela": "e dir-se-á: Por que fez Jeová assim a esta casa e a esta terra?",
+     "voz": "e dir-se-á: Por que fez Jeová assim a esta casa e a esta terra?"
+    },
+    {
+     "tela": "Ser-lhe-á dito em resposta:",
+     "voz": "Ser-lhe-á dito em resposta:"
+    },
+    {
+     "tela": "Porque deixaram a Jeová, seu Deus, que tirou da terra do Egito a seus pais,",
+     "voz": "Porque deixaram a Jeová, seu Deus, que tirou da terra do Egito a seus pais,"
+    },
+    {
+     "tela": "e se apegaram a outros deuses, e os adoraram, e os serviram.",
+     "voz": "e se apegaram a outros deuses, e os adoraram, e os serviram."
+    },
+    {
+     "tela": "Por isso, trouxe Jeová sobre eles todo este mal.",
+     "voz": "Por isso, trouxe Jeová sobre eles todo este mal."
+    },
+    {
+     "tela": "Passados vinte anos, em que edificara Salomão as duas casas, isto é,",
+     "voz": "Passados vinte anos, em que edificara Salomão as duas casas, isto é,"
+    },
+    {
+     "tela": "a Casa de Jeová e a casa do rei (Ora, Hirão, rei de Tiro,",
+     "voz": "a Casa de Jeová e a casa do rei (Ora, Hirão, rei de Tiro,"
+    },
+    {
+     "tela": "tinha fornecido a Salomão madeiras de cedro e de cipreste e ouro segundo tudo o que este",
+     "voz": "tinha fornecido a Salomão madeiras de cedro e de cipreste e ouro segundo tudo o que este"
+    },
+    {
+     "tela": "desejava.), então, deu a Hirão vinte cidades na terra da Galileia.",
+     "voz": "desejava.), então, deu a Hirão vinte cidades na terra da Galileia."
+    },
+    {
+     "tela": "Saiu Hirão de Tiro para ver as cidades que Salomão lhe tinha dado, e não lhe agradaram. Disse:",
+     "voz": "Saiu Hirão de Tiro para ver as cidades que Salomão lhe tinha dado, e não lhe agradaram. Disse:"
+    },
+    {
+     "tela": "Que cidades são estas que me deste, irmão meu?",
+     "voz": "Que cidades são estas que me deste, irmão meu?"
+    },
+    {
+     "tela": "E chamou-lhes Terra de Cabul, nome que se conserva até hoje.",
+     "voz": "E chamou-lhes Terra de Cabul, nome que se conserva até hoje."
+    },
+    {
+     "tela": "Hirão tinha enviado ao rei cento e vinte talentos de ouro.",
+     "voz": "Hirão tinha enviado ao rei cento e vinte talentos de ouro."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 9, versículos 15 a 28",
+   "frases": [
+    {
+     "tela": "A razão da leva de trabalhadores forçados que fez o rei Salomão é esta:",
+     "voz": "A razão da leva de trabalhadores forçados que fez o rei Salomão é esta:"
+    },
+    {
+     "tela": "edificar a Casa de Jeová, e a sua própria casa, e Milo, e o muro de Jerusalém, e Hasor,",
+     "voz": "edificar a Casa de Jeová, e a sua própria casa, e Milo, e o muro de Jerusalém, e Hasor,"
+    },
+    {
+     "tela": "e Megido, e Gezer. Faraó, rei do Egito, subiu e tomou a Gezer;",
+     "voz": "e Megido, e Gezer. Faraó, rei do Egito, subiu e tomou a Gezer;"
+    },
+    {
+     "tela": "queimou-a com fogo, matou os cananeus que habitavam na cidade e deu-a em dote a sua",
+     "voz": "queimou-a com fogo, matou os cananeus que habitavam na cidade e deu-a em dote a sua"
+    },
+    {
+     "tela": "filha, mulher de Salomão.",
+     "voz": "filha, mulher de Salomão."
+    },
+    {
+     "tela": "Salomão edificou Gezer, e Bete-Horom, a baixa, e Baalate, e Tamar, no deserto do país,",
+     "voz": "Salomão edificou Gezer, e Bete-Horom, a baixa, e Baalate, e Tamar, no deserto do país,"
+    },
+    {
+     "tela": "e todas as cidades-armazéns que Salomão tinha,",
+     "voz": "e todas as cidades-armazéns que Salomão tinha,"
+    },
+    {
+     "tela": "e as cidades dos carros e as dos cavaleiros, e tudo o que Salomão, para o seu prazer,",
+     "voz": "e as cidades dos carros e as dos cavaleiros, e tudo o que Salomão, para o seu prazer,"
+    },
+    {
+     "tela": "quis edificar em Jerusalém, e no Líbano, e em toda a terra do seu domínio.",
+     "voz": "quis edificar em Jerusalém, e no Líbano, e em toda a terra do seu domínio."
+    },
+    {
+     "tela": "Quanto a todo o povo que tinha ficado dos amorreus, dos heteus, dos perizeus,",
+     "voz": "Quanto a todo o povo que tinha ficado dos amorreus, dos heteus, dos perizeus,"
+    },
+    {
+     "tela": "dos heveus e dos jebuseus, que não eram dos filhos de Israel;",
+     "voz": "dos heveus e dos jebuseus, que não eram dos filhos de Israel;"
+    },
+    {
+     "tela": "dos seus filhos que lhe tinham sucedido na terra,",
+     "voz": "dos seus filhos que lhe tinham sucedido na terra,"
+    },
+    {
+     "tela": "aos quais os filhos de Israel não puderam extinguir totalmente,",
+     "voz": "aos quais os filhos de Israel não puderam extinguir totalmente,"
+    },
+    {
+     "tela": "deles fez Salomão uma leva de trabalhadores forçados, que continuam a ser até o dia de hoje.",
+     "voz": "deles fez Salomão uma leva de trabalhadores forçados, que continuam a ser até o dia de hoje."
+    },
+    {
+     "tela": "Porém dos filhos de Israel não fez trabalhadores forçados;",
+     "voz": "Porém dos filhos de Israel não fez trabalhadores forçados;"
+    },
+    {
+     "tela": "mas eram os homens de guerra, seus ministros, seus príncipes,",
+     "voz": "mas eram os homens de guerra, seus ministros, seus príncipes,"
+    },
+    {
+     "tela": "seus capitães e os chefes dos seus carros e dos seus cavaleiros.",
+     "voz": "seus capitães e os chefes dos seus carros e dos seus cavaleiros."
+    },
+    {
+     "tela": "Os principais oficiais que estavam sobre a obra de Salomão eram quinhentos e cinquenta,",
+     "voz": "Os principais oficiais que estavam sobre a obra de Salomão eram quinhentos e cinquenta,"
+    },
+    {
+     "tela": "que dirigiam o povo que trabalhava na obra.",
+     "voz": "que dirigiam o povo que trabalhava na obra."
+    },
+    {
+     "tela": "Subiu, porém, a filha de Faraó da Cidade de Davi para a casa que Salomão lhe tinha edificado;",
+     "voz": "Subiu, porém, a filha de Faraó da Cidade de Davi para a casa que Salomão lhe tinha edificado;"
+    },
+    {
+     "tela": "foi, então, que edificou a Milo.",
+     "voz": "foi, então, que edificou a Milo."
+    },
+    {
+     "tela": "Oferecia Salomão três vezes cada ano holocaustos e ofertas pacíficas sobre o altar que",
+     "voz": "Oferecia Salomão três vezes cada ano holocaustos e ofertas pacíficas sobre o altar que"
+    },
+    {
+     "tela": "tinha edificado a Jeová, queimando com eles incenso sobre o altar que estava defronte de Jeová.",
+     "voz": "tinha edificado a Jeová, queimando com eles incenso sobre o altar que estava defronte de Jeová."
+    },
+    {
+     "tela": "Assim, acabou ele a casa.",
+     "voz": "Assim, acabou ele a casa."
+    },
+    {
+     "tela": "Fez Salomão uma frota em Eziom-Geber, que é perto de Elate, na praia do mar Vermelho,",
+     "voz": "Fez Salomão uma frota em Eziom-Geber, que é perto de Elate, na praia do mar Vermelho,"
+    },
+    {
+     "tela": "na terra de Edom. Mandou Hirão na frota os seus servos, marinheiros, entendidos em náutica,",
+     "voz": "na terra de Edom. Mandou Hirão na frota os seus servos, marinheiros, entendidos em náutica,"
+    },
+    {
+     "tela": "juntamente com os servos de Salomão.",
+     "voz": "juntamente com os servos de Salomão."
+    },
+    {
+     "tela": "Chegaram a Ofir e de lá tomaram quatrocentos e vinte talentos de ouro,",
+     "voz": "Chegaram a Ofir e de lá tomaram quatrocentos e vinte talentos de ouro,"
+    },
+    {
+     "tela": "que trouxeram ao rei Salomão.",
+     "voz": "que trouxeram ao rei Salomão."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 10, versículos 1 a 15",
+   "frases": [
+    {
+     "tela": "Ora, tendo a rainha de Sabá ouvido a fama de Salomão no tocante ao nome de Jeová,",
+     "voz": "Ora, tendo a rainha de Sabá ouvido a fama de Salomão no tocante ao nome de Jeová,"
+    },
+    {
+     "tela": "veio pô-lo à prova com problemas difíceis.",
+     "voz": "veio pô-lo à prova com problemas difíceis."
+    },
+    {
+     "tela": "Chegou a Jerusalém com uma comitiva muito grande, com camelos carregados de especiarias,",
+     "voz": "Chegou a Jerusalém com uma comitiva muito grande, com camelos carregados de especiarias,"
+    },
+    {
+     "tela": "e muitíssimo ouro, e pedras preciosas.",
+     "voz": "e muitíssimo ouro, e pedras preciosas."
+    },
+    {
+     "tela": "Apresentou-se diante do rei Salomão e conversou com ele a respeito de tudo o que tinha",
+     "voz": "Apresentou-se diante do rei Salomão e conversou com ele a respeito de tudo o que tinha"
+    },
+    {
+     "tela": "no coração. E Salomão deu-lhe resposta a todas as suas perguntas;",
+     "voz": "no coração. E Salomão deu-lhe resposta a todas as suas perguntas;"
+    },
+    {
+     "tela": "nada houve que fosse oculto ao rei, nem coisa que não lhe explicasse.",
+     "voz": "nada houve que fosse oculto ao rei, nem coisa que não lhe explicasse."
+    },
+    {
+     "tela": "Tendo a rainha de Sabá visto toda a sabedoria de Salomão, e a casa que tinha edificado,",
+     "voz": "Tendo a rainha de Sabá visto toda a sabedoria de Salomão, e a casa que tinha edificado,"
+    },
+    {
+     "tela": "e a comida da sua mesa, e os assentos dos seus oficiais, e as funções,",
+     "voz": "e a comida da sua mesa, e os assentos dos seus oficiais, e as funções,"
+    },
+    {
+     "tela": "e vestidos dos que o serviam, e os seus copeiros,",
+     "voz": "e vestidos dos que o serviam, e os seus copeiros,"
+    },
+    {
+     "tela": "e a subida pela qual subia à Casa de Jeová, ficou estupefata. Disse ao rei:",
+     "voz": "e a subida pela qual subia à Casa de Jeová, ficou estupefata. Disse ao rei:"
+    },
+    {
+     "tela": "Era verdadeira a fama que na minha terra ouvi acerca dos teus atos e da tua sabedoria.",
+     "voz": "Era verdadeira a fama que na minha terra ouvi acerca dos teus atos e da tua sabedoria."
+    },
+    {
+     "tela": "Todavia, eu não dei crédito às palavras, até que vim e vi com os meus próprios olhos.",
+     "voz": "Todavia, eu não dei crédito às palavras, até que vim e vi com os meus próprios olhos."
+    },
+    {
+     "tela": "Eis que me não contaram a metade;",
+     "voz": "Eis que me não contaram a metade;"
+    },
+    {
+     "tela": "a tua sabedoria e a tua prosperidade excedem a fama que ouvi.",
+     "voz": "a tua sabedoria e a tua prosperidade excedem a fama que ouvi."
+    },
+    {
+     "tela": "Felizes os teus homens, felizes estes teus servos,",
+     "voz": "Felizes os teus homens, felizes estes teus servos,"
+    },
+    {
+     "tela": "que estão sempre diante de ti e que ouvem a tua sabedoria!",
+     "voz": "que estão sempre diante de ti e que ouvem a tua sabedoria!"
+    },
+    {
+     "tela": "Bendito seja Jeová, teu Deus, que se agradou de ti, para te colocar sobre o trono de Israel!",
+     "voz": "Bendito seja Jeová, teu Deus, que se agradou de ti, para te colocar sobre o trono de Israel!"
+    },
+    {
+     "tela": "Porque Jeová amou a Israel para sempre;",
+     "voz": "Porque Jeová amou a Israel para sempre;"
+    },
+    {
+     "tela": "por isso, te constituiu rei, para fazeres juízo e justiça.",
+     "voz": "por isso, te constituiu rei, para fazeres juízo e justiça."
+    },
+    {
+     "tela": "Deu ela ao rei cento e vinte talentos de ouro, e especiarias em grande quantidade,",
+     "voz": "Deu ela ao rei cento e vinte talentos de ouro, e especiarias em grande quantidade,"
+    },
+    {
+     "tela": "e pedras preciosas;",
+     "voz": "e pedras preciosas;"
+    },
+    {
+     "tela": "nunca mais apareceu tamanha abundância de especiarias como a que a rainha de Sabá deu ao",
+     "voz": "nunca mais apareceu tamanha abundância de especiarias como a que a rainha de Sabá deu ao"
+    },
+    {
+     "tela": "rei Salomão. Também a frota de Hirão, que de Ofir levava ouro,",
+     "voz": "rei Salomão. Também a frota de Hirão, que de Ofir levava ouro,"
+    },
+    {
+     "tela": "trazia de lá uma grande abundância de madeira de almugue e pedras preciosas.",
+     "voz": "trazia de lá uma grande abundância de madeira de almugue e pedras preciosas."
+    },
+    {
+     "tela": "Da madeira de almugue fez o rei balaústres para a Casa de Jeová e para a casa do rei,",
+     "voz": "Da madeira de almugue fez o rei balaústres para a Casa de Jeová e para a casa do rei,"
+    },
+    {
+     "tela": "como também harpas e alaúdes para os cantores;",
+     "voz": "como também harpas e alaúdes para os cantores;"
+    },
+    {
+     "tela": "não se trouxe, nem se viu mais semelhante madeira de almugue até o dia de hoje.",
+     "voz": "não se trouxe, nem se viu mais semelhante madeira de almugue até o dia de hoje."
+    },
+    {
+     "tela": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e lhe pediu,",
+     "voz": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e lhe pediu,"
+    },
+    {
+     "tela": "afora o que lhe deu da sua real munificência.",
+     "voz": "afora o que lhe deu da sua real munificência."
+    },
+    {
+     "tela": "Assim, voltou e foi para sua terra com os seus servos.",
+     "voz": "Assim, voltou e foi para sua terra com os seus servos."
+    },
+    {
+     "tela": "Ora, o peso do ouro que se trazia a Salomão cada ano era de seiscentos e sessenta e seis",
+     "voz": "Ora, o peso do ouro que se trazia a Salomão cada ano era de seiscentos e sessenta e seis"
+    },
+    {
+     "tela": "talentos de ouro, afora o que entrava dos vendedores ambulantes,",
+     "voz": "talentos de ouro, afora o que entrava dos vendedores ambulantes,"
+    },
+    {
+     "tela": "e do tráfico dos negociantes, e de todos os reis do povo misto, e dos governadores da terra.",
+     "voz": "e do tráfico dos negociantes, e de todos os reis do povo misto, e dos governadores da terra."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 10, versículos 16 a 29",
+   "frases": [
+    {
+     "tela": "Fez o rei Salomão duzentos paveses de ouro batido;",
+     "voz": "Fez o rei Salomão duzentos paveses de ouro batido;"
+    },
+    {
+     "tela": "seiscentos siclos de ouro foram destinados para cada pavês.",
+     "voz": "seiscentos siclos de ouro foram destinados para cada pavês."
+    },
+    {
+     "tela": "Fez também trezentos escudos de ouro batido;",
+     "voz": "Fez também trezentos escudos de ouro batido;"
+    },
+    {
+     "tela": "três arráteis de ouro foram destinados para cada escudo.",
+     "voz": "três arráteis de ouro foram destinados para cada escudo."
+    },
+    {
+     "tela": "O rei pô-los na casa do bosque do Líbano.",
+     "voz": "O rei pô-los na casa do bosque do Líbano."
+    },
+    {
+     "tela": "Fez mais o rei um grande trono de marfim e cobriu-o de ouro finíssimo.",
+     "voz": "Fez mais o rei um grande trono de marfim e cobriu-o de ouro finíssimo."
+    },
+    {
+     "tela": "O trono tinha seis degraus, e o alto do trono era redondo pelo espaldar;",
+     "voz": "O trono tinha seis degraus, e o alto do trono era redondo pelo espaldar;"
+    },
+    {
+     "tela": "de ambos os lados, tinha braços junto ao assento, e dois leões estavam junto aos braços.",
+     "voz": "de ambos os lados, tinha braços junto ao assento, e dois leões estavam junto aos braços."
+    },
+    {
+     "tela": "Doze leões estavam ali sobre os seis degraus de um e de outro lado;",
+     "voz": "Doze leões estavam ali sobre os seis degraus de um e de outro lado;"
+    },
+    {
+     "tela": "não se fez obra semelhante em nenhum dos reinos.",
+     "voz": "não se fez obra semelhante em nenhum dos reinos."
+    },
+    {
+     "tela": "Todos os vasos de que se servia o rei Salomão para beber eram de ouro,",
+     "voz": "Todos os vasos de que se servia o rei Salomão para beber eram de ouro,"
+    },
+    {
+     "tela": "e todos os vasos da casa do bosque do Líbano eram de ouro puro. Nenhum era de prata;",
+     "voz": "e todos os vasos da casa do bosque do Líbano eram de ouro puro. Nenhum era de prata;"
+    },
+    {
+     "tela": "a ela não se dava apreço algum nos dias de Salomão.",
+     "voz": "a ela não se dava apreço algum nos dias de Salomão."
+    },
+    {
+     "tela": "Pois o rei tinha no mar uma frota de Társis com a de Hirão;",
+     "voz": "Pois o rei tinha no mar uma frota de Társis com a de Hirão;"
+    },
+    {
+     "tela": "de três em três anos, a frota de Társis voltava trazendo ouro, e prata, e marfim,",
+     "voz": "de três em três anos, a frota de Társis voltava trazendo ouro, e prata, e marfim,"
+    },
+    {
+     "tela": "e bugios, e pavões.",
+     "voz": "e bugios, e pavões."
+    },
+    {
+     "tela": "Assim, excedeu o rei Salomão todos os reis do mundo em riquezas e em sabedoria.",
+     "voz": "Assim, excedeu o rei Salomão todos os reis do mundo em riquezas e em sabedoria."
+    },
+    {
+     "tela": "Todo o mundo buscava a face de Salomão para ouvir a sabedoria que Deus lhe tinha posto",
+     "voz": "Todo o mundo buscava a face de Salomão para ouvir a sabedoria que Deus lhe tinha posto"
+    },
+    {
+     "tela": "no coração.",
+     "voz": "no coração."
+    },
+    {
+     "tela": "Trazia cada um o seu presente, vasos de prata, e vasos de ouro, e vestidos, e armaduras,",
+     "voz": "Trazia cada um o seu presente, vasos de prata, e vasos de ouro, e vestidos, e armaduras,"
+    },
+    {
+     "tela": "e especiarias, e cavalos, e mulas, a uma certa razão por ano.",
+     "voz": "e especiarias, e cavalos, e mulas, a uma certa razão por ano."
+    },
+    {
+     "tela": "Ajuntou Salomão carros e cavaleiros;",
+     "voz": "Ajuntou Salomão carros e cavaleiros;"
+    },
+    {
+     "tela": "tinha mil e quatrocentos carros e doze mil cavaleiros,",
+     "voz": "tinha mil e quatrocentos carros e doze mil cavaleiros,"
+    },
+    {
+     "tela": "que distribuiu pelas cidades de carros e junto da pessoa do rei, em Jerusalém.",
+     "voz": "que distribuiu pelas cidades de carros e junto da pessoa do rei, em Jerusalém."
+    },
+    {
+     "tela": "O rei fez abundar em Jerusalém a prata como pedras,",
+     "voz": "O rei fez abundar em Jerusalém a prata como pedras,"
+    },
+    {
+     "tela": "e os cedros como os sicômoros que estão na Sefelá.",
+     "voz": "e os cedros como os sicômoros que estão na Sefelá."
+    },
+    {
+     "tela": "Os cavalos que Salomão tinha eram trazidos do Egito;",
+     "voz": "Os cavalos que Salomão tinha eram trazidos do Egito;"
+    },
+    {
+     "tela": "e os mercadores recebiam-nos em tropa, cada uma por um certo preço:",
+     "voz": "e os mercadores recebiam-nos em tropa, cada uma por um certo preço:"
+    },
+    {
+     "tela": "subia e saía do Egito um carro por seiscentos siclos de prata, e um cavalo,",
+     "voz": "subia e saía do Egito um carro por seiscentos siclos de prata, e um cavalo,"
+    },
+    {
+     "tela": "por cento e cinquenta.",
+     "voz": "por cento e cinquenta."
+    },
+    {
+     "tela": "Nas mesmas condições, os adquiriam para todos os reis dos heteus e para os reis da Síria.",
+     "voz": "Nas mesmas condições, os adquiriam para todos os reis dos heteus e para os reis da Síria."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Quando o templo ficou pronto, Salomão reuniu todo o povo de Israel em Jerusalém,",
+     "voz": "Quando o templo ficou pronto, Salomão reuniu todo o povo de Israel em Jerusalém,"
+    },
+    {
+     "tela": "na Festa dos Tabernáculos.",
+     "voz": "na Festa dos Tabernáculos."
+    },
+    {
+     "tela": "Os sacerdotes levaram a arca da aliança para o Santo dos Santos.",
+     "voz": "Os sacerdotes levaram a arca da aliança para o Santo dos Santos."
+    },
+    {
+     "tela": "Dentro da arca estavam somente as duas tábuas da lei que Deus tinha dado a Moisés.",
+     "voz": "Dentro da arca estavam somente as duas tábuas da lei que Deus tinha dado a Moisés."
+    },
+    {
+     "tela": "Quando os sacerdotes saíram, uma nuvem encheu a casa do Senhor.",
+     "voz": "Quando os sacerdotes saíram, uma nuvem encheu a casa do Senhor."
+    },
+    {
+     "tela": "Era a glória de Deus, tão forte que os sacerdotes não conseguiam ficar ali para ministrar.",
+     "voz": "Era a glória de Deus, tão forte que os sacerdotes não conseguiam ficar ali para ministrar."
+    },
+    {
+     "tela": "Então Salomão se ajoelhou diante de todo o povo,",
+     "voz": "Então Salomão se ajoelhou diante de todo o povo,"
+    },
+    {
+     "tela": "levantou as mãos para o céu e fez uma longa oração. Ele disse:",
+     "voz": "levantou as mãos para o céu e fez uma longa oração. Ele disse:"
+    },
+    {
+     "tela": "Nem os céus dos céus podem conter-te, quanto menos esta casa que eu edifiquei.",
+     "voz": "Nem os céus dos céus podem conter-te, quanto menos esta casa que eu edifiquei."
+    },
+    {
+     "tela": "Pediu que Deus ouvisse o povo sempre que orassem voltados para aquele lugar:",
+     "voz": "Pediu que Deus ouvisse o povo sempre que orassem voltados para aquele lugar:"
+    },
+    {
+     "tela": "no pecado, na seca, na fome, na doença, na guerra e até no cativeiro.",
+     "voz": "no pecado, na seca, na fome, na doença, na guerra e até no cativeiro."
+    },
+    {
+     "tela": "E pediu que Deus perdoasse quem se arrependesse.",
+     "voz": "E pediu que Deus perdoasse quem se arrependesse."
+    },
+    {
+     "tela": "Depois, o Senhor apareceu a Salomão e disse que tinha ouvido a sua oração.",
+     "voz": "Depois, o Senhor apareceu a Salomão e disse que tinha ouvido a sua oração."
+    },
+    {
+     "tela": "Prometeu firmar o seu reino, se ele andasse em retidão.",
+     "voz": "Prometeu firmar o seu reino, se ele andasse em retidão."
+    },
+    {
+     "tela": "Mas avisou que, se o povo se desviasse para outros deuses, aquela casa seria destruída.",
+     "voz": "Mas avisou que, se o povo se desviasse para outros deuses, aquela casa seria destruída."
+    },
+    {
+     "tela": "Nos anos seguintes, o reino de Salomão cresceu muito, com cidades, navios, comércio e ouro.",
+     "voz": "Nos anos seguintes, o reino de Salomão cresceu muito, com cidades, navios, comércio e ouro."
+    },
+    {
+     "tela": "A rainha de Sabá veio de longe para conhecer a sua sabedoria e disse:",
+     "voz": "A rainha de Sabá veio de longe para conhecer a sua sabedoria e disse:"
+    },
+    {
+     "tela": "Não me contaram nem a metade.",
+     "voz": "Não me contaram nem a metade."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus quer estar perto do seu povo e que ele ouve a oração de quem o busca",
+     "voz": "Aprendemos que Deus quer estar perto do seu povo e que ele ouve a oração de quem o busca"
+    },
+    {
+     "tela": "com sinceridade. A oração de Salomão é um belo exemplo.",
+     "voz": "com sinceridade. A oração de Salomão é um belo exemplo."
+    },
+    {
+     "tela": "Ele começou louvando a Deus pela sua fidelidade e depois intercedeu pelo povo em todas",
+     "voz": "Ele começou louvando a Deus pela sua fidelidade e depois intercedeu pelo povo em todas"
+    },
+    {
+     "tela": "as situações da vida. Aprendemos também que Deus é muito maior do que qualquer prédio.",
+     "voz": "as situações da vida. Aprendemos também que Deus é muito maior do que qualquer prédio."
+    },
+    {
+     "tela": "A igreja é importante, mas Deus não fica preso entre quatro paredes.",
+     "voz": "A igreja é importante, mas Deus não fica preso entre quatro paredes."
+    },
+    {
+     "tela": "E aprendemos uma lição sobre a prosperidade.",
+     "voz": "E aprendemos uma lição sobre a prosperidade."
+    },
+    {
+     "tela": "As riquezas de Salomão eram bênção de Deus, mas Deus avisou:",
+     "voz": "As riquezas de Salomão eram bênção de Deus, mas Deus avisou:"
+    },
+    {
+     "tela": "as bênçãos pedem fidelidade.",
+     "voz": "as bênçãos pedem fidelidade."
+    },
+    {
+     "tela": "Muitos cavalos, muito ouro e muitas alianças podem afastar o coração de Deus,",
+     "voz": "Muitos cavalos, muito ouro e muitas alianças podem afastar o coração de Deus,"
+    },
+    {
+     "tela": "se não tivermos cuidado.",
+     "voz": "se não tivermos cuidado."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "A glória de Deus encheu o templo de Salomão.",
+     "voz": "A glória de Deus encheu o templo de Salomão."
+    },
+    {
+     "tela": "Séculos depois, essa glória apareceu de um jeito novo: em Jesus.",
+     "voz": "Séculos depois, essa glória apareceu de um jeito novo: em Jesus."
+    },
+    {
+     "tela": "O Evangelho diz que vimos a sua glória, glória como do Filho unigênito do Pai.",
+     "voz": "O Evangelho diz que vimos a sua glória, glória como do Filho unigênito do Pai."
+    },
+    {
+     "tela": "A rainha de Sabá viajou de longe para ouvir a sabedoria de Salomão,",
+     "voz": "A rainha de Sabá viajou de longe para ouvir a sabedoria de Salomão,"
+    },
+    {
+     "tela": "mas Jesus disse que nele está alguém maior do que Salomão.",
+     "voz": "mas Jesus disse que nele está alguém maior do que Salomão."
+    },
+    {
+     "tela": "Salomão orou pedindo perdão para o povo.",
+     "voz": "Salomão orou pedindo perdão para o povo."
+    },
+    {
+     "tela": "Jesus não só orou por nós, ele deu a sua vida para que fôssemos perdoados.",
+     "voz": "Jesus não só orou por nós, ele deu a sua vida para que fôssemos perdoados."
+    },
+    {
+     "tela": "E hoje, por meio de Jesus, podemos nos aproximar de Deus com confiança,",
+     "voz": "E hoje, por meio de Jesus, podemos nos aproximar de Deus com confiança,"
+    },
+    {
+     "tela": "em qualquer lugar onde estivermos.",
+     "voz": "em qualquer lugar onde estivermos."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Use a oração de Salomão como modelo.",
+     "voz": "Use a oração de Salomão como modelo."
+    },
+    {
+     "tela": "Comece agradecendo a fidelidade de Deus na sua vida.",
+     "voz": "Comece agradecendo a fidelidade de Deus na sua vida."
+    },
+    {
+     "tela": "Depois, ore pela sua família, pela igreja, pelos doentes e pelo nosso país.",
+     "voz": "Depois, ore pela sua família, pela igreja, pelos doentes e pelo nosso país."
+    },
+    {
+     "tela": "Não espere estar num lugar especial para orar:",
+     "voz": "Não espere estar num lugar especial para orar:"
+    },
+    {
+     "tela": "Deus ouve você na sua casa, na sua cama, no seu quarto.",
+     "voz": "Deus ouve você na sua casa, na sua cama, no seu quarto."
+    },
+    {
+     "tela": "Se Deus abençoou você com bens, agradeça e use-os com generosidade,",
+     "voz": "Se Deus abençoou você com bens, agradeça e use-os com generosidade,"
+    },
+    {
+     "tela": "sem deixar que eles ocupem o lugar do Senhor no seu coração. E lembre-se:",
+     "voz": "sem deixar que eles ocupem o lugar do Senhor no seu coração. E lembre-se:"
+    },
+    {
+     "tela": "o mais importante é viver perto de Deus todos os dias.",
+     "voz": "o mais importante é viver perto de Deus todos os dias."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,920 @@
+{
+ "numero": 12,
+ "titulo": "Sinais poderosos do ministério de Eliseu",
+ "referencia": "2 Reis 4 e 5",
+ "autor": "autor não identificado na revista",
+ "resumo": "Deus usou Eliseu para multiplicar o azeite de uma viúva, dar vida a um menino e curar Naamã. A graça de Deus é para todos, e de graça.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: Naamã, comandante sírio de armadura simples, saindo das águas do rio Jordão com a pele curada e o rosto cheio de alegria, com servos e cavalos na margem; luz clara da manhã refletindo na água. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 4, versículos 1 a 22",
+   "frases": [
+    {
+     "tela": "Uma mulher, dentre as mulheres dos filhos dos profetas, clamou a Eliseu, dizendo:",
+     "voz": "Uma mulher, dentre as mulheres dos filhos dos profetas, clamou a Eliseu, dizendo:"
+    },
+    {
+     "tela": "O teu servo, meu marido, morreu.",
+     "voz": "O teu servo, meu marido, morreu."
+    },
+    {
+     "tela": "Tu sabes que o teu servo temia a Jeová.",
+     "voz": "Tu sabes que o teu servo temia a Jeová."
+    },
+    {
+     "tela": "É chegado o credor para levar meus dois filhos para lhe serem escravos. Eliseu perguntou-lhe:",
+     "voz": "É chegado o credor para levar meus dois filhos para lhe serem escravos. Eliseu perguntou-lhe:"
+    },
+    {
+     "tela": "Que te hei de fazer? Dize-me:",
+     "voz": "Que te hei de fazer? Dize-me:"
+    },
+    {
+     "tela": "que é o que tens em casa? Respondeu ela:",
+     "voz": "que é o que tens em casa? Respondeu ela:"
+    },
+    {
+     "tela": "A tua serva não tem nada em casa, senão uma almotolia de azeite. Disse ele:",
+     "voz": "A tua serva não tem nada em casa, senão uma almotolia de azeite. Disse ele:"
+    },
+    {
+     "tela": "Vai, pede emprestados a todas as tuas vizinhas ao redor vasos despejados; não peças poucos.",
+     "voz": "Vai, pede emprestados a todas as tuas vizinhas ao redor vasos despejados; não peças poucos."
+    },
+    {
+     "tela": "Entrarás, e fecharás a porta sobre ti e sobre teus filhos,",
+     "voz": "Entrarás, e fecharás a porta sobre ti e sobre teus filhos,"
+    },
+    {
+     "tela": "e deitarás azeite em todos esses vasos;",
+     "voz": "e deitarás azeite em todos esses vasos;"
+    },
+    {
+     "tela": "porás à parte o que estiver cheio.",
+     "voz": "porás à parte o que estiver cheio."
+    },
+    {
+     "tela": "Partiu dele e fechou a porta sobre si e sobre seus filhos;",
+     "voz": "Partiu dele e fechou a porta sobre si e sobre seus filhos;"
+    },
+    {
+     "tela": "eles chegavam-lhe os vasos, e ela os enchia.",
+     "voz": "eles chegavam-lhe os vasos, e ela os enchia."
+    },
+    {
+     "tela": "Cheios que foram os vasos, disse ela a um de seus filhos:",
+     "voz": "Cheios que foram os vasos, disse ela a um de seus filhos:"
+    },
+    {
+     "tela": "Chega-me cá ainda um vaso. Ele lhe respondeu: Não há mais vaso nenhum. O azeite parou.",
+     "voz": "Chega-me cá ainda um vaso. Ele lhe respondeu: Não há mais vaso nenhum. O azeite parou."
+    },
+    {
+     "tela": "Então, veio ela e o fez saber ao homem de Deus. Ele disse:",
+     "voz": "Então, veio ela e o fez saber ao homem de Deus. Ele disse:"
+    },
+    {
+     "tela": "Vai, vende o azeite e paga a tua dívida, e tu e teus filhos vivei do resto.",
+     "voz": "Vai, vende o azeite e paga a tua dívida, e tu e teus filhos vivei do resto."
+    },
+    {
+     "tela": "Um dia, passou Eliseu por Suném, onde se achava uma mulher de distinção;",
+     "voz": "Um dia, passou Eliseu por Suném, onde se achava uma mulher de distinção;"
+    },
+    {
+     "tela": "e ela o constrangeu a comer.",
+     "voz": "e ela o constrangeu a comer."
+    },
+    {
+     "tela": "Sucedeu que todas as vezes que ele passava por ali lá entrava para comer.",
+     "voz": "Sucedeu que todas as vezes que ele passava por ali lá entrava para comer."
+    },
+    {
+     "tela": "Ela disse a seu marido:",
+     "voz": "Ela disse a seu marido:"
+    },
+    {
+     "tela": "Vejo que é um santo homem de Deus este que passa constantemente por nossa casa.",
+     "voz": "Vejo que é um santo homem de Deus este que passa constantemente por nossa casa."
+    },
+    {
+     "tela": "Façamos-lhe um pequeno quarto sobre o muro;",
+     "voz": "Façamos-lhe um pequeno quarto sobre o muro;"
+    },
+    {
+     "tela": "ponhamos-lhe ali uma cama, e uma mesa, e uma cadeira, e um candeeiro;",
+     "voz": "ponhamos-lhe ali uma cama, e uma mesa, e uma cadeira, e um candeeiro;"
+    },
+    {
+     "tela": "quando ele vier à nossa casa, para ali se retirará.",
+     "voz": "quando ele vier à nossa casa, para ali se retirará."
+    },
+    {
+     "tela": "Sucedeu que, um dia, ele veio ali, retirou-se para o quarto e nele se deitou.",
+     "voz": "Sucedeu que, um dia, ele veio ali, retirou-se para o quarto e nele se deitou."
+    },
+    {
+     "tela": "Disse ao seu servo Geazi: Chama esta sunamita.",
+     "voz": "Disse ao seu servo Geazi: Chama esta sunamita."
+    },
+    {
+     "tela": "Tendo-a ele chamado, ela se apresentou perante ele. Eliseu disse a Geazi: Dize-lhe:",
+     "voz": "Tendo-a ele chamado, ela se apresentou perante ele. Eliseu disse a Geazi: Dize-lhe:"
+    },
+    {
+     "tela": "Eis que nos tens tratado com todo este desvelo, que se há de fazer por ti?",
+     "voz": "Eis que nos tens tratado com todo este desvelo, que se há de fazer por ti?"
+    },
+    {
+     "tela": "Queres que se fale ao rei ou ao general do exército a teu favor? Ela respondeu:",
+     "voz": "Queres que se fale ao rei ou ao general do exército a teu favor? Ela respondeu:"
+    },
+    {
+     "tela": "Eu habito no meio do meu povo. Então, disse ele:",
+     "voz": "Eu habito no meio do meu povo. Então, disse ele:"
+    },
+    {
+     "tela": "Que se há de fazer por ela? Geazi respondeu:",
+     "voz": "Que se há de fazer por ela? Geazi respondeu:"
+    },
+    {
+     "tela": "Ela, de fato, não tem filho, e seu marido é velho. Disse Eliseu: Chama-a.",
+     "voz": "Ela, de fato, não tem filho, e seu marido é velho. Disse Eliseu: Chama-a."
+    },
+    {
+     "tela": "Tendo-a ele chamado, ela se apresentou à porta. Eliseu disse-lhe:",
+     "voz": "Tendo-a ele chamado, ela se apresentou à porta. Eliseu disse-lhe:"
+    },
+    {
+     "tela": "Por este tempo, daqui a um ano, abraçarás um filho. Ela respondeu:",
+     "voz": "Por este tempo, daqui a um ano, abraçarás um filho. Ela respondeu:"
+    },
+    {
+     "tela": "Não, meu senhor, homem de Deus, não mintas à tua serva.",
+     "voz": "Não, meu senhor, homem de Deus, não mintas à tua serva."
+    },
+    {
+     "tela": "A mulher concebeu e deu à luz um filho no tempo determinado, quando fez um ano,",
+     "voz": "A mulher concebeu e deu à luz um filho no tempo determinado, quando fez um ano,"
+    },
+    {
+     "tela": "conforme Eliseu lhe dissera.",
+     "voz": "conforme Eliseu lhe dissera."
+    },
+    {
+     "tela": "Tendo o menino crescido, saiu a ter com seu pai, que estava com os ceifeiros. Disse a seu pai:",
+     "voz": "Tendo o menino crescido, saiu a ter com seu pai, que estava com os ceifeiros. Disse a seu pai:"
+    },
+    {
+     "tela": "Minha cabeça! Minha cabeça! Ele disse ao seu criado: Leva-o a sua mãe.",
+     "voz": "Minha cabeça! Minha cabeça! Ele disse ao seu criado: Leva-o a sua mãe."
+    },
+    {
+     "tela": "Tendo tomado ao menino, levou-o a sua mãe,",
+     "voz": "Tendo tomado ao menino, levou-o a sua mãe,"
+    },
+    {
+     "tela": "em cujos joelhos ficou sentado até o meio-dia, e então morreu.",
+     "voz": "em cujos joelhos ficou sentado até o meio-dia, e então morreu."
+    },
+    {
+     "tela": "Ela subiu e o deitou sobre a cama do homem de Deus, fechou sobre ele a porta e saiu.",
+     "voz": "Ela subiu e o deitou sobre a cama do homem de Deus, fechou sobre ele a porta e saiu."
+    },
+    {
+     "tela": "Então, chamou a seu marido e disse:",
+     "voz": "Então, chamou a seu marido e disse:"
+    },
+    {
+     "tela": "Manda-me um dos servos e uma jumenta, para que eu vá à pressa ter com o homem de Deus, e volte.",
+     "voz": "Manda-me um dos servos e uma jumenta, para que eu vá à pressa ter com o homem de Deus, e volte."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 4, versículos 23 a 44",
+   "frases": [
+    {
+     "tela": "Ele perguntou: Para que queres ir ter com ele hoje?",
+     "voz": "Ele perguntou: Para que queres ir ter com ele hoje?"
+    },
+    {
+     "tela": "Não é lua nova, nem sábado. Ela respondeu: Deixa-me em paz .",
+     "voz": "Não é lua nova, nem sábado. Ela respondeu: Deixa-me em paz ."
+    },
+    {
+     "tela": "Ela fez albardar a jumenta e disse ao seu servo: Guia e apressa-te;",
+     "voz": "Ela fez albardar a jumenta e disse ao seu servo: Guia e apressa-te;"
+    },
+    {
+     "tela": "não me demores no caminho, senão quando eu te ordenar.",
+     "voz": "não me demores no caminho, senão quando eu te ordenar."
+    },
+    {
+     "tela": "Partiu e foi ter com o homem de Deus, ao monte Carmelo.",
+     "voz": "Partiu e foi ter com o homem de Deus, ao monte Carmelo."
+    },
+    {
+     "tela": "Vendo-a de longe o homem de Deus, disse ao seu servo Geazi: Eis aí a sunamita;",
+     "voz": "Vendo-a de longe o homem de Deus, disse ao seu servo Geazi: Eis aí a sunamita;"
+    },
+    {
+     "tela": "corre a encontrar com ela, e pergunta-lhe: Vais bem? Vai bem teu marido? Vai bem o menino?",
+     "voz": "corre a encontrar com ela, e pergunta-lhe: Vais bem? Vai bem teu marido? Vai bem o menino?"
+    },
+    {
+     "tela": "Ela respondeu: Vai bem. Tendo ela vindo ter com o homem de Deus, ao monte, pegou-lhe nos pés.",
+     "voz": "Ela respondeu: Vai bem. Tendo ela vindo ter com o homem de Deus, ao monte, pegou-lhe nos pés."
+    },
+    {
+     "tela": "Chegou-se Geazi para a remover, porém o homem de Deus lhe disse:",
+     "voz": "Chegou-se Geazi para a remover, porém o homem de Deus lhe disse:"
+    },
+    {
+     "tela": "Deixa-a, porque a sua alma está em amargura;",
+     "voz": "Deixa-a, porque a sua alma está em amargura;"
+    },
+    {
+     "tela": "Jeová mo encobriu e não me manifestou. Então, disse ela:",
+     "voz": "Jeová mo encobriu e não me manifestou. Então, disse ela:"
+    },
+    {
+     "tela": "Acaso, pedi-te eu algum filho, meu senhor? Não disse eu: Não me enganes? Eliseu disse a Geazi:",
+     "voz": "Acaso, pedi-te eu algum filho, meu senhor? Não disse eu: Não me enganes? Eliseu disse a Geazi:"
+    },
+    {
+     "tela": "Cinge os teus lombos, toma o meu bordão na mão e parte.",
+     "voz": "Cinge os teus lombos, toma o meu bordão na mão e parte."
+    },
+    {
+     "tela": "Se encontrares alguém, não o saúdes;",
+     "voz": "Se encontrares alguém, não o saúdes;"
+    },
+    {
+     "tela": "se alguém te saudar, não lhe respondas;",
+     "voz": "se alguém te saudar, não lhe respondas;"
+    },
+    {
+     "tela": "põe tu o meu bordão sobre o rosto do menino. A mãe do menino disse:",
+     "voz": "põe tu o meu bordão sobre o rosto do menino. A mãe do menino disse:"
+    },
+    {
+     "tela": "Pela vida de Jeová e pela vida da tua alma, que não te deixarei.",
+     "voz": "Pela vida de Jeová e pela vida da tua alma, que não te deixarei."
+    },
+    {
+     "tela": "Levantou-se ele, pois, e a seguiu.",
+     "voz": "Levantou-se ele, pois, e a seguiu."
+    },
+    {
+     "tela": "Geazi passou adiante deles e pôs o bordão sobre o rosto do menino;",
+     "voz": "Geazi passou adiante deles e pôs o bordão sobre o rosto do menino;"
+    },
+    {
+     "tela": "porém não havia nele nem voz nem sentido.",
+     "voz": "porém não havia nele nem voz nem sentido."
+    },
+    {
+     "tela": "Pelo que voltou a encontrar-se com Eliseu e disse-lhe: Não despertou o menino.",
+     "voz": "Pelo que voltou a encontrar-se com Eliseu e disse-lhe: Não despertou o menino."
+    },
+    {
+     "tela": "Tendo Eliseu chegado à casa, eis que o menino estava morto e posto em cima da sua cama.",
+     "voz": "Tendo Eliseu chegado à casa, eis que o menino estava morto e posto em cima da sua cama."
+    },
+    {
+     "tela": "Entrou, cerrou a porta sobre eles ambos e orou a Jeová.",
+     "voz": "Entrou, cerrou a porta sobre eles ambos e orou a Jeová."
+    },
+    {
+     "tela": "Subiu à cama, deitou-se sobre o menino, e pôs a boca sobre a boca dele,",
+     "voz": "Subiu à cama, deitou-se sobre o menino, e pôs a boca sobre a boca dele,"
+    },
+    {
+     "tela": "os seus olhos sobre os olhos dele, as suas mãos sobre as mãos dele, e encurvou-se sobre ele;",
+     "voz": "os seus olhos sobre os olhos dele, as suas mãos sobre as mãos dele, e encurvou-se sobre ele;"
+    },
+    {
+     "tela": "e cobrou calor a carne do menino.",
+     "voz": "e cobrou calor a carne do menino."
+    },
+    {
+     "tela": "Então, desceu e deu duas voltas pela casa;",
+     "voz": "Então, desceu e deu duas voltas pela casa;"
+    },
+    {
+     "tela": "depois, subiu e encurvou-se sobre ele;",
+     "voz": "depois, subiu e encurvou-se sobre ele;"
+    },
+    {
+     "tela": "o menino espirrou sete vezes e abriu os olhos. Chamou a Geazi e disse: Chama essa sunamita.",
+     "voz": "o menino espirrou sete vezes e abriu os olhos. Chamou a Geazi e disse: Chama essa sunamita."
+    },
+    {
+     "tela": "Ele a chamou. Quando ela se lhe apresentou, disse ele: Toma teu filho.",
+     "voz": "Ele a chamou. Quando ela se lhe apresentou, disse ele: Toma teu filho."
+    },
+    {
+     "tela": "Então, ela entrou, lançou-se aos pés dele e prostrou-se com o rosto em terra;",
+     "voz": "Então, ela entrou, lançou-se aos pés dele e prostrou-se com o rosto em terra;"
+    },
+    {
+     "tela": "tomou a seu filho e saiu.",
+     "voz": "tomou a seu filho e saiu."
+    },
+    {
+     "tela": "Eliseu voltou para Gilgal.",
+     "voz": "Eliseu voltou para Gilgal."
+    },
+    {
+     "tela": "Havia fome na terra, e os filhos dos profetas estavam sentados diante dele. Disse ao seu servo:",
+     "voz": "Havia fome na terra, e os filhos dos profetas estavam sentados diante dele. Disse ao seu servo:"
+    },
+    {
+     "tela": "Põe tu a panela grande ao lume e faze um caldo de ervas para os filhos dos profetas.",
+     "voz": "Põe tu a panela grande ao lume e faze um caldo de ervas para os filhos dos profetas."
+    },
+    {
+     "tela": "Saiu um ao campo para apanhar ervas;",
+     "voz": "Saiu um ao campo para apanhar ervas;"
+    },
+    {
+     "tela": "achou uma como parra silvestre, e colheu dela os frutos até encher a sua capa;",
+     "voz": "achou uma como parra silvestre, e colheu dela os frutos até encher a sua capa;"
+    },
+    {
+     "tela": "voltando, cortou-os em pedaços e pôs na panela de caldo, pois não os conheciam.",
+     "voz": "voltando, cortou-os em pedaços e pôs na panela de caldo, pois não os conheciam."
+    },
+    {
+     "tela": "Depois, deram aos homens para comerem.",
+     "voz": "Depois, deram aos homens para comerem."
+    },
+    {
+     "tela": "Enquanto comiam o caldo, exclamaram e disseram:",
+     "voz": "Enquanto comiam o caldo, exclamaram e disseram:"
+    },
+    {
+     "tela": "Homem de Deus, há morte na panela. E não puderam comer. Ele, porém, disse: Trazei farinha.",
+     "voz": "Homem de Deus, há morte na panela. E não puderam comer. Ele, porém, disse: Trazei farinha."
+    },
+    {
+     "tela": "Ele a deitou na panela e disse:",
+     "voz": "Ele a deitou na panela e disse:"
+    },
+    {
+     "tela": "Tira para o povo, a fim de que coma.",
+     "voz": "Tira para o povo, a fim de que coma."
+    },
+    {
+     "tela": "Não havia mal nenhum na panela.",
+     "voz": "Não havia mal nenhum na panela."
+    },
+    {
+     "tela": "Um homem veio de Baal-Salisa e trouxe ao homem de Deus uns pães das primícias,",
+     "voz": "Um homem veio de Baal-Salisa e trouxe ao homem de Deus uns pães das primícias,"
+    },
+    {
+     "tela": "vinte pães de cevada, e trigo novo no seu alforje. Eliseu disse:",
+     "voz": "vinte pães de cevada, e trigo novo no seu alforje. Eliseu disse:"
+    },
+    {
+     "tela": "Dá ao povo, para que coma. Disse-lhe o seu servo: Que dizes?",
+     "voz": "Dá ao povo, para que coma. Disse-lhe o seu servo: Que dizes?"
+    },
+    {
+     "tela": "Hei de eu pôr isso diante de cem homens? Porém ele tornou:",
+     "voz": "Hei de eu pôr isso diante de cem homens? Porém ele tornou:"
+    },
+    {
+     "tela": "Dá ao povo, para que coma; porque assim diz Jeová: Comerão, e sobejará. Então, lhos pôs diante;",
+     "voz": "Dá ao povo, para que coma; porque assim diz Jeová: Comerão, e sobejará. Então, lhos pôs diante;"
+    },
+    {
+     "tela": "comeram, e ainda sobrou, conforme a palavra de Jeová.",
+     "voz": "comeram, e ainda sobrou, conforme a palavra de Jeová."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 5, versículos 1 a 14",
+   "frases": [
+    {
+     "tela": "Naamã, general do exército do rei da Síria,",
+     "voz": "Naamã, general do exército do rei da Síria,"
+    },
+    {
+     "tela": "era um grande homem diante do seu senhor e mui acatado,",
+     "voz": "era um grande homem diante do seu senhor e mui acatado,"
+    },
+    {
+     "tela": "porque por ele Jeová tinha dado vitória à Síria;",
+     "voz": "porque por ele Jeová tinha dado vitória à Síria;"
+    },
+    {
+     "tela": "era também ilustre em valor, porém leproso.",
+     "voz": "era também ilustre em valor, porém leproso."
+    },
+    {
+     "tela": "Os siros tinham feito uma arrancada e da terra de Israel tinham levado cativa uma",
+     "voz": "Os siros tinham feito uma arrancada e da terra de Israel tinham levado cativa uma"
+    },
+    {
+     "tela": "rapariga pequena, que estava ao serviço da mulher de Naamã. Ela disse à sua senhora:",
+     "voz": "rapariga pequena, que estava ao serviço da mulher de Naamã. Ela disse à sua senhora:"
+    },
+    {
+     "tela": "Oxalá que o meu senhor estivesse diante do profeta que está em Samaria!",
+     "voz": "Oxalá que o meu senhor estivesse diante do profeta que está em Samaria!"
+    },
+    {
+     "tela": "Pois este o curaria da lepra de que padece.",
+     "voz": "Pois este o curaria da lepra de que padece."
+    },
+    {
+     "tela": "Então, entrou Naamã e notificou ao seu senhor, dizendo:",
+     "voz": "Então, entrou Naamã e notificou ao seu senhor, dizendo:"
+    },
+    {
+     "tela": "Assim e assim disse a rapariga que é da terra de Israel.",
+     "voz": "Assim e assim disse a rapariga que é da terra de Israel."
+    },
+    {
+     "tela": "Respondeu o rei da Síria:",
+     "voz": "Respondeu o rei da Síria:"
+    },
+    {
+     "tela": "Vai, anda, e enviarei uma carta ao rei de Israel.",
+     "voz": "Vai, anda, e enviarei uma carta ao rei de Israel."
+    },
+    {
+     "tela": "Partiu Naamã e levou consigo dez talentos de prata, e seis mil siclos de ouro,",
+     "voz": "Partiu Naamã e levou consigo dez talentos de prata, e seis mil siclos de ouro,"
+    },
+    {
+     "tela": "e dez mudas de vestidos. Levou a carta ao rei de Israel, a qual dizia:",
+     "voz": "e dez mudas de vestidos. Levou a carta ao rei de Israel, a qual dizia:"
+    },
+    {
+     "tela": "Agora, quando chegar esta carta às tuas mãos, saberás que te enviei o meu servo Naamã,",
+     "voz": "Agora, quando chegar esta carta às tuas mãos, saberás que te enviei o meu servo Naamã,"
+    },
+    {
+     "tela": "para que o cures da sua lepra.",
+     "voz": "para que o cures da sua lepra."
+    },
+    {
+     "tela": "Tendo o rei de Israel lido a carta, rasgou os seus vestidos e disse:",
+     "voz": "Tendo o rei de Israel lido a carta, rasgou os seus vestidos e disse:"
+    },
+    {
+     "tela": "Acaso, sou eu Deus, com poder de tirar e dar vida, para que este me envie um homem,",
+     "voz": "Acaso, sou eu Deus, com poder de tirar e dar vida, para que este me envie um homem,"
+    },
+    {
+     "tela": "a fim de eu o curar da sua lepra?",
+     "voz": "a fim de eu o curar da sua lepra?"
+    },
+    {
+     "tela": "Mas adverti e vede como anda buscando ocasião para romper comigo.",
+     "voz": "Mas adverti e vede como anda buscando ocasião para romper comigo."
+    },
+    {
+     "tela": "Quando Eliseu, homem de Deus, ouviu que o rei de Israel rasgara os seus vestidos,",
+     "voz": "Quando Eliseu, homem de Deus, ouviu que o rei de Israel rasgara os seus vestidos,"
+    },
+    {
+     "tela": "mandou dizer ao rei: Por que rasgaste os teus vestidos?",
+     "voz": "mandou dizer ao rei: Por que rasgaste os teus vestidos?"
+    },
+    {
+     "tela": "Que venha ele ter comigo e saberá que há um profeta em Israel.",
+     "voz": "Que venha ele ter comigo e saberá que há um profeta em Israel."
+    },
+    {
+     "tela": "Veio Naamã com os seus cavalos e com os seus carros e parou à porta da casa de Eliseu.",
+     "voz": "Veio Naamã com os seus cavalos e com os seus carros e parou à porta da casa de Eliseu."
+    },
+    {
+     "tela": "Eliseu enviou-lhe um mensageiro que lhe dissesse:",
+     "voz": "Eliseu enviou-lhe um mensageiro que lhe dissesse:"
+    },
+    {
+     "tela": "Vai, e lava-te sete vezes no Jordão, e a tua carne tornará a ti, e ficarás limpo.",
+     "voz": "Vai, e lava-te sete vezes no Jordão, e a tua carne tornará a ti, e ficarás limpo."
+    },
+    {
+     "tela": "Mas Naamã indignou-se e, retirando-se, disse: Eis que pensava eu:",
+     "voz": "Mas Naamã indignou-se e, retirando-se, disse: Eis que pensava eu:"
+    },
+    {
+     "tela": "ele, com certeza, sairá a ter comigo, pôr-se-á em pé, invocará o nome de Jeová,",
+     "voz": "ele, com certeza, sairá a ter comigo, pôr-se-á em pé, invocará o nome de Jeová,"
+    },
+    {
+     "tela": "seu Deus, passará a mão sobre o lugar da lepra e restaurará o leproso.",
+     "voz": "seu Deus, passará a mão sobre o lugar da lepra e restaurará o leproso."
+    },
+    {
+     "tela": "Não são, porventura, Abana e Farpar, rios de Damasco, melhores do que todas as águas de Israel?",
+     "voz": "Não são, porventura, Abana e Farpar, rios de Damasco, melhores do que todas as águas de Israel?"
+    },
+    {
+     "tela": "Não me poderia eu lavar neles e ficar limpo?",
+     "voz": "Não me poderia eu lavar neles e ficar limpo?"
+    },
+    {
+     "tela": "Assim, voltou e se foi enfurecido.",
+     "voz": "Assim, voltou e se foi enfurecido."
+    },
+    {
+     "tela": "Então, chegaram os seus servos e lhe disseram:",
+     "voz": "Então, chegaram os seus servos e lhe disseram:"
+    },
+    {
+     "tela": "Meu pai, se o profeta te houvesse ordenado uma coisa muito difícil, porventura,",
+     "voz": "Meu pai, se o profeta te houvesse ordenado uma coisa muito difícil, porventura,"
+    },
+    {
+     "tela": "não haverias feito? Quanto mais, pois, quando ele te diz: Lava-te e fica limpo?",
+     "voz": "não haverias feito? Quanto mais, pois, quando ele te diz: Lava-te e fica limpo?"
+    },
+    {
+     "tela": "Desceu ele e mergulhou-se sete vezes no Jordão, conforme a palavra do homem de Deus;",
+     "voz": "Desceu ele e mergulhou-se sete vezes no Jordão, conforme a palavra do homem de Deus;"
+    },
+    {
+     "tela": "a sua carne tornou-se como a carne dum menino pequenino, e ficou limpo.",
+     "voz": "a sua carne tornou-se como a carne dum menino pequenino, e ficou limpo."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 5, versículos 15 a 27",
+   "frases": [
+    {
+     "tela": "Voltou ao homem de Deus, ele e toda a sua comitiva, e veio,",
+     "voz": "Voltou ao homem de Deus, ele e toda a sua comitiva, e veio,"
+    },
+    {
+     "tela": "e se apresentou diante de Eliseu, e disse:",
+     "voz": "e se apresentou diante de Eliseu, e disse:"
+    },
+    {
+     "tela": "Eis, agora, sei que em toda a terra não há Deus senão em Israel;",
+     "voz": "Eis, agora, sei que em toda a terra não há Deus senão em Israel;"
+    },
+    {
+     "tela": "agora, recebe do teu servo um presente. Mas ele respondeu:",
+     "voz": "agora, recebe do teu servo um presente. Mas ele respondeu:"
+    },
+    {
+     "tela": "Pela vida de Jeová, em cuja presença estou, não o receberei.",
+     "voz": "Pela vida de Jeová, em cuja presença estou, não o receberei."
+    },
+    {
+     "tela": "Instou com ele para que o tomasse, mas ele recusou. Disse Naamã:",
+     "voz": "Instou com ele para que o tomasse, mas ele recusou. Disse Naamã:"
+    },
+    {
+     "tela": "Se não, rogo-te que se me dê da terra do país quanta baste para carregar duas mulas;",
+     "voz": "Se não, rogo-te que se me dê da terra do país quanta baste para carregar duas mulas;"
+    },
+    {
+     "tela": "pois daqui avante o teu servo não oferecerá holocausto nem sacrifício a outros deuses,",
+     "voz": "pois daqui avante o teu servo não oferecerá holocausto nem sacrifício a outros deuses,"
+    },
+    {
+     "tela": "senão a Jeová. Nisto perdoe Jeová ao teu servo:",
+     "voz": "senão a Jeová. Nisto perdoe Jeová ao teu servo:"
+    },
+    {
+     "tela": "quando meu amo entrar na casa de Rimom para ali adorar e se encostar na minha mão,",
+     "voz": "quando meu amo entrar na casa de Rimom para ali adorar e se encostar na minha mão,"
+    },
+    {
+     "tela": "e eu me prostrar na casa de Rimom, perdoe Jeová ao teu servo, quando ali me prostrar.",
+     "voz": "e eu me prostrar na casa de Rimom, perdoe Jeová ao teu servo, quando ali me prostrar."
+    },
+    {
+     "tela": "Eliseu disse-lhe: Vai-te em paz.",
+     "voz": "Eliseu disse-lhe: Vai-te em paz."
+    },
+    {
+     "tela": "Retirou-se dele uma pequena distância.",
+     "voz": "Retirou-se dele uma pequena distância."
+    },
+    {
+     "tela": "Mas Geazi, criado do homem de Deus, disse:",
+     "voz": "Mas Geazi, criado do homem de Deus, disse:"
+    },
+    {
+     "tela": "Eis que o meu amo poupou a este Naamã, siro, não recebendo das mãos dele o que trouxe;",
+     "voz": "Eis que o meu amo poupou a este Naamã, siro, não recebendo das mãos dele o que trouxe;"
+    },
+    {
+     "tela": "pela vida de Jeová, correrei atrás dele e receberei dele alguma coisa.",
+     "voz": "pela vida de Jeová, correrei atrás dele e receberei dele alguma coisa."
+    },
+    {
+     "tela": "Então, foi Geazi em alcance de Naamã.",
+     "voz": "Então, foi Geazi em alcance de Naamã."
+    },
+    {
+     "tela": "Quando Naamã viu alguém correndo atrás dele, saltou do carro a recebê-lo e perguntou:",
+     "voz": "Quando Naamã viu alguém correndo atrás dele, saltou do carro a recebê-lo e perguntou:"
+    },
+    {
+     "tela": "Vai tudo bem? Respondeu ele: Tudo vai bem.",
+     "voz": "Vai tudo bem? Respondeu ele: Tudo vai bem."
+    },
+    {
+     "tela": "Meu amo enviou-me a dizer:",
+     "voz": "Meu amo enviou-me a dizer:"
+    },
+    {
+     "tela": "Eis que agora mesmo são chegados a mim da região montanhosa de Efraim dois moços dos",
+     "voz": "Eis que agora mesmo são chegados a mim da região montanhosa de Efraim dois moços dos"
+    },
+    {
+     "tela": "filhos dos profetas; dá-lhes um talento de prata e duas mudas de vestidos. Disse Naamã:",
+     "voz": "filhos dos profetas; dá-lhes um talento de prata e duas mudas de vestidos. Disse Naamã:"
+    },
+    {
+     "tela": "Sê servido de tomar dois talentos.",
+     "voz": "Sê servido de tomar dois talentos."
+    },
+    {
+     "tela": "Instou com ele, e atou dois talentos de prata juntamente com duas mudas de vestidos em",
+     "voz": "Instou com ele, e atou dois talentos de prata juntamente com duas mudas de vestidos em"
+    },
+    {
+     "tela": "dois sacos, e pô-los sobre dois dos seus servos, que os levaram diante de Geazi.",
+     "voz": "dois sacos, e pô-los sobre dois dos seus servos, que os levaram diante de Geazi."
+    },
+    {
+     "tela": "Tendo ele chegado ao outeiro, tomou-os das mãos deles e depositou-os na casa;",
+     "voz": "Tendo ele chegado ao outeiro, tomou-os das mãos deles e depositou-os na casa;"
+    },
+    {
+     "tela": "e despediu os homens, que se foram.",
+     "voz": "e despediu os homens, que se foram."
+    },
+    {
+     "tela": "Ele, porém, entrou e pôs-se diante do seu amo. Perguntou-lhe Eliseu: Donde vens, Geazi?",
+     "voz": "Ele, porém, entrou e pôs-se diante do seu amo. Perguntou-lhe Eliseu: Donde vens, Geazi?"
+    },
+    {
+     "tela": "Respondeu ele: Teu servo não foi a parte alguma. Replicou-lhe Eliseu:",
+     "voz": "Respondeu ele: Teu servo não foi a parte alguma. Replicou-lhe Eliseu:"
+    },
+    {
+     "tela": "Porventura, não foi contigo o meu coração, quando o homem voltou do seu carro ao teu encontro?",
+     "voz": "Porventura, não foi contigo o meu coração, quando o homem voltou do seu carro ao teu encontro?"
+    },
+    {
+     "tela": "Era a ocasião para receberes dinheiro e para receberes vestidos, e olivais, e vinhas,",
+     "voz": "Era a ocasião para receberes dinheiro e para receberes vestidos, e olivais, e vinhas,"
+    },
+    {
+     "tela": "e ovelhas, e bois, e servos, e servas?",
+     "voz": "e ovelhas, e bois, e servos, e servas?"
+    },
+    {
+     "tela": "Portanto, a lepra de Naamã se pegará a ti e à tua semente para sempre.",
+     "voz": "Portanto, a lepra de Naamã se pegará a ti e à tua semente para sempre."
+    },
+    {
+     "tela": "Geazi saiu da presença de Eliseu branco de lepra como a neve.",
+     "voz": "Geazi saiu da presença de Eliseu branco de lepra como a neve."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Uma viúva procurou Eliseu desesperada.",
+     "voz": "Uma viúva procurou Eliseu desesperada."
+    },
+    {
+     "tela": "O marido tinha morrido, e o credor queria levar os seus dois filhos como escravos.",
+     "voz": "O marido tinha morrido, e o credor queria levar os seus dois filhos como escravos."
+    },
+    {
+     "tela": "Eliseu perguntou: o que você tem em casa? Ela respondeu: só uma botija de azeite.",
+     "voz": "Eliseu perguntou: o que você tem em casa? Ela respondeu: só uma botija de azeite."
+    },
+    {
+     "tela": "Eliseu mandou pedir muitas vasilhas vazias emprestadas aos vizinhos,",
+     "voz": "Eliseu mandou pedir muitas vasilhas vazias emprestadas aos vizinhos,"
+    },
+    {
+     "tela": "fechar a porta e encher todas com aquele azeite.",
+     "voz": "fechar a porta e encher todas com aquele azeite."
+    },
+    {
+     "tela": "O azeite foi correndo até a última vasilha.",
+     "voz": "O azeite foi correndo até a última vasilha."
+    },
+    {
+     "tela": "Ela vendeu o azeite, pagou a dívida e viveu do resto.",
+     "voz": "Ela vendeu o azeite, pagou a dívida e viveu do resto."
+    },
+    {
+     "tela": "Em Suném, uma mulher rica e generosa preparou um quartinho para Eliseu descansar quando",
+     "voz": "Em Suném, uma mulher rica e generosa preparou um quartinho para Eliseu descansar quando"
+    },
+    {
+     "tela": "passasse por ali. Sem que ela pedisse nada, Deus lhe deu um filho.",
+     "voz": "passasse por ali. Sem que ela pedisse nada, Deus lhe deu um filho."
+    },
+    {
+     "tela": "Anos depois, o menino morreu.",
+     "voz": "Anos depois, o menino morreu."
+    },
+    {
+     "tela": "Ela foi buscar o profeta dizendo apenas: tudo vai bem.",
+     "voz": "Ela foi buscar o profeta dizendo apenas: tudo vai bem."
+    },
+    {
+     "tela": "Eliseu orou, e o menino voltou a viver.",
+     "voz": "Eliseu orou, e o menino voltou a viver."
+    },
+    {
+     "tela": "Depois, a Bíblia conta a história de Naamã, comandante do exército da Síria.",
+     "voz": "Depois, a Bíblia conta a história de Naamã, comandante do exército da Síria."
+    },
+    {
+     "tela": "Era um homem valente e respeitado, mas tinha lepra.",
+     "voz": "Era um homem valente e respeitado, mas tinha lepra."
+    },
+    {
+     "tela": "Na sua casa trabalhava uma menina israelita, levada cativa. Ela disse:",
+     "voz": "Na sua casa trabalhava uma menina israelita, levada cativa. Ela disse:"
+    },
+    {
+     "tela": "se o meu senhor fosse ao profeta de Israel, ele o curaria.",
+     "voz": "se o meu senhor fosse ao profeta de Israel, ele o curaria."
+    },
+    {
+     "tela": "Naamã foi até a casa de Eliseu com cavalos e presentes.",
+     "voz": "Naamã foi até a casa de Eliseu com cavalos e presentes."
+    },
+    {
+     "tela": "Eliseu nem saiu para recebê-lo. Só mandou dizer:",
+     "voz": "Eliseu nem saiu para recebê-lo. Só mandou dizer:"
+    },
+    {
+     "tela": "vá e mergulhe sete vezes no rio Jordão.",
+     "voz": "vá e mergulhe sete vezes no rio Jordão."
+    },
+    {
+     "tela": "Naamã ficou furioso, mas os seus servos o convenceram a obedecer.",
+     "voz": "Naamã ficou furioso, mas os seus servos o convenceram a obedecer."
+    },
+    {
+     "tela": "Ele mergulhou sete vezes, e a sua pele ficou como a de uma criança.",
+     "voz": "Ele mergulhou sete vezes, e a sua pele ficou como a de uma criança."
+    },
+    {
+     "tela": "Naamã voltou agradecido e disse:",
+     "voz": "Naamã voltou agradecido e disse:"
+    },
+    {
+     "tela": "agora sei que não há Deus em toda a terra, senão em Israel.",
+     "voz": "agora sei que não há Deus em toda a terra, senão em Israel."
+    },
+    {
+     "tela": "Eliseu não aceitou nenhum presente.",
+     "voz": "Eliseu não aceitou nenhum presente."
+    },
+    {
+     "tela": "Mas o seu servo Geazi correu atrás de Naamã, mentiu e pegou prata e roupas.",
+     "voz": "Mas o seu servo Geazi correu atrás de Naamã, mentiu e pegou prata e roupas."
+    },
+    {
+     "tela": "Por causa da sua cobiça, a lepra de Naamã passou para ele.",
+     "voz": "Por causa da sua cobiça, a lepra de Naamã passou para ele."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus começa o milagre com o pouco que temos.",
+     "voz": "Aprendemos que Deus começa o milagre com o pouco que temos."
+    },
+    {
+     "tela": "A viúva tinha só uma botija de azeite, e Deus encheu todas as vasilhas.",
+     "voz": "A viúva tinha só uma botija de azeite, e Deus encheu todas as vasilhas."
+    },
+    {
+     "tela": "Aprendemos com a mulher sunamita a ser hospitaleiros sem esperar nada em troca,",
+     "voz": "Aprendemos com a mulher sunamita a ser hospitaleiros sem esperar nada em troca,"
+    },
+    {
+     "tela": "e a confiar em Deus mesmo na dor.",
+     "voz": "e a confiar em Deus mesmo na dor."
+    },
+    {
+     "tela": "Aprendemos com a menina cativa que o testemunho não precisa de lugar importante.",
+     "voz": "Aprendemos com a menina cativa que o testemunho não precisa de lugar importante."
+    },
+    {
+     "tela": "Ela era pequena e estava longe de casa, mas falou de Deus, e um general foi curado.",
+     "voz": "Ela era pequena e estava longe de casa, mas falou de Deus, e um general foi curado."
+    },
+    {
+     "tela": "Aprendemos com Naamã que a bênção vem pela humildade e pela obediência simples.",
+     "voz": "Aprendemos com Naamã que a bênção vem pela humildade e pela obediência simples."
+    },
+    {
+     "tela": "E aprendemos com Geazi que o amor ao dinheiro é um perigo terrível.",
+     "voz": "E aprendemos com Geazi que o amor ao dinheiro é um perigo terrível."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Jesus perguntou aos discípulos: quantos pães vocês têm?",
+     "voz": "Jesus perguntou aos discípulos: quantos pães vocês têm?"
+    },
+    {
+     "tela": "E com cinco pães e dois peixes alimentou uma multidão, como Deus multiplicou o azeite da viúva.",
+     "voz": "E com cinco pães e dois peixes alimentou uma multidão, como Deus multiplicou o azeite da viúva."
+    },
+    {
+     "tela": "Jesus também ressuscitou o filho de uma mãe e devolveu a filha de Jairo à família.",
+     "voz": "Jesus também ressuscitou o filho de uma mãe e devolveu a filha de Jairo à família."
+    },
+    {
+     "tela": "Na sinagoga de Nazaré, Jesus lembrou de Naamã para mostrar que a graça de Deus alcança",
+     "voz": "Na sinagoga de Nazaré, Jesus lembrou de Naamã para mostrar que a graça de Deus alcança"
+    },
+    {
+     "tela": "todos os povos. A lepra de Naamã é como o pecado:",
+     "voz": "todos os povos. A lepra de Naamã é como o pecado:"
+    },
+    {
+     "tela": "nenhum dinheiro e nenhuma posição podem curá-la.",
+     "voz": "nenhum dinheiro e nenhuma posição podem curá-la."
+    },
+    {
+     "tela": "Só a graça de Deus, recebida de graça, nos limpa.",
+     "voz": "Só a graça de Deus, recebida de graça, nos limpa."
+    },
+    {
+     "tela": "E é isso que Jesus faz por nós:",
+     "voz": "E é isso que Jesus faz por nós:"
+    },
+    {
+     "tela": "o seu sangue nos purifica de todo pecado.",
+     "voz": "o seu sangue nos purifica de todo pecado."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Entregue a Deus o pouco que você tem:",
+     "voz": "Entregue a Deus o pouco que você tem:"
+    },
+    {
+     "tela": "o seu tempo, as suas forças, uma palavra de ânimo, uma oração.",
+     "voz": "o seu tempo, as suas forças, uma palavra de ânimo, uma oração."
+    },
+    {
+     "tela": "Nas mãos de Deus, o pouco se torna muito.",
+     "voz": "Nas mãos de Deus, o pouco se torna muito."
+    },
+    {
+     "tela": "Abra a sua casa e o seu coração para servir alguém nesta semana.",
+     "voz": "Abra a sua casa e o seu coração para servir alguém nesta semana."
+    },
+    {
+     "tela": "Não tenha vergonha de falar de Jesus onde você está;",
+     "voz": "Não tenha vergonha de falar de Jesus onde você está;"
+    },
+    {
+     "tela": "pode ser que alguém da sua família ou da vizinhança esteja esperando ouvir.",
+     "voz": "pode ser que alguém da sua família ou da vizinhança esteja esperando ouvir."
+    },
+    {
+     "tela": "E receba a graça de Deus com humildade:",
+     "voz": "E receba a graça de Deus com humildade:"
+    },
+    {
+     "tela": "ela não se compra, se recebe com gratidão.",
+     "voz": "ela não se compra, se recebe com gratidão."
+    }
+   ]
+  }
+ ]
+}

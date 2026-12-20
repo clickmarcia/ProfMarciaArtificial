@@ -1,0 +1,1166 @@
+{
+ "numero": 3,
+ "titulo": "Salomão edifica o templo e um palácio",
+ "referencia": "1 Reis 5 a 7",
+ "autor": "Halley Jhason",
+ "resumo": "Com os melhores materiais e muito cuidado, Salomão construiu o templo, a casa onde Deus habitaria no meio do seu povo.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: a construção do templo de Salomão em Jerusalém: trabalhadores erguendo grandes pedras já cortadas e vigas de cedro, colunas de bronze ao lado da entrada, o jovem rei Salomão observando com um rolo de planta nas mãos; céu claro e colinas ao fundo. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 5, versículos 1 a 18",
+   "frases": [
+    {
+     "tela": "Enviou também Hirão, rei de Tiro, os seus servos a Salomão,",
+     "voz": "Enviou também Hirão, rei de Tiro, os seus servos a Salomão,"
+    },
+    {
+     "tela": "porque ouvira que ele tinha sido ungido rei em lugar de seu pai.",
+     "voz": "porque ouvira que ele tinha sido ungido rei em lugar de seu pai."
+    },
+    {
+     "tela": "Pois Hirão fora sempre muito amigo de Davi.",
+     "voz": "Pois Hirão fora sempre muito amigo de Davi."
+    },
+    {
+     "tela": "Salomão mandou dizer a Hirão:",
+     "voz": "Salomão mandou dizer a Hirão:"
+    },
+    {
+     "tela": "Tu sabes que Davi, meu pai, não pôde edificar uma casa ao nome de Jeová, seu Deus,",
+     "voz": "Tu sabes que Davi, meu pai, não pôde edificar uma casa ao nome de Jeová, seu Deus,"
+    },
+    {
+     "tela": "por causa das guerras que lhe sobrevieram de todas as partes,",
+     "voz": "por causa das guerras que lhe sobrevieram de todas as partes,"
+    },
+    {
+     "tela": "até que Jeová lhe pôs debaixo dos pés os seus inimigos.",
+     "voz": "até que Jeová lhe pôs debaixo dos pés os seus inimigos."
+    },
+    {
+     "tela": "Porém, agora, Jeová, meu Deus, me concedeu descanso de todos os lados;",
+     "voz": "Porém, agora, Jeová, meu Deus, me concedeu descanso de todos os lados;"
+    },
+    {
+     "tela": "nem há adversário, nem mau encontro.",
+     "voz": "nem há adversário, nem mau encontro."
+    },
+    {
+     "tela": "Eis que estou com a intenção de edificar uma casa ao nome de Jeová, meu Deus,",
+     "voz": "Eis que estou com a intenção de edificar uma casa ao nome de Jeová, meu Deus,"
+    },
+    {
+     "tela": "conforme disse ele a meu pai Davi:",
+     "voz": "conforme disse ele a meu pai Davi:"
+    },
+    {
+     "tela": "Teu filho, que porei em teu lugar sobre o teu trono, ele há de edificar a casa ao meu nome.",
+     "voz": "Teu filho, que porei em teu lugar sobre o teu trono, ele há de edificar a casa ao meu nome."
+    },
+    {
+     "tela": "Dá ordem, agora, que do Líbano me cortem cedros;",
+     "voz": "Dá ordem, agora, que do Líbano me cortem cedros;"
+    },
+    {
+     "tela": "os meus servos estarão com os teus;",
+     "voz": "os meus servos estarão com os teus;"
+    },
+    {
+     "tela": "e eu pagarei o salário dos teus servos, respeitando em tudo o que determinares.",
+     "voz": "e eu pagarei o salário dos teus servos, respeitando em tudo o que determinares."
+    },
+    {
+     "tela": "Pois tu sabes que entre nós não há quem saiba cortar madeira como os sidônios.",
+     "voz": "Pois tu sabes que entre nós não há quem saiba cortar madeira como os sidônios."
+    },
+    {
+     "tela": "Ao ouvir Hirão as palavras de Salomão, alegrou-se muito e disse:",
+     "voz": "Ao ouvir Hirão as palavras de Salomão, alegrou-se muito e disse:"
+    },
+    {
+     "tela": "Bendito seja hoje Jeová, que deu a Davi um filho sábio sobre este grande povo!",
+     "voz": "Bendito seja hoje Jeová, que deu a Davi um filho sábio sobre este grande povo!"
+    },
+    {
+     "tela": "Hirão mandou dizer a Salomão:",
+     "voz": "Hirão mandou dizer a Salomão:"
+    },
+    {
+     "tela": "Eu ouvi o que me mandaste dizer;",
+     "voz": "Eu ouvi o que me mandaste dizer;"
+    },
+    {
+     "tela": "farei tudo o que desejas acerca das madeiras de cedro e de cipreste.",
+     "voz": "farei tudo o que desejas acerca das madeiras de cedro e de cipreste."
+    },
+    {
+     "tela": "Os meus servos as levarão do Líbano até o mar;",
+     "voz": "Os meus servos as levarão do Líbano até o mar;"
+    },
+    {
+     "tela": "eu delas farei jangadas para irem por mar até o lugar que me designares e ali as",
+     "voz": "eu delas farei jangadas para irem por mar até o lugar que me designares e ali as"
+    },
+    {
+     "tela": "desmembrarei, e as receberás.",
+     "voz": "desmembrarei, e as receberás."
+    },
+    {
+     "tela": "Tu, da tua parte, cumprirás o meu desejo, dando sustento para minha casa.",
+     "voz": "Tu, da tua parte, cumprirás o meu desejo, dando sustento para minha casa."
+    },
+    {
+     "tela": "Dava Hirão a Salomão madeiras de cedro e de cipreste, conforme todo o seu desejo.",
+     "voz": "Dava Hirão a Salomão madeiras de cedro e de cipreste, conforme todo o seu desejo."
+    },
+    {
+     "tela": "Salomão dava a Hirão para sustento da sua casa vinte mil coros de trigo e vinte coros de",
+     "voz": "Salomão dava a Hirão para sustento da sua casa vinte mil coros de trigo e vinte coros de"
+    },
+    {
+     "tela": "azeite batido; e isso fazia anualmente.",
+     "voz": "azeite batido; e isso fazia anualmente."
+    },
+    {
+     "tela": "Deu Jeová a Salomão sabedoria, como lhe havia prometido.",
+     "voz": "Deu Jeová a Salomão sabedoria, como lhe havia prometido."
+    },
+    {
+     "tela": "Havia paz entre Salomão e Hirão;",
+     "voz": "Havia paz entre Salomão e Hirão;"
+    },
+    {
+     "tela": "e fizeram ambos entre si aliança.",
+     "voz": "e fizeram ambos entre si aliança."
+    },
+    {
+     "tela": "O rei Salomão fez, dentre todo o Israel, uma leva de trabalhadores,",
+     "voz": "O rei Salomão fez, dentre todo o Israel, uma leva de trabalhadores,"
+    },
+    {
+     "tela": "a qual se compunha de trinta mil homens.",
+     "voz": "a qual se compunha de trinta mil homens."
+    },
+    {
+     "tela": "Enviava por seu turno ao Líbano mensalmente cada dez mil:",
+     "voz": "Enviava por seu turno ao Líbano mensalmente cada dez mil:"
+    },
+    {
+     "tela": "um mês estavam no Líbano, e dois meses, em casa;",
+     "voz": "um mês estavam no Líbano, e dois meses, em casa;"
+    },
+    {
+     "tela": "e Adonirão dirigia a leva.",
+     "voz": "e Adonirão dirigia a leva."
+    },
+    {
+     "tela": "Salomão tinha setenta mil que levavam as cargas e oitenta mil que talhavam pedras nas",
+     "voz": "Salomão tinha setenta mil que levavam as cargas e oitenta mil que talhavam pedras nas"
+    },
+    {
+     "tela": "montanhas, afora os principais oficiais que dirigiam a obra,",
+     "voz": "montanhas, afora os principais oficiais que dirigiam a obra,"
+    },
+    {
+     "tela": "em número de três mil e trezentos, como superintendentes dos trabalhadores.",
+     "voz": "em número de três mil e trezentos, como superintendentes dos trabalhadores."
+    },
+    {
+     "tela": "Pela ordem do rei, cortaram-se pedras grandes, pedras de grande preço,",
+     "voz": "Pela ordem do rei, cortaram-se pedras grandes, pedras de grande preço,"
+    },
+    {
+     "tela": "para que os fundamentos da casa fossem de pedras lavradas.",
+     "voz": "para que os fundamentos da casa fossem de pedras lavradas."
+    },
+    {
+     "tela": "Lavraram-nas os edificadores de Salomão, e os de Hirão,",
+     "voz": "Lavraram-nas os edificadores de Salomão, e os de Hirão,"
+    },
+    {
+     "tela": "e os gebalitas e prepararam as madeiras e as pedras para se edificar a casa.",
+     "voz": "e os gebalitas e prepararam as madeiras e as pedras para se edificar a casa."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 6, versículos 1 a 19",
+   "frases": [
+    {
+     "tela": "No ano quatrocentos e oitenta, depois que saíram da terra do Egito os filhos de Israel,",
+     "voz": "No ano quatrocentos e oitenta, depois que saíram da terra do Egito os filhos de Israel,"
+    },
+    {
+     "tela": "no quarto ano do reinado de Salomão sobre Israel, no mês de zive, que é o segundo mês,",
+     "voz": "no quarto ano do reinado de Salomão sobre Israel, no mês de zive, que é o segundo mês,"
+    },
+    {
+     "tela": "começou-se a edificar a Casa de Jeová.",
+     "voz": "começou-se a edificar a Casa de Jeová."
+    },
+    {
+     "tela": "A casa que Salomão edificou para Jeová tinha sessenta cúbitos de comprido,",
+     "voz": "A casa que Salomão edificou para Jeová tinha sessenta cúbitos de comprido,"
+    },
+    {
+     "tela": "vinte de largo e trinta de alto.",
+     "voz": "vinte de largo e trinta de alto."
+    },
+    {
+     "tela": "O pórtico diante do templo da casa estendia-se por vinte cúbitos no sentido da largura",
+     "voz": "O pórtico diante do templo da casa estendia-se por vinte cúbitos no sentido da largura"
+    },
+    {
+     "tela": "da casa e projetava-se por dez cúbitos à frente da mesma.",
+     "voz": "da casa e projetava-se por dez cúbitos à frente da mesma."
+    },
+    {
+     "tela": "Para a casa fez janelas de gelosias fixas.",
+     "voz": "Para a casa fez janelas de gelosias fixas."
+    },
+    {
+     "tela": "Contra a parede da casa, tanto do templo como do oráculo,",
+     "voz": "Contra a parede da casa, tanto do templo como do oráculo,"
+    },
+    {
+     "tela": "edificou andares ao redor e fez câmaras laterais ao redor;",
+     "voz": "edificou andares ao redor e fez câmaras laterais ao redor;"
+    },
+    {
+     "tela": "o andar de baixo tinha cinco cúbitos de largo; o do meio, seis;",
+     "voz": "o andar de baixo tinha cinco cúbitos de largo; o do meio, seis;"
+    },
+    {
+     "tela": "e o terceiro, sete, porque, pelo lado de fora, na parede da casa fez encostas,",
+     "voz": "e o terceiro, sete, porque, pelo lado de fora, na parede da casa fez encostas,"
+    },
+    {
+     "tela": "para que as vigas não estribassem nas paredes da casa.",
+     "voz": "para que as vigas não estribassem nas paredes da casa."
+    },
+    {
+     "tela": "Ao edificar-se a casa, empregavam-se pedras preparadas na pedreira;",
+     "voz": "Ao edificar-se a casa, empregavam-se pedras preparadas na pedreira;"
+    },
+    {
+     "tela": "não se ouviu na casa martelo, nem machado, nem instrumento algum de ferro,",
+     "voz": "não se ouviu na casa martelo, nem machado, nem instrumento algum de ferro,"
+    },
+    {
+     "tela": "enquanto ela se edificava.",
+     "voz": "enquanto ela se edificava."
+    },
+    {
+     "tela": "A porta para as câmaras laterais do meio estava à banda direita da casa;",
+     "voz": "A porta para as câmaras laterais do meio estava à banda direita da casa;"
+    },
+    {
+     "tela": "subiam por uma escada para o andar do meio e do andar do meio, para o terceiro.",
+     "voz": "subiam por uma escada para o andar do meio e do andar do meio, para o terceiro."
+    },
+    {
+     "tela": "Assim, edificou a casa e a acabou, cobrindo-a com traves e pranchas de cedro.",
+     "voz": "Assim, edificou a casa e a acabou, cobrindo-a com traves e pranchas de cedro."
+    },
+    {
+     "tela": "Os andares que edificou contra a casa toda eram de cinco cúbitos de altura,",
+     "voz": "Os andares que edificou contra a casa toda eram de cinco cúbitos de altura,"
+    },
+    {
+     "tela": "e os ligou à casa com madeira de cedro.",
+     "voz": "e os ligou à casa com madeira de cedro."
+    },
+    {
+     "tela": "Então, veio a palavra de Jeová a Salomão, dizendo:",
+     "voz": "Então, veio a palavra de Jeová a Salomão, dizendo:"
+    },
+    {
+     "tela": "Quanto a esta casa que tu estás edificando, se andares nos meus estatutos,",
+     "voz": "Quanto a esta casa que tu estás edificando, se andares nos meus estatutos,"
+    },
+    {
+     "tela": "e executares os meus juízos, e guardares todos os meus mandamentos, andando neles,",
+     "voz": "e executares os meus juízos, e guardares todos os meus mandamentos, andando neles,"
+    },
+    {
+     "tela": "estabelecerei contigo a minha palavra que falei a Davi, teu pai.",
+     "voz": "estabelecerei contigo a minha palavra que falei a Davi, teu pai."
+    },
+    {
+     "tela": "Habitarei no meio dos filhos de Israel e não abandonarei o meu povo de Israel.",
+     "voz": "Habitarei no meio dos filhos de Israel e não abandonarei o meu povo de Israel."
+    },
+    {
+     "tela": "Salomão edificou a casa e acabou-a.",
+     "voz": "Salomão edificou a casa e acabou-a."
+    },
+    {
+     "tela": "Guarneceu as paredes da casa por dentro com tábuas de cedro,",
+     "voz": "Guarneceu as paredes da casa por dentro com tábuas de cedro,"
+    },
+    {
+     "tela": "cobrindo-as por dentro com madeiras desde o soalho da casa até as traves do teto.",
+     "voz": "cobrindo-as por dentro com madeiras desde o soalho da casa até as traves do teto."
+    },
+    {
+     "tela": "Também cobriu o soalho com tábuas de cipreste.",
+     "voz": "Também cobriu o soalho com tábuas de cipreste."
+    },
+    {
+     "tela": "Do fundo da casa, a vinte cúbitos,",
+     "voz": "Do fundo da casa, a vinte cúbitos,"
+    },
+    {
+     "tela": "fez com tábuas de cedro uma divisão desde o soalho até as traves;",
+     "voz": "fez com tábuas de cedro uma divisão desde o soalho até as traves;"
+    },
+    {
+     "tela": "e preparou-a por dentro para o oráculo, para o Santo dos Santos.",
+     "voz": "e preparou-a por dentro para o oráculo, para o Santo dos Santos."
+    },
+    {
+     "tela": "A casa, isto é, o templo fronteiro ao oráculo, tinha quarenta cúbitos de comprido.",
+     "voz": "A casa, isto é, o templo fronteiro ao oráculo, tinha quarenta cúbitos de comprido."
+    },
+    {
+     "tela": "A casa por dentro estava forrada de cedro lavrado de botões e de flores abertas;",
+     "voz": "A casa por dentro estava forrada de cedro lavrado de botões e de flores abertas;"
+    },
+    {
+     "tela": "tudo era cedro; não se via pedra.",
+     "voz": "tudo era cedro; não se via pedra."
+    },
+    {
+     "tela": "No meio da casa, na parte mais interior, preparou um oráculo,",
+     "voz": "No meio da casa, na parte mais interior, preparou um oráculo,"
+    },
+    {
+     "tela": "para pôr nele a arca da Aliança de Jeová.",
+     "voz": "para pôr nele a arca da Aliança de Jeová."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 6, versículos 20 a 38",
+   "frases": [
+    {
+     "tela": "Dentro do oráculo, havia um espaço de vinte cúbitos de comprimento,",
+     "voz": "Dentro do oráculo, havia um espaço de vinte cúbitos de comprimento,"
+    },
+    {
+     "tela": "vinte de largura e vinte de altura, que cobriu de ouro puro. Cobriu de cedro o altar.",
+     "voz": "vinte de largura e vinte de altura, que cobriu de ouro puro. Cobriu de cedro o altar."
+    },
+    {
+     "tela": "Salomão cobriu também de ouro puro a casa por dentro e fez passar cadeias de ouro por",
+     "voz": "Salomão cobriu também de ouro puro a casa por dentro e fez passar cadeias de ouro por"
+    },
+    {
+     "tela": "dentro do oráculo, que cobriu de ouro.",
+     "voz": "dentro do oráculo, que cobriu de ouro."
+    },
+    {
+     "tela": "Cobriu inteiramente de ouro a casa toda;",
+     "voz": "Cobriu inteiramente de ouro a casa toda;"
+    },
+    {
+     "tela": "também cobriu de ouro o altar todo que pertencia ao oráculo.",
+     "voz": "também cobriu de ouro o altar todo que pertencia ao oráculo."
+    },
+    {
+     "tela": "No oráculo, fez dois querubins de pau de oliveira, cada um tendo dez cúbitos de alto.",
+     "voz": "No oráculo, fez dois querubins de pau de oliveira, cada um tendo dez cúbitos de alto."
+    },
+    {
+     "tela": "Uma asa do querubim tinha cinco cúbitos, e a outra tinha cinco;",
+     "voz": "Uma asa do querubim tinha cinco cúbitos, e a outra tinha cinco;"
+    },
+    {
+     "tela": "desde a extremidade duma asa até a extremidade da outra havia dez cúbitos.",
+     "voz": "desde a extremidade duma asa até a extremidade da outra havia dez cúbitos."
+    },
+    {
+     "tela": "O outro querubim também tinha dez cúbitos;",
+     "voz": "O outro querubim também tinha dez cúbitos;"
+    },
+    {
+     "tela": "ambos os querubins eram da mesma medida e da mesma forma.",
+     "voz": "ambos os querubins eram da mesma medida e da mesma forma."
+    },
+    {
+     "tela": "Um querubim tinha dez cúbitos de alto, assim também o outro.",
+     "voz": "Um querubim tinha dez cúbitos de alto, assim também o outro."
+    },
+    {
+     "tela": "Pôs os querubins dentro da casa interior;",
+     "voz": "Pôs os querubins dentro da casa interior;"
+    },
+    {
+     "tela": "as asas dos querubins estendiam-se, de sorte que a dum tocava numa parede,",
+     "voz": "as asas dos querubins estendiam-se, de sorte que a dum tocava numa parede,"
+    },
+    {
+     "tela": "e a do outro tocava noutra parede;",
+     "voz": "e a do outro tocava noutra parede;"
+    },
+    {
+     "tela": "e as suas asas tocavam uma a outra no meio da casa.",
+     "voz": "e as suas asas tocavam uma a outra no meio da casa."
+    },
+    {
+     "tela": "Cobriu de ouro os querubins.",
+     "voz": "Cobriu de ouro os querubins."
+    },
+    {
+     "tela": "Em volta de todas as paredes da casa,",
+     "voz": "Em volta de todas as paredes da casa,"
+    },
+    {
+     "tela": "tanto na divisão mais interior como na mais exterior, fez de entalhe querubins,",
+     "voz": "tanto na divisão mais interior como na mais exterior, fez de entalhe querubins,"
+    },
+    {
+     "tela": "palmeiras e flores abertas.",
+     "voz": "palmeiras e flores abertas."
+    },
+    {
+     "tela": "Também cobriu de ouro o soalho da casa, tanto na divisão mais interior como na mais exterior.",
+     "voz": "Também cobriu de ouro o soalho da casa, tanto na divisão mais interior como na mais exterior."
+    },
+    {
+     "tela": "Para a entrada do oráculo, fez de pau de oliveira portas;",
+     "voz": "Para a entrada do oráculo, fez de pau de oliveira portas;"
+    },
+    {
+     "tela": "a verga da porta e as ombreiras constituíam a quinta parte da parede.",
+     "voz": "a verga da porta e as ombreiras constituíam a quinta parte da parede."
+    },
+    {
+     "tela": "Assim, fabricou de pau de oliveira duas portas;",
+     "voz": "Assim, fabricou de pau de oliveira duas portas;"
+    },
+    {
+     "tela": "e nelas fez de entalhe querubins, palmeiras e flores abertas, que cobriu de ouro.",
+     "voz": "e nelas fez de entalhe querubins, palmeiras e flores abertas, que cobriu de ouro."
+    },
+    {
+     "tela": "Também estendeu o ouro sobre os querubins e sobre as palmeiras.",
+     "voz": "Também estendeu o ouro sobre os querubins e sobre as palmeiras."
+    },
+    {
+     "tela": "Assim, para a entrada do templo,",
+     "voz": "Assim, para a entrada do templo,"
+    },
+    {
+     "tela": "fez também de pau de oliveira ombreiras que constituíam a quarta parte da parede;",
+     "voz": "fez também de pau de oliveira ombreiras que constituíam a quarta parte da parede;"
+    },
+    {
+     "tela": "e, de madeira de cipreste, fez duas portas.",
+     "voz": "e, de madeira de cipreste, fez duas portas."
+    },
+    {
+     "tela": "As duas folhas de cada porta fechavam-se uma sobre outra.",
+     "voz": "As duas folhas de cada porta fechavam-se uma sobre outra."
+    },
+    {
+     "tela": "Nelas, esculpiu querubins, palmeiras e flores abertas;",
+     "voz": "Nelas, esculpiu querubins, palmeiras e flores abertas;"
+    },
+    {
+     "tela": "e cobriu-as de ouro ajustado às figuras entalhadas.",
+     "voz": "e cobriu-as de ouro ajustado às figuras entalhadas."
+    },
+    {
+     "tela": "Edificou o átrio interior de três ordens de pedras lavradas e duma ordem de vigas de cedro.",
+     "voz": "Edificou o átrio interior de três ordens de pedras lavradas e duma ordem de vigas de cedro."
+    },
+    {
+     "tela": "Lançou-se o fundamento da Casa de Jeová no quarto ano, no mês de zive.",
+     "voz": "Lançou-se o fundamento da Casa de Jeová no quarto ano, no mês de zive."
+    },
+    {
+     "tela": "No undécimo ano, no mês de bul, que é o oitavo mês,",
+     "voz": "No undécimo ano, no mês de bul, que é o oitavo mês,"
+    },
+    {
+     "tela": "foi acabada a casa em todas as suas partes e tal como devia ser.",
+     "voz": "foi acabada a casa em todas as suas partes e tal como devia ser."
+    },
+    {
+     "tela": "Levou Salomão sete anos para edificá-la.",
+     "voz": "Levou Salomão sete anos para edificá-la."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 7, versículos 1 a 17",
+   "frases": [
+    {
+     "tela": "Salomão edificou a sua casa, levando treze anos para concluí-la.",
+     "voz": "Salomão edificou a sua casa, levando treze anos para concluí-la."
+    },
+    {
+     "tela": "Edificou a casa do bosque do Líbano, a qual tinha cem cúbitos de comprido,",
+     "voz": "Edificou a casa do bosque do Líbano, a qual tinha cem cúbitos de comprido,"
+    },
+    {
+     "tela": "cinquenta de largo e trinta de alto, repousando sobre quatro ordens de colunas de cedro,",
+     "voz": "cinquenta de largo e trinta de alto, repousando sobre quatro ordens de colunas de cedro,"
+    },
+    {
+     "tela": "com vigas de cedro sobre as colunas.",
+     "voz": "com vigas de cedro sobre as colunas."
+    },
+    {
+     "tela": "Por cima, a cobertura era de cedro,",
+     "voz": "Por cima, a cobertura era de cedro,"
+    },
+    {
+     "tela": "abrangendo as câmaras laterais em número de quarenta e cinco, quinze em cada ordem,",
+     "voz": "abrangendo as câmaras laterais em número de quarenta e cinco, quinze em cada ordem,"
+    },
+    {
+     "tela": "as quais repousavam sobre as colunas.",
+     "voz": "as quais repousavam sobre as colunas."
+    },
+    {
+     "tela": "Havia entradas para a luz em três ordens, e janela correspondia a janela em três fileiras.",
+     "voz": "Havia entradas para a luz em três ordens, e janela correspondia a janela em três fileiras."
+    },
+    {
+     "tela": "Todas as portas e ombreiras eram de vigas em quadro;",
+     "voz": "Todas as portas e ombreiras eram de vigas em quadro;"
+    },
+    {
+     "tela": "e janela correspondia a janela em três fileiras.",
+     "voz": "e janela correspondia a janela em três fileiras."
+    },
+    {
+     "tela": "O pórtico, que tinha cinquenta cúbitos de comprido, e trinta de largo, fê-lo de colunas;",
+     "voz": "O pórtico, que tinha cinquenta cúbitos de comprido, e trinta de largo, fê-lo de colunas;"
+    },
+    {
+     "tela": "e, defronte delas, outro pórtico com colunas e degraus à entrada.",
+     "voz": "e, defronte delas, outro pórtico com colunas e degraus à entrada."
+    },
+    {
+     "tela": "Fez também o Pórtico do Trono, onde julgasse, a saber, o Pórtico do Juízo,",
+     "voz": "Fez também o Pórtico do Trono, onde julgasse, a saber, o Pórtico do Juízo,"
+    },
+    {
+     "tela": "o qual era coberto de cedro desde o soalho ao teto.",
+     "voz": "o qual era coberto de cedro desde o soalho ao teto."
+    },
+    {
+     "tela": "A sua casa de morada, em outro átrio por dentro do pórtico, era de obra semelhante.",
+     "voz": "A sua casa de morada, em outro átrio por dentro do pórtico, era de obra semelhante."
+    },
+    {
+     "tela": "Fez também para a filha de Faraó (a qual Salomão tomara por mulher) uma casa semelhante",
+     "voz": "Fez também para a filha de Faraó (a qual Salomão tomara por mulher) uma casa semelhante"
+    },
+    {
+     "tela": "a este pórtico. Todos esses edifícios, por dentro e por fora, eram de pedra de preço, a saber,",
+     "voz": "a este pórtico. Todos esses edifícios, por dentro e por fora, eram de pedra de preço, a saber,"
+    },
+    {
+     "tela": "de pedras cortadas sob medida, serradas à serra desde os fundamentos até o cimo das",
+     "voz": "de pedras cortadas sob medida, serradas à serra desde os fundamentos até o cimo das"
+    },
+    {
+     "tela": "paredes, e por fora até o grande átrio.",
+     "voz": "paredes, e por fora até o grande átrio."
+    },
+    {
+     "tela": "Os fundamentos eram de pedras de preço, pedras grandes, de dez e de oito cúbitos, e,",
+     "voz": "Os fundamentos eram de pedras de preço, pedras grandes, de dez e de oito cúbitos, e,"
+    },
+    {
+     "tela": "por cima delas, pedras de preço, cortadas sob medida, e madeira de cedro.",
+     "voz": "por cima delas, pedras de preço, cortadas sob medida, e madeira de cedro."
+    },
+    {
+     "tela": "Ao redor do grande átrio, havia três ordens de pedras cortadas e uma ordem de vigas de",
+     "voz": "Ao redor do grande átrio, havia três ordens de pedras cortadas e uma ordem de vigas de"
+    },
+    {
+     "tela": "cedro, tais como o átrio interior da Casa de Jeová e o pórtico da casa.",
+     "voz": "cedro, tais como o átrio interior da Casa de Jeová e o pórtico da casa."
+    },
+    {
+     "tela": "Enviou o rei Salomão e mandou trazer de Tiro a Hirão,",
+     "voz": "Enviou o rei Salomão e mandou trazer de Tiro a Hirão,"
+    },
+    {
+     "tela": "que era filho duma mulher viúva da tribo de Naftali, e dum homem de Tiro,",
+     "voz": "que era filho duma mulher viúva da tribo de Naftali, e dum homem de Tiro,"
+    },
+    {
+     "tela": "que trabalhava em bronze.",
+     "voz": "que trabalhava em bronze."
+    },
+    {
+     "tela": "Hirão era cheio de sabedoria, de entendimento e de ciência para fazer toda sorte de",
+     "voz": "Hirão era cheio de sabedoria, de entendimento e de ciência para fazer toda sorte de"
+    },
+    {
+     "tela": "obras de bronze. Veio ter com o rei Salomão e executou todas as suas obras.",
+     "voz": "obras de bronze. Veio ter com o rei Salomão e executou todas as suas obras."
+    },
+    {
+     "tela": "Pois formou as duas colunas de bronze, tendo cada uma delas a altura de dezoito cúbitos,",
+     "voz": "Pois formou as duas colunas de bronze, tendo cada uma delas a altura de dezoito cúbitos,"
+    },
+    {
+     "tela": "e uma circunferência que correspondia a uma linha de doze cúbitos.",
+     "voz": "e uma circunferência que correspondia a uma linha de doze cúbitos."
+    },
+    {
+     "tela": "Fez também dois capitéis de bronze fundido para os pôr sobre o alto das colunas;",
+     "voz": "Fez também dois capitéis de bronze fundido para os pôr sobre o alto das colunas;"
+    },
+    {
+     "tela": "um capitel tinha cinco cúbitos de altura,",
+     "voz": "um capitel tinha cinco cúbitos de altura,"
+    },
+    {
+     "tela": "e o outro capitel tinha também cinco cúbitos de altura.",
+     "voz": "e o outro capitel tinha também cinco cúbitos de altura."
+    },
+    {
+     "tela": "Havia redes de malhas e grinaldas de cadeias,",
+     "voz": "Havia redes de malhas e grinaldas de cadeias,"
+    },
+    {
+     "tela": "para os capitéis que estavam sobre o alto das colunas:",
+     "voz": "para os capitéis que estavam sobre o alto das colunas:"
+    },
+    {
+     "tela": "sete para um capitel e sete para o outro.",
+     "voz": "sete para um capitel e sete para o outro."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 7, versículos 18 a 34",
+   "frases": [
+    {
+     "tela": "Fez as colunas, e havia duas ordens de romãs ao redor,",
+     "voz": "Fez as colunas, e havia duas ordens de romãs ao redor,"
+    },
+    {
+     "tela": "por cima duma rede para cobrir os capitéis que estavam no alto das colunas;",
+     "voz": "por cima duma rede para cobrir os capitéis que estavam no alto das colunas;"
+    },
+    {
+     "tela": "assim também fez para o outro capitel.",
+     "voz": "assim também fez para o outro capitel."
+    },
+    {
+     "tela": "Os capitéis que estavam no alto das colunas, no pórtico na parte que figuravam lírios,",
+     "voz": "Os capitéis que estavam no alto das colunas, no pórtico na parte que figuravam lírios,"
+    },
+    {
+     "tela": "tinham quatro cúbitos. Perto da parte globular, próximo à rede,",
+     "voz": "tinham quatro cúbitos. Perto da parte globular, próximo à rede,"
+    },
+    {
+     "tela": "os capitéis que estavam em cima sobre as duas colunas, tinham duzentas romãs,",
+     "voz": "os capitéis que estavam em cima sobre as duas colunas, tinham duzentas romãs,"
+    },
+    {
+     "tela": "dispostas em ordens ao redor sobre um e outro capitel.",
+     "voz": "dispostas em ordens ao redor sobre um e outro capitel."
+    },
+    {
+     "tela": "Levantou as colunas no pórtico do templo;",
+     "voz": "Levantou as colunas no pórtico do templo;"
+    },
+    {
+     "tela": "tendo levantado a coluna direita, pôs-lhe o nome de Jaquim;",
+     "voz": "tendo levantado a coluna direita, pôs-lhe o nome de Jaquim;"
+    },
+    {
+     "tela": "e, tendo levantado a coluna esquerda, pôs-lhe o nome de Boaz.",
+     "voz": "e, tendo levantado a coluna esquerda, pôs-lhe o nome de Boaz."
+    },
+    {
+     "tela": "O trabalho figurando lírios estava em cima das colunas.",
+     "voz": "O trabalho figurando lírios estava em cima das colunas."
+    },
+    {
+     "tela": "Assim se acabou a obra das colunas.",
+     "voz": "Assim se acabou a obra das colunas."
+    },
+    {
+     "tela": "Fez também o mar de fundição de dez cúbitos duma borda à outra, perfeitamente redondo,",
+     "voz": "Fez também o mar de fundição de dez cúbitos duma borda à outra, perfeitamente redondo,"
+    },
+    {
+     "tela": "e de altura de cinco cúbitos;",
+     "voz": "e de altura de cinco cúbitos;"
+    },
+    {
+     "tela": "a sua circunferência correspondia a uma linha de trinta cúbitos.",
+     "voz": "a sua circunferência correspondia a uma linha de trinta cúbitos."
+    },
+    {
+     "tela": "Por baixo da sua borda, havia saliências em número de dez por cúbito, que cingiam o mar;",
+     "voz": "Por baixo da sua borda, havia saliências em número de dez por cúbito, que cingiam o mar;"
+    },
+    {
+     "tela": "as saliências estavam em duas ordens e fundidas, quando o mar foi fundido.",
+     "voz": "as saliências estavam em duas ordens e fundidas, quando o mar foi fundido."
+    },
+    {
+     "tela": "Firmava-se sobre doze bois, três dos quais olhavam para o norte; três, para o ocidente;",
+     "voz": "Firmava-se sobre doze bois, três dos quais olhavam para o norte; três, para o ocidente;"
+    },
+    {
+     "tela": "três, para o sul; e três, para o oriente.",
+     "voz": "três, para o sul; e três, para o oriente."
+    },
+    {
+     "tela": "O mar lhes ficava por cima, e todas as partes posteriores dos seus corpos estavam para a",
+     "voz": "O mar lhes ficava por cima, e todas as partes posteriores dos seus corpos estavam para a"
+    },
+    {
+     "tela": "banda de dentro. A grossura do mar era dum palmo;",
+     "voz": "banda de dentro. A grossura do mar era dum palmo;"
+    },
+    {
+     "tela": "e a sua borda foi feita como a dum copo, como a flor dum lírio.",
+     "voz": "e a sua borda foi feita como a dum copo, como a flor dum lírio."
+    },
+    {
+     "tela": "Ele levava dois mil batos.",
+     "voz": "Ele levava dois mil batos."
+    },
+    {
+     "tela": "Fez também dez bases de bronze;",
+     "voz": "Fez também dez bases de bronze;"
+    },
+    {
+     "tela": "cada uma tinha quatro cúbitos de comprido, quatro de largo e três de alto.",
+     "voz": "cada uma tinha quatro cúbitos de comprido, quatro de largo e três de alto."
+    },
+    {
+     "tela": "A obra das bases era a seguinte:",
+     "voz": "A obra das bases era a seguinte:"
+    },
+    {
+     "tela": "tinham elas almofadas entre as junturas;",
+     "voz": "tinham elas almofadas entre as junturas;"
+    },
+    {
+     "tela": "sobre as almofadas que estavam entre as junturas havia leões, bois e querubins;",
+     "voz": "sobre as almofadas que estavam entre as junturas havia leões, bois e querubins;"
+    },
+    {
+     "tela": "nas junturas da parte de cima havia uma projeção,",
+     "voz": "nas junturas da parte de cima havia uma projeção,"
+    },
+    {
+     "tela": "e debaixo dos leões e dos bois havia festões pendentes.",
+     "voz": "e debaixo dos leões e dos bois havia festões pendentes."
+    },
+    {
+     "tela": "Cada base tinha quatro rodas de bronze e eixos de bronze;",
+     "voz": "Cada base tinha quatro rodas de bronze e eixos de bronze;"
+    },
+    {
+     "tela": "os seus quatro pés tinham uns como ombrinhos fundidos, que, tendo festões ao lado,",
+     "voz": "os seus quatro pés tinham uns como ombrinhos fundidos, que, tendo festões ao lado,"
+    },
+    {
+     "tela": "estavam debaixo do lavatório.",
+     "voz": "estavam debaixo do lavatório."
+    },
+    {
+     "tela": "A abertura na parte superior da base que recebia o capitel era dum cúbito;",
+     "voz": "A abertura na parte superior da base que recebia o capitel era dum cúbito;"
+    },
+    {
+     "tela": "e a abertura no capitel era redonda, como a obra dum pedestal, e dum cúbito e meio,",
+     "voz": "e a abertura no capitel era redonda, como a obra dum pedestal, e dum cúbito e meio,"
+    },
+    {
+     "tela": "tendo a sua borda entalhes, cujas almofadas eram quadradas, não redondas.",
+     "voz": "tendo a sua borda entalhes, cujas almofadas eram quadradas, não redondas."
+    },
+    {
+     "tela": "Debaixo das almofadas, estavam as quatro rodas, cujos eixos descansavam na base;",
+     "voz": "Debaixo das almofadas, estavam as quatro rodas, cujos eixos descansavam na base;"
+    },
+    {
+     "tela": "cada roda tinha cúbito e meio de altura.",
+     "voz": "cada roda tinha cúbito e meio de altura."
+    },
+    {
+     "tela": "As rodas eram como as dum carro;",
+     "voz": "As rodas eram como as dum carro;"
+    },
+    {
+     "tela": "os seus eixos, as suas pinas, os seus raios e os seus cubos, tudo era fundido.",
+     "voz": "os seus eixos, as suas pinas, os seus raios e os seus cubos, tudo era fundido."
+    },
+    {
+     "tela": "Aos quatro cantos de cada base, havia quatro ombrinhos que faziam parte das mesmas.",
+     "voz": "Aos quatro cantos de cada base, havia quatro ombrinhos que faziam parte das mesmas."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 7, versículos 35 a 51",
+   "frases": [
+    {
+     "tela": "No alto da base, havia um cinto redondo, que tinha meio cúbito de alto, e,",
+     "voz": "No alto da base, havia um cinto redondo, que tinha meio cúbito de alto, e,"
+    },
+    {
+     "tela": "sobre o topo da mesma, os seus esteios e as suas almofadas formavam uma só peça com ela.",
+     "voz": "sobre o topo da mesma, os seus esteios e as suas almofadas formavam uma só peça com ela."
+    },
+    {
+     "tela": "Nas placas dos seus esteios e nas almofadas, gravou querubins, leões e palmeiras,",
+     "voz": "Nas placas dos seus esteios e nas almofadas, gravou querubins, leões e palmeiras,"
+    },
+    {
+     "tela": "segundo o espaço que havia em cada uma, com festões ao redor.",
+     "voz": "segundo o espaço que havia em cada uma, com festões ao redor."
+    },
+    {
+     "tela": "Deste modo fez as dez bases;",
+     "voz": "Deste modo fez as dez bases;"
+    },
+    {
+     "tela": "todas tinham a mesma fundição, a mesma medida e a mesma forma.",
+     "voz": "todas tinham a mesma fundição, a mesma medida e a mesma forma."
+    },
+    {
+     "tela": "Fez também dez lavatórios de bronze;",
+     "voz": "Fez também dez lavatórios de bronze;"
+    },
+    {
+     "tela": "cada lavatório levava quarenta batos e era de quatro cúbitos;",
+     "voz": "cada lavatório levava quarenta batos e era de quatro cúbitos;"
+    },
+    {
+     "tela": "e, sobre cada uma das dez bases, estava um lavatório.",
+     "voz": "e, sobre cada uma das dez bases, estava um lavatório."
+    },
+    {
+     "tela": "Pôs as dez bases, cinco ao lado direito e cinco ao lado esquerdo da casa;",
+     "voz": "Pôs as dez bases, cinco ao lado direito e cinco ao lado esquerdo da casa;"
+    },
+    {
+     "tela": "e pôs o mar ao lado direito da casa, da banda oriental, na direção do sul.",
+     "voz": "e pôs o mar ao lado direito da casa, da banda oriental, na direção do sul."
+    },
+    {
+     "tela": "Fez também Hirão os lavatórios, e as pás, e as bacias.",
+     "voz": "Fez também Hirão os lavatórios, e as pás, e as bacias."
+    },
+    {
+     "tela": "Acabou Hirão de fazer toda a obra que executou para o rei Salomão na Casa de Jeová:",
+     "voz": "Acabou Hirão de fazer toda a obra que executou para o rei Salomão na Casa de Jeová:"
+    },
+    {
+     "tela": "as duas colunas, e os dois globos dos capitéis que estavam sobre o alto das colunas;",
+     "voz": "as duas colunas, e os dois globos dos capitéis que estavam sobre o alto das colunas;"
+    },
+    {
+     "tela": "as duas redes para cobrir os dois globos dos capitéis que estavam sobre o alto das colunas;",
+     "voz": "as duas redes para cobrir os dois globos dos capitéis que estavam sobre o alto das colunas;"
+    },
+    {
+     "tela": "as quatrocentas romãs para cobrir as duas redes:",
+     "voz": "as quatrocentas romãs para cobrir as duas redes:"
+    },
+    {
+     "tela": "duas ordens de romãs para cada rede,",
+     "voz": "duas ordens de romãs para cada rede,"
+    },
+    {
+     "tela": "para cobrir os dois globos dos capitéis que estavam sobre as colunas;",
+     "voz": "para cobrir os dois globos dos capitéis que estavam sobre as colunas;"
+    },
+    {
+     "tela": "as dez bases e os dez lavatórios sobre as bases;",
+     "voz": "as dez bases e os dez lavatórios sobre as bases;"
+    },
+    {
+     "tela": "o mar com os doze bois por baixo;",
+     "voz": "o mar com os doze bois por baixo;"
+    },
+    {
+     "tela": "os caldeirões, e as pás, e as bacias;",
+     "voz": "os caldeirões, e as pás, e as bacias;"
+    },
+    {
+     "tela": "todos esses vasos que fez Hirão para o rei Salomão na Casa de Jeová eram de bronze polido.",
+     "voz": "todos esses vasos que fez Hirão para o rei Salomão na Casa de Jeová eram de bronze polido."
+    },
+    {
+     "tela": "O rei os fez fundir na planície do Jordão, numa terra argilosa entre Sucote e Zaretã.",
+     "voz": "O rei os fez fundir na planície do Jordão, numa terra argilosa entre Sucote e Zaretã."
+    },
+    {
+     "tela": "Deixou Salomão de pesar todos os vasos devido ao seu excessivo número;",
+     "voz": "Deixou Salomão de pesar todos os vasos devido ao seu excessivo número;"
+    },
+    {
+     "tela": "não se averiguou o peso de bronze.",
+     "voz": "não se averiguou o peso de bronze."
+    },
+    {
+     "tela": "Fez Salomão todos os vasos que estavam na Casa de Jeová:",
+     "voz": "Fez Salomão todos os vasos que estavam na Casa de Jeová:"
+    },
+    {
+     "tela": "o altar de ouro, e a mesa sobre a qual estavam os pães da proposição, de ouro;",
+     "voz": "o altar de ouro, e a mesa sobre a qual estavam os pães da proposição, de ouro;"
+    },
+    {
+     "tela": "os candeeiros, cinco à direita e cinco à esquerda, diante do oráculo, de ouro puro;",
+     "voz": "os candeeiros, cinco à direita e cinco à esquerda, diante do oráculo, de ouro puro;"
+    },
+    {
+     "tela": "as flores, as lâmpadas e as tenazes, de ouro;",
+     "voz": "as flores, as lâmpadas e as tenazes, de ouro;"
+    },
+    {
+     "tela": "as taças, os apagadores, as bacias, as colheres e os braseiros, de ouro puro;",
+     "voz": "as taças, os apagadores, as bacias, as colheres e os braseiros, de ouro puro;"
+    },
+    {
+     "tela": "e de ouro as dobradiças para as portas da casa interior,",
+     "voz": "e de ouro as dobradiças para as portas da casa interior,"
+    },
+    {
+     "tela": "para as do Santo dos Santos e para as da casa, isto é, do templo.",
+     "voz": "para as do Santo dos Santos e para as da casa, isto é, do templo."
+    },
+    {
+     "tela": "Assim se acabou toda a obra que o rei Salomão mandou fazer na Casa de Jeová.",
+     "voz": "Assim se acabou toda a obra que o rei Salomão mandou fazer na Casa de Jeová."
+    },
+    {
+     "tela": "Salomão meteu nela as coisas que seu pai Davi tinha dedicado, a saber, a prata,",
+     "voz": "Salomão meteu nela as coisas que seu pai Davi tinha dedicado, a saber, a prata,"
+    },
+    {
+     "tela": "e o ouro e os vasos, que depositou nos tesouros da Casa de Jeová.",
+     "voz": "e o ouro e os vasos, que depositou nos tesouros da Casa de Jeová."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Davi desejava construir uma casa para o Senhor,",
+     "voz": "Davi desejava construir uma casa para o Senhor,"
+    },
+    {
+     "tela": "mas Deus disse que essa obra seria feita pelo seu filho Salomão, um homem de paz.",
+     "voz": "mas Deus disse que essa obra seria feita pelo seu filho Salomão, um homem de paz."
+    },
+    {
+     "tela": "Quando o reino estava firme e havia paz em todas as fronteiras, Salomão começou a construção.",
+     "voz": "Quando o reino estava firme e havia paz em todas as fronteiras, Salomão começou a construção."
+    },
+    {
+     "tela": "Primeiro, fez um acordo com Hirão, rei de Tiro, que tinha sido amigo de Davi.",
+     "voz": "Primeiro, fez um acordo com Hirão, rei de Tiro, que tinha sido amigo de Davi."
+    },
+    {
+     "tela": "Israel não tinha madeira nem artesãos suficientes para uma obra tão grande.",
+     "voz": "Israel não tinha madeira nem artesãos suficientes para uma obra tão grande."
+    },
+    {
+     "tela": "Então Hirão mandou cedros e ciprestes do Líbano, e Salomão pagou com trigo e azeite.",
+     "voz": "Então Hirão mandou cedros e ciprestes do Líbano, e Salomão pagou com trigo e azeite."
+    },
+    {
+     "tela": "Milhares de trabalhadores cortaram pedras grandes e preciosas.",
+     "voz": "Milhares de trabalhadores cortaram pedras grandes e preciosas."
+    },
+    {
+     "tela": "As pedras eram preparadas na pedreira,",
+     "voz": "As pedras eram preparadas na pedreira,"
+    },
+    {
+     "tela": "de modo que no lugar da obra não se ouvia martelo, nem machado, nem ferramenta de ferro.",
+     "voz": "de modo que no lugar da obra não se ouvia martelo, nem machado, nem ferramenta de ferro."
+    },
+    {
+     "tela": "O templo foi construído em sete anos e meio.",
+     "voz": "O templo foi construído em sete anos e meio."
+    },
+    {
+     "tela": "Tinha um pórtico de entrada, o lugar santo e, no fundo, o Santo dos Santos,",
+     "voz": "Tinha um pórtico de entrada, o lugar santo e, no fundo, o Santo dos Santos,"
+    },
+    {
+     "tela": "onde ficaria a arca da aliança.",
+     "voz": "onde ficaria a arca da aliança."
+    },
+    {
+     "tela": "Por dentro, tudo foi revestido de cedro e coberto de ouro, com entalhes de flores,",
+     "voz": "Por dentro, tudo foi revestido de cedro e coberto de ouro, com entalhes de flores,"
+    },
+    {
+     "tela": "palmeiras e querubins.",
+     "voz": "palmeiras e querubins."
+    },
+    {
+     "tela": "Na entrada, foram levantadas duas grandes colunas de bronze, chamadas Jaquim e Boaz.",
+     "voz": "Na entrada, foram levantadas duas grandes colunas de bronze, chamadas Jaquim e Boaz."
+    },
+    {
+     "tela": "Foi feito também um enorme tanque de bronze, chamado mar de fundição,",
+     "voz": "Foi feito também um enorme tanque de bronze, chamado mar de fundição,"
+    },
+    {
+     "tela": "para a purificação dos sacerdotes.",
+     "voz": "para a purificação dos sacerdotes."
+    },
+    {
+     "tela": "Durante a obra, Deus falou a Salomão:",
+     "voz": "Durante a obra, Deus falou a Salomão:"
+    },
+    {
+     "tela": "se você andar nos meus caminhos, habitarei no meio do meu povo Israel e não o abandonarei.",
+     "voz": "se você andar nos meus caminhos, habitarei no meio do meu povo Israel e não o abandonarei."
+    },
+    {
+     "tela": "Depois do templo, Salomão construiu também o seu palácio, numa obra que levou treze anos.",
+     "voz": "Depois do templo, Salomão construiu também o seu palácio, numa obra que levou treze anos."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus merece o nosso melhor.",
+     "voz": "Aprendemos que Deus merece o nosso melhor."
+    },
+    {
+     "tela": "Salomão usou os melhores materiais, os melhores artesãos e muito cuidado em cada detalhe.",
+     "voz": "Salomão usou os melhores materiais, os melhores artesãos e muito cuidado em cada detalhe."
+    },
+    {
+     "tela": "Tudo foi feito com capricho porque era para o Senhor.",
+     "voz": "Tudo foi feito com capricho porque era para o Senhor."
+    },
+    {
+     "tela": "Aprendemos também que a obra de Deus se faz em parceria.",
+     "voz": "Aprendemos também que a obra de Deus se faz em parceria."
+    },
+    {
+     "tela": "Israel e Tiro trabalharam juntos,",
+     "voz": "Israel e Tiro trabalharam juntos,"
+    },
+    {
+     "tela": "e milhares de mãos se uniram para que a casa do Senhor ficasse pronta.",
+     "voz": "e milhares de mãos se uniram para que a casa do Senhor ficasse pronta."
+    },
+    {
+     "tela": "Mas o mais importante não era o ouro nem o cedro.",
+     "voz": "Mas o mais importante não era o ouro nem o cedro."
+    },
+    {
+     "tela": "No meio da obra, Deus lembrou a Salomão que a sua presença dependia da obediência.",
+     "voz": "No meio da obra, Deus lembrou a Salomão que a sua presença dependia da obediência."
+    },
+    {
+     "tela": "O templo seria um sinal de que Deus queria morar no meio do seu povo.",
+     "voz": "O templo seria um sinal de que Deus queria morar no meio do seu povo."
+    },
+    {
+     "tela": "Olhar para aquela casa deveria lembrar a todos que o sucesso da nação vinha de Deus,",
+     "voz": "Olhar para aquela casa deveria lembrar a todos que o sucesso da nação vinha de Deus,"
+    },
+    {
+     "tela": "e só continuaria se o povo fosse fiel.",
+     "voz": "e só continuaria se o povo fosse fiel."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "O templo era o lugar onde Deus se encontrava com o seu povo.",
+     "voz": "O templo era o lugar onde Deus se encontrava com o seu povo."
+    },
+    {
+     "tela": "Mas o próprio Jesus disse que ele era o verdadeiro templo.",
+     "voz": "Mas o próprio Jesus disse que ele era o verdadeiro templo."
+    },
+    {
+     "tela": "O Evangelho de João conta que o Verbo se fez carne e habitou entre nós.",
+     "voz": "O Evangelho de João conta que o Verbo se fez carne e habitou entre nós."
+    },
+    {
+     "tela": "Em Jesus, Deus veio morar no meio de nós, não numa casa de pedra, mas num corpo humano,",
+     "voz": "Em Jesus, Deus veio morar no meio de nós, não numa casa de pedra, mas num corpo humano,"
+    },
+    {
+     "tela": "cheio de graça e de verdade.",
+     "voz": "cheio de graça e de verdade."
+    },
+    {
+     "tela": "Quando Jesus morreu, o véu do templo se rasgou de alto a baixo.",
+     "voz": "Quando Jesus morreu, o véu do templo se rasgou de alto a baixo."
+    },
+    {
+     "tela": "O caminho para a presença de Deus ficou aberto para todos que creem.",
+     "voz": "O caminho para a presença de Deus ficou aberto para todos que creem."
+    },
+    {
+     "tela": "E hoje, pelo Espírito Santo, cada pessoa que crê em Jesus também se torna morada de Deus.",
+     "voz": "E hoje, pelo Espírito Santo, cada pessoa que crê em Jesus também se torna morada de Deus."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Ofereça ao Senhor o seu melhor, do jeito que você puder:",
+     "voz": "Ofereça ao Senhor o seu melhor, do jeito que você puder:"
+    },
+    {
+     "tela": "o seu tempo, a sua atenção na oração, o cuidado com a igreja e com as pessoas.",
+     "voz": "o seu tempo, a sua atenção na oração, o cuidado com a igreja e com as pessoas."
+    },
+    {
+     "tela": "Não precisa ser grande, precisa ser de coração.",
+     "voz": "Não precisa ser grande, precisa ser de coração."
+    },
+    {
+     "tela": "Lembre-se de que o seu corpo e a sua vida são morada de Deus. Cuide deles com carinho.",
+     "voz": "Lembre-se de que o seu corpo e a sua vida são morada de Deus. Cuide deles com carinho."
+    },
+    {
+     "tela": "E quando entrar na igreja, lembre-se de que o mais importante não é o prédio,",
+     "voz": "E quando entrar na igreja, lembre-se de que o mais importante não é o prédio,"
+    },
+    {
+     "tela": "mas o Deus que habita no meio do seu povo.",
+     "voz": "mas o Deus que habita no meio do seu povo."
+    },
+    {
+     "tela": "Agradeça hoje a Deus por ter vindo morar perto de você, em Jesus.",
+     "voz": "Agradeça hoje a Deus por ter vindo morar perto de você, em Jesus."
+    }
+   ]
+  }
+ ]
+}

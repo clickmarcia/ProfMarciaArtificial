@@ -1,0 +1,675 @@
+{
+ "numero": 20,
+ "titulo": "Queda do reino de Judá (Sul)",
+ "referencia": "2 Reis 24 e 25",
+ "autor": "autor não identificado na revista",
+ "resumo": "Judá não ouviu os profetas, e Jerusalém foi destruída pela Babilônia. Mas, no fim, o rei Joaquim foi libertado: a esperança não acabou.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o rei Joaquim, já idoso e libertado, sentado à mesa de honra num palácio da Babilônia, vestido com roupas novas, recebendo pão com expressão de gratidão e esperança; arquitetura babilônica com tijolos esmaltados azuis. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 24, versículos 1 a 20",
+   "frases": [
+    {
+     "tela": "Nos seus dias, subiu Nabucodonosor, rei da Babilônia,",
+     "voz": "Nos seus dias, subiu Nabucodonosor, rei da Babilônia,"
+    },
+    {
+     "tela": "e Jeoaquim ficou sendo seu servo por três anos;",
+     "voz": "e Jeoaquim ficou sendo seu servo por três anos;"
+    },
+    {
+     "tela": "então, de novo, se rebelou contra ele.",
+     "voz": "então, de novo, se rebelou contra ele."
+    },
+    {
+     "tela": "Jeová enviou contra ele tropas dos caldeus, tropas dos siros,",
+     "voz": "Jeová enviou contra ele tropas dos caldeus, tropas dos siros,"
+    },
+    {
+     "tela": "tropas dos moabitas e tropas dos filhos de Amom e enviou-as contra Judá para o",
+     "voz": "tropas dos moabitas e tropas dos filhos de Amom e enviou-as contra Judá para o"
+    },
+    {
+     "tela": "destruírem, conforme a palavra que Jeová falou pelos profetas, seus servos.",
+     "voz": "destruírem, conforme a palavra que Jeová falou pelos profetas, seus servos."
+    },
+    {
+     "tela": "Foi, de fato, por ordem de Jeová que veio isso sobre Judá,",
+     "voz": "Foi, de fato, por ordem de Jeová que veio isso sobre Judá,"
+    },
+    {
+     "tela": "para o remover da sua presença, por causa de todos os pecados cometidos por Manassés,",
+     "voz": "para o remover da sua presença, por causa de todos os pecados cometidos por Manassés,"
+    },
+    {
+     "tela": "bem como por causa do sangue inocente que ele derramou,",
+     "voz": "bem como por causa do sangue inocente que ele derramou,"
+    },
+    {
+     "tela": "pois encheu a Jerusalém de sangue inocente. Jeová não quis perdoar.",
+     "voz": "pois encheu a Jerusalém de sangue inocente. Jeová não quis perdoar."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Jeoaquim e tudo o que ele fez não estão, porventura,",
+     "voz": "Ora, o restante dos atos de Jeoaquim e tudo o que ele fez não estão, porventura,"
+    },
+    {
+     "tela": "escritos nos Livros das Crônicas dos Reis de Judá?",
+     "voz": "escritos nos Livros das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "Adormeceu Jeoaquim com seus pais, e, em seu lugar, reinou seu filho Joaquim.",
+     "voz": "Adormeceu Jeoaquim com seus pais, e, em seu lugar, reinou seu filho Joaquim."
+    },
+    {
+     "tela": "O rei do Egito nunca mais saiu da sua terra,",
+     "voz": "O rei do Egito nunca mais saiu da sua terra,"
+    },
+    {
+     "tela": "porque o rei da Babilônia tinha tirado tudo o que pertencia ao rei do Egito,",
+     "voz": "porque o rei da Babilônia tinha tirado tudo o que pertencia ao rei do Egito,"
+    },
+    {
+     "tela": "desde a torrente do Egito até o rio Eufrates.",
+     "voz": "desde a torrente do Egito até o rio Eufrates."
+    },
+    {
+     "tela": "Joaquim tinha dezoito anos quando começou a reinar e reinou três meses em Jerusalém.",
+     "voz": "Joaquim tinha dezoito anos quando começou a reinar e reinou três meses em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Neústa, filha de Elnatã, de Jerusalém.",
+     "voz": "Sua mãe chamava-se Neústa, filha de Elnatã, de Jerusalém."
+    },
+    {
+     "tela": "Ele fez o mal à vista de Jeová, conforme tudo o que seu pai tinha feito.",
+     "voz": "Ele fez o mal à vista de Jeová, conforme tudo o que seu pai tinha feito."
+    },
+    {
+     "tela": "Nesse tempo, subiram os servos de Nabucodonosor, rei da Babilônia, a Jerusalém,",
+     "voz": "Nesse tempo, subiram os servos de Nabucodonosor, rei da Babilônia, a Jerusalém,"
+    },
+    {
+     "tela": "e a cidade foi sitiada.",
+     "voz": "e a cidade foi sitiada."
+    },
+    {
+     "tela": "Veio à cidade Nabucodonosor, rei da Babilônia, enquanto seus servos a sitiavam;",
+     "voz": "Veio à cidade Nabucodonosor, rei da Babilônia, enquanto seus servos a sitiavam;"
+    },
+    {
+     "tela": "e Joaquim, rei de Judá, saiu ao rei da Babilônia, com sua mãe, seus servos,",
+     "voz": "e Joaquim, rei de Judá, saiu ao rei da Babilônia, com sua mãe, seus servos,"
+    },
+    {
+     "tela": "seus príncipes e seus oficiais.",
+     "voz": "seus príncipes e seus oficiais."
+    },
+    {
+     "tela": "O rei da Babilônia o tomou preso no oitavo ano do seu reinado.",
+     "voz": "O rei da Babilônia o tomou preso no oitavo ano do seu reinado."
+    },
+    {
+     "tela": "Levou dali todos os tesouros da Casa de Jeová e os tesouros da casa do rei e,",
+     "voz": "Levou dali todos os tesouros da Casa de Jeová e os tesouros da casa do rei e,"
+    },
+    {
+     "tela": "como Jeová havia dito, despedaçou todos os vasos de ouro que Salomão, rei de Israel,",
+     "voz": "como Jeová havia dito, despedaçou todos os vasos de ouro que Salomão, rei de Israel,"
+    },
+    {
+     "tela": "tinha feito no templo de Jeová.",
+     "voz": "tinha feito no templo de Jeová."
+    },
+    {
+     "tela": "Transferiu toda Jerusalém, todos os príncipes e todos os ilustres em valor,",
+     "voz": "Transferiu toda Jerusalém, todos os príncipes e todos os ilustres em valor,"
+    },
+    {
+     "tela": "dez mil cativos, e todos os artífices e ferreiros;",
+     "voz": "dez mil cativos, e todos os artífices e ferreiros;"
+    },
+    {
+     "tela": "ninguém ficou senão os mais pobres dentre o povo da terra.",
+     "voz": "ninguém ficou senão os mais pobres dentre o povo da terra."
+    },
+    {
+     "tela": "Transferiu também a Joaquim para a Babilônia;",
+     "voz": "Transferiu também a Joaquim para a Babilônia;"
+    },
+    {
+     "tela": "a mãe do rei, suas mulheres, seus oficiais e os homens principais da terra,",
+     "voz": "a mãe do rei, suas mulheres, seus oficiais e os homens principais da terra,"
+    },
+    {
+     "tela": "ele os levou cativos de Jerusalém a Babilônia.",
+     "voz": "ele os levou cativos de Jerusalém a Babilônia."
+    },
+    {
+     "tela": "Todos os homens de valor em número de sete mil,",
+     "voz": "Todos os homens de valor em número de sete mil,"
+    },
+    {
+     "tela": "e os artífices e os ferreiros em número de mil, todos eles robustos e guerreiros,",
+     "voz": "e os artífices e os ferreiros em número de mil, todos eles robustos e guerreiros,"
+    },
+    {
+     "tela": "levou-os o rei da Babilônia cativos para a Babilônia.",
+     "voz": "levou-os o rei da Babilônia cativos para a Babilônia."
+    },
+    {
+     "tela": "O rei da Babilônia constituiu rei em lugar dele a Matanias, irmão de seu pai,",
+     "voz": "O rei da Babilônia constituiu rei em lugar dele a Matanias, irmão de seu pai,"
+    },
+    {
+     "tela": "e mudou-lhe o nome em Zedequias.",
+     "voz": "e mudou-lhe o nome em Zedequias."
+    },
+    {
+     "tela": "Zedequias tinha vinte e um anos quando começou a reinar e reinou onze anos em Jerusalém.",
+     "voz": "Zedequias tinha vinte e um anos quando começou a reinar e reinou onze anos em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Hamutal, filha de Jeremias, de Libna.",
+     "voz": "Sua mãe chamava-se Hamutal, filha de Jeremias, de Libna."
+    },
+    {
+     "tela": "Ele fez o mal à vista de Jeová, conforme tudo o que Joaquim fizera.",
+     "voz": "Ele fez o mal à vista de Jeová, conforme tudo o que Joaquim fizera."
+    },
+    {
+     "tela": "Pois, por causa da ira de Jeová,",
+     "voz": "Pois, por causa da ira de Jeová,"
+    },
+    {
+     "tela": "assim sucedeu em Jerusalém e em Judá até os ter lançado da sua presença.",
+     "voz": "assim sucedeu em Jerusalém e em Judá até os ter lançado da sua presença."
+    },
+    {
+     "tela": "Zedequias rebelou-se contra o rei da Babilônia.",
+     "voz": "Zedequias rebelou-se contra o rei da Babilônia."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 25, versículos 1 a 15",
+   "frases": [
+    {
+     "tela": "Aconteceu que, no ano nono do seu reinado, no décimo mês, aos dez dias do mês,",
+     "voz": "Aconteceu que, no ano nono do seu reinado, no décimo mês, aos dez dias do mês,"
+    },
+    {
+     "tela": "veio Nabucodonosor, rei da Babilônia, com todo o exército contra Jerusalém,",
+     "voz": "veio Nabucodonosor, rei da Babilônia, com todo o exército contra Jerusalém,"
+    },
+    {
+     "tela": "e acampou-se contra ela, e contra ela levantaram trincheiras ao redor.",
+     "voz": "e acampou-se contra ela, e contra ela levantaram trincheiras ao redor."
+    },
+    {
+     "tela": "A cidade ficou sitiada até o undécimo ano de Zedequias.",
+     "voz": "A cidade ficou sitiada até o undécimo ano de Zedequias."
+    },
+    {
+     "tela": "Aos nove dias do quarto mês, viu-se a cidade apertada de fome,",
+     "voz": "Aos nove dias do quarto mês, viu-se a cidade apertada de fome,"
+    },
+    {
+     "tela": "de modo que não havia pão para o povo da terra.",
+     "voz": "de modo que não havia pão para o povo da terra."
+    },
+    {
+     "tela": "Então, se abriu uma brecha na cidade e todos os homens de guerra fugiram de noite pelo",
+     "voz": "Então, se abriu uma brecha na cidade e todos os homens de guerra fugiram de noite pelo"
+    },
+    {
+     "tela": "caminho da porta entre os dois muros, a qual está junto ao jardim do rei (Ora,",
+     "voz": "caminho da porta entre os dois muros, a qual está junto ao jardim do rei (Ora,"
+    },
+    {
+     "tela": "os caldeus cercavam a cidade ao redor.);",
+     "voz": "os caldeus cercavam a cidade ao redor.);"
+    },
+    {
+     "tela": "e o rei fugiu pelo caminho da Arabá.",
+     "voz": "e o rei fugiu pelo caminho da Arabá."
+    },
+    {
+     "tela": "Mas o exército dos caldeus perseguiu ao rei e alcançou-o nas campinas de Jericó;",
+     "voz": "Mas o exército dos caldeus perseguiu ao rei e alcançou-o nas campinas de Jericó;"
+    },
+    {
+     "tela": "e todo o exército do rei foi disperso para longe dele.",
+     "voz": "e todo o exército do rei foi disperso para longe dele."
+    },
+    {
+     "tela": "Então, o tomaram preso e o levaram a Ribla, ao rei da Babilônia;",
+     "voz": "Então, o tomaram preso e o levaram a Ribla, ao rei da Babilônia;"
+    },
+    {
+     "tela": "e foi-lhe pronunciada a sentença.",
+     "voz": "e foi-lhe pronunciada a sentença."
+    },
+    {
+     "tela": "Mataram aos filhos de Zedequias à sua vista, vazaram-lhe os olhos,",
+     "voz": "Mataram aos filhos de Zedequias à sua vista, vazaram-lhe os olhos,"
+    },
+    {
+     "tela": "ataram-no com cadeias e levaram-no para a Babilônia.",
+     "voz": "ataram-no com cadeias e levaram-no para a Babilônia."
+    },
+    {
+     "tela": "Ora, no quinto mês, aos sete dias do mês, que era o décimo nono ano de Nabucodonosor,",
+     "voz": "Ora, no quinto mês, aos sete dias do mês, que era o décimo nono ano de Nabucodonosor,"
+    },
+    {
+     "tela": "rei da Babilônia, veio a Jerusalém Nebuzaradã, capitão da guarda, servo do rei da Babilônia.",
+     "voz": "rei da Babilônia, veio a Jerusalém Nebuzaradã, capitão da guarda, servo do rei da Babilônia."
+    },
+    {
+     "tela": "Queimou a Casa de Jeová e a casa do rei;",
+     "voz": "Queimou a Casa de Jeová e a casa do rei;"
+    },
+    {
+     "tela": "todas as casas de Jerusalém, todas as casas importantes, ele as entregou às chamas.",
+     "voz": "todas as casas de Jerusalém, todas as casas importantes, ele as entregou às chamas."
+    },
+    {
+     "tela": "Todo o exército dos caldeus que estava com o capitão da guarda deitou abaixo em roda os",
+     "voz": "Todo o exército dos caldeus que estava com o capitão da guarda deitou abaixo em roda os"
+    },
+    {
+     "tela": "muros de Jerusalém.",
+     "voz": "muros de Jerusalém."
+    },
+    {
+     "tela": "Nebuzaradã, capitão da guarda, transferiu o resto do povo que havia ficado na cidade,",
+     "voz": "Nebuzaradã, capitão da guarda, transferiu o resto do povo que havia ficado na cidade,"
+    },
+    {
+     "tela": "e os que se tinham desertado para o rei da Babilônia, e o resto da multidão;",
+     "voz": "e os que se tinham desertado para o rei da Babilônia, e o resto da multidão;"
+    },
+    {
+     "tela": "mas deixou alguns dos mais pobres da terra para serem vinheiros e lavradores.",
+     "voz": "mas deixou alguns dos mais pobres da terra para serem vinheiros e lavradores."
+    },
+    {
+     "tela": "Os caldeus despedaçaram as colunas de bronze,",
+     "voz": "Os caldeus despedaçaram as colunas de bronze,"
+    },
+    {
+     "tela": "as bases e o mar de bronze que estavam na Casa de Jeová e levaram o bronze para a Babilônia.",
+     "voz": "as bases e o mar de bronze que estavam na Casa de Jeová e levaram o bronze para a Babilônia."
+    },
+    {
+     "tela": "Levaram também as panelas, e as pás, e os apagadores, e as colheres,",
+     "voz": "Levaram também as panelas, e as pás, e os apagadores, e as colheres,"
+    },
+    {
+     "tela": "e todos os vasos de bronze de que usavam no ministério.",
+     "voz": "e todos os vasos de bronze de que usavam no ministério."
+    },
+    {
+     "tela": "Levou o capitão da guarda os braseiros e as bacias, o que era de ouro e o que era de prata,",
+     "voz": "Levou o capitão da guarda os braseiros e as bacias, o que era de ouro e o que era de prata,"
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 25, versículos 16 a 30",
+   "frases": [
+    {
+     "tela": "as duas colunas, um mar e as bases que Salomão tinha feito para a Casa de Jeová;",
+     "voz": "as duas colunas, um mar e as bases que Salomão tinha feito para a Casa de Jeová;"
+    },
+    {
+     "tela": "o bronze de todos esses vasos não foi pesado.",
+     "voz": "o bronze de todos esses vasos não foi pesado."
+    },
+    {
+     "tela": "A altura duma coluna era de dezoito cúbitos, e sobre ela havia um capitel de bronze.",
+     "voz": "A altura duma coluna era de dezoito cúbitos, e sobre ela havia um capitel de bronze."
+    },
+    {
+     "tela": "O capitel tinha três cúbitos de alto;",
+     "voz": "O capitel tinha três cúbitos de alto;"
+    },
+    {
+     "tela": "e uma rede e romãs, sobre o capitel ao redor, tudo de bronze;",
+     "voz": "e uma rede e romãs, sobre o capitel ao redor, tudo de bronze;"
+    },
+    {
+     "tela": "semelhante a esta era a outra coluna com a rede.",
+     "voz": "semelhante a esta era a outra coluna com a rede."
+    },
+    {
+     "tela": "Levou também o capitão da guarda a Seraías, sumo sacerdote, e a Sofonias,",
+     "voz": "Levou também o capitão da guarda a Seraías, sumo sacerdote, e a Sofonias,"
+    },
+    {
+     "tela": "segundo sacerdote, e aos três guardas do vestíbulo.",
+     "voz": "segundo sacerdote, e aos três guardas do vestíbulo."
+    },
+    {
+     "tela": "Da cidade levou a um oficial que tinha a seu cargo a gente da guerra,",
+     "voz": "Da cidade levou a um oficial que tinha a seu cargo a gente da guerra,"
+    },
+    {
+     "tela": "e a cinco homens dos que assistiam ao rei e que se achavam na cidade, e ao escriba,",
+     "voz": "e a cinco homens dos que assistiam ao rei e que se achavam na cidade, e ao escriba,"
+    },
+    {
+     "tela": "capitão do exército, que registrava o povo da terra,",
+     "voz": "capitão do exército, que registrava o povo da terra,"
+    },
+    {
+     "tela": "e a sessenta homens do povo da terra que se achavam na cidade.",
+     "voz": "e a sessenta homens do povo da terra que se achavam na cidade."
+    },
+    {
+     "tela": "Tomando-os Nebuzaradã, capitão da guarda, levou-os ao rei da Babilônia, a Ribla.",
+     "voz": "Tomando-os Nebuzaradã, capitão da guarda, levou-os ao rei da Babilônia, a Ribla."
+    },
+    {
+     "tela": "O rei da Babilônia os feriu e matou em Ribla, na terra de Hamate.",
+     "voz": "O rei da Babilônia os feriu e matou em Ribla, na terra de Hamate."
+    },
+    {
+     "tela": "Assim, Judá foi levado cativo para fora da sua terra.",
+     "voz": "Assim, Judá foi levado cativo para fora da sua terra."
+    },
+    {
+     "tela": "Quanto ao povo que tinha ficado na terra de Judá, que Nabucodonosor, rei da Babilônia,",
+     "voz": "Quanto ao povo que tinha ficado na terra de Judá, que Nabucodonosor, rei da Babilônia,"
+    },
+    {
+     "tela": "tinha deixado, este o pôs sob o governo de Gedalias, filho de Aicão, filho de Safã.",
+     "voz": "tinha deixado, este o pôs sob o governo de Gedalias, filho de Aicão, filho de Safã."
+    },
+    {
+     "tela": "Ora, ouvindo todos os capitães das forças com seus homens que o rei da Babilônia havia",
+     "voz": "Ora, ouvindo todos os capitães das forças com seus homens que o rei da Babilônia havia"
+    },
+    {
+     "tela": "posto por governador a Gedalias, vieram ter com este a Mispa, a saber, Ismael,",
+     "voz": "posto por governador a Gedalias, vieram ter com este a Mispa, a saber, Ismael,"
+    },
+    {
+     "tela": "filho de Netanias, Joanã, filho de Careá, Seraías, filho de Tanumete, netofatita,",
+     "voz": "filho de Netanias, Joanã, filho de Careá, Seraías, filho de Tanumete, netofatita,"
+    },
+    {
+     "tela": "e Jazanias, filho do maacatita, eles e seus homens.",
+     "voz": "e Jazanias, filho do maacatita, eles e seus homens."
+    },
+    {
+     "tela": "Gedalias jurou-lhes, a eles e aos seus homens, e disse-lhes:",
+     "voz": "Gedalias jurou-lhes, a eles e aos seus homens, e disse-lhes:"
+    },
+    {
+     "tela": "Não tenhais medo por causa dos servos dos caldeus.",
+     "voz": "Não tenhais medo por causa dos servos dos caldeus."
+    },
+    {
+     "tela": "Ficai na terra, e servi ao rei da Babilônia, e vos dareis bem.",
+     "voz": "Ficai na terra, e servi ao rei da Babilônia, e vos dareis bem."
+    },
+    {
+     "tela": "Sucedeu, porém, no sétimo mês que Ismael, filho de Netanias, filho de Elisama,",
+     "voz": "Sucedeu, porém, no sétimo mês que Ismael, filho de Netanias, filho de Elisama,"
+    },
+    {
+     "tela": "de sangue real, veio com dez homens, e feriram a Gedalias, de maneira que ele morreu,",
+     "voz": "de sangue real, veio com dez homens, e feriram a Gedalias, de maneira que ele morreu,"
+    },
+    {
+     "tela": "e aos judeus, e aos caldeus que com ele estavam em Mispa.",
+     "voz": "e aos judeus, e aos caldeus que com ele estavam em Mispa."
+    },
+    {
+     "tela": "Levantando-se todo o povo, tanto pequenos como grandes,",
+     "voz": "Levantando-se todo o povo, tanto pequenos como grandes,"
+    },
+    {
+     "tela": "e os capitães das forças foram ao Egito, pois tiveram medo dos caldeus.",
+     "voz": "e os capitães das forças foram ao Egito, pois tiveram medo dos caldeus."
+    },
+    {
+     "tela": "No trigésimo sétimo ano do cativeiro de Joaquim, rei de Judá,",
+     "voz": "No trigésimo sétimo ano do cativeiro de Joaquim, rei de Judá,"
+    },
+    {
+     "tela": "no dia vinte e sete do duodécimo mês, Evil-Merodaque, rei da Babilônia,",
+     "voz": "no dia vinte e sete do duodécimo mês, Evil-Merodaque, rei da Babilônia,"
+    },
+    {
+     "tela": "no ano em que começou a reinar, levantou a cabeça de Joaquim, rei de Judá, tirando-o da prisão.",
+     "voz": "no ano em que começou a reinar, levantou a cabeça de Joaquim, rei de Judá, tirando-o da prisão."
+    },
+    {
+     "tela": "Falou-lhe benignamente, pôs o seu trono acima do trono dos que estavam com ele em",
+     "voz": "Falou-lhe benignamente, pôs o seu trono acima do trono dos que estavam com ele em"
+    },
+    {
+     "tela": "Babilônia e fez-lhe mudar os vestidos de prisão.",
+     "voz": "Babilônia e fez-lhe mudar os vestidos de prisão."
+    },
+    {
+     "tela": "Joaquim comeu pão da mesa real todos os dias da sua vida.",
+     "voz": "Joaquim comeu pão da mesa real todos os dias da sua vida."
+    },
+    {
+     "tela": "O rei proveu a sua subsistência, dando-lhe uma pensão diária,",
+     "voz": "O rei proveu a sua subsistência, dando-lhe uma pensão diária,"
+    },
+    {
+     "tela": "durante todos os dias da sua vida.",
+     "voz": "durante todos os dias da sua vida."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Ao longo destas vinte lições, acompanhamos a história dos reis de Israel e de Judá.",
+     "voz": "Ao longo destas vinte lições, acompanhamos a história dos reis de Israel e de Judá."
+    },
+    {
+     "tela": "Agora chegamos ao final. O reino do Norte já tinha caído.",
+     "voz": "Agora chegamos ao final. O reino do Norte já tinha caído."
+    },
+    {
+     "tela": "Em Judá, depois de Josias, vieram reis que fizeram o mal.",
+     "voz": "Em Judá, depois de Josias, vieram reis que fizeram o mal."
+    },
+    {
+     "tela": "Deus tinha avisado muitas vezes pelos profetas, mas o povo não quis ouvir.",
+     "voz": "Deus tinha avisado muitas vezes pelos profetas, mas o povo não quis ouvir."
+    },
+    {
+     "tela": "Então Nabucodonosor, rei da Babilônia, veio contra Jerusalém.",
+     "voz": "Então Nabucodonosor, rei da Babilônia, veio contra Jerusalém."
+    },
+    {
+     "tela": "Primeiro levou o rei Joaquim, os príncipes, os soldados, os artesãos e os tesouros do templo.",
+     "voz": "Primeiro levou o rei Joaquim, os príncipes, os soldados, os artesãos e os tesouros do templo."
+    },
+    {
+     "tela": "Depois colocou Zedequias como rei.",
+     "voz": "Depois colocou Zedequias como rei."
+    },
+    {
+     "tela": "Zedequias também fez o mal e se rebelou contra a Babilônia.",
+     "voz": "Zedequias também fez o mal e se rebelou contra a Babilônia."
+    },
+    {
+     "tela": "O exército babilônico cercou Jerusalém, e houve uma grande fome na cidade.",
+     "voz": "O exército babilônico cercou Jerusalém, e houve uma grande fome na cidade."
+    },
+    {
+     "tela": "Por fim, os muros foram rompidos.",
+     "voz": "Por fim, os muros foram rompidos."
+    },
+    {
+     "tela": "Zedequias tentou fugir de noite, mas foi preso.",
+     "voz": "Zedequias tentou fugir de noite, mas foi preso."
+    },
+    {
+     "tela": "Os babilônios queimaram o templo do Senhor, o palácio e as casas de Jerusalém,",
+     "voz": "Os babilônios queimaram o templo do Senhor, o palácio e as casas de Jerusalém,"
+    },
+    {
+     "tela": "e derrubaram os muros.",
+     "voz": "e derrubaram os muros."
+    },
+    {
+     "tela": "As grandes colunas de bronze e os utensílios do templo foram levados para a Babilônia.",
+     "voz": "As grandes colunas de bronze e os utensílios do templo foram levados para a Babilônia."
+    },
+    {
+     "tela": "A maior parte do povo foi levada para o exílio,",
+     "voz": "A maior parte do povo foi levada para o exílio,"
+    },
+    {
+     "tela": "e só os mais pobres ficaram na terra para cuidar das vinhas e dos campos.",
+     "voz": "e só os mais pobres ficaram na terra para cuidar das vinhas e dos campos."
+    },
+    {
+     "tela": "Mas o livro termina com uma luz.",
+     "voz": "Mas o livro termina com uma luz."
+    },
+    {
+     "tela": "Trinta e sete anos depois, o novo rei da Babilônia tirou Joaquim da prisão,",
+     "voz": "Trinta e sete anos depois, o novo rei da Babilônia tirou Joaquim da prisão,"
+    },
+    {
+     "tela": "falou com ele com bondade, deu-lhe roupas novas e um lugar de honra à sua mesa,",
+     "voz": "falou com ele com bondade, deu-lhe roupas novas e um lugar de honra à sua mesa,"
+    },
+    {
+     "tela": "todos os dias da sua vida.",
+     "voz": "todos os dias da sua vida."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus é paciente, mas também é justo.",
+     "voz": "Aprendemos que Deus é paciente, mas também é justo."
+    },
+    {
+     "tela": "Durante gerações, ele enviou profetas, chamando o povo ao arrependimento.",
+     "voz": "Durante gerações, ele enviou profetas, chamando o povo ao arrependimento."
+    },
+    {
+     "tela": "Quando o povo endureceu o coração, veio o juízo que Deus tinha anunciado.",
+     "voz": "Quando o povo endureceu o coração, veio o juízo que Deus tinha anunciado."
+    },
+    {
+     "tela": "Deus cumpre a sua Palavra, tanto quando promete bênção como quando avisa do castigo.",
+     "voz": "Deus cumpre a sua Palavra, tanto quando promete bênção como quando avisa do castigo."
+    },
+    {
+     "tela": "Aprendemos que nenhum símbolo religioso substitui a obediência.",
+     "voz": "Aprendemos que nenhum símbolo religioso substitui a obediência."
+    },
+    {
+     "tela": "O povo achava que estava seguro só porque tinha o templo, mas Deus quer um coração que obedece.",
+     "voz": "O povo achava que estava seguro só porque tinha o templo, mas Deus quer um coração que obedece."
+    },
+    {
+     "tela": "E aprendemos que, mesmo no juízo, Deus guarda esperança para o seu povo.",
+     "voz": "E aprendemos que, mesmo no juízo, Deus guarda esperança para o seu povo."
+    },
+    {
+     "tela": "A família de Davi não foi apagada.",
+     "voz": "A família de Davi não foi apagada."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "O templo de Jerusalém foi destruído, mas Jesus disse:",
+     "voz": "O templo de Jerusalém foi destruído, mas Jesus disse:"
+    },
+    {
+     "tela": "destruam este templo, e em três dias eu o levantarei.",
+     "voz": "destruam este templo, e em três dias eu o levantarei."
+    },
+    {
+     "tela": "Ele falava do seu próprio corpo.",
+     "voz": "Ele falava do seu próprio corpo."
+    },
+    {
+     "tela": "Jesus é o verdadeiro templo, o lugar onde Deus e as pessoas se encontram.",
+     "voz": "Jesus é o verdadeiro templo, o lugar onde Deus e as pessoas se encontram."
+    },
+    {
+     "tela": "Joaquim era descendente de Davi e foi tirado da prisão e colocado à mesa do rei.",
+     "voz": "Joaquim era descendente de Davi e foi tirado da prisão e colocado à mesa do rei."
+    },
+    {
+     "tela": "Esse pequeno final aponta para Jesus, o Filho de Davi,",
+     "voz": "Esse pequeno final aponta para Jesus, o Filho de Davi,"
+    },
+    {
+     "tela": "que veio tirar os prisioneiros das trevas.",
+     "voz": "que veio tirar os prisioneiros das trevas."
+    },
+    {
+     "tela": "Em Jesus, nós, que éramos prisioneiros do pecado, recebemos roupas novas, a sua justiça,",
+     "voz": "Em Jesus, nós, que éramos prisioneiros do pecado, recebemos roupas novas, a sua justiça,"
+    },
+    {
+     "tela": "e um lugar à mesa do Rei, para sempre.",
+     "voz": "e um lugar à mesa do Rei, para sempre."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Ouça a voz de Deus enquanto é tempo.",
+     "voz": "Ouça a voz de Deus enquanto é tempo."
+    },
+    {
+     "tela": "Não endureça o coração diante dos avisos da Palavra.",
+     "voz": "Não endureça o coração diante dos avisos da Palavra."
+    },
+    {
+     "tela": "Não confie em coisas religiosas, mas no Senhor, com uma vida de obediência e amor.",
+     "voz": "Não confie em coisas religiosas, mas no Senhor, com uma vida de obediência e amor."
+    },
+    {
+     "tela": "E se você se sente num exílio, longe de casa, sozinho, doente ou cansado,",
+     "voz": "E se você se sente num exílio, longe de casa, sozinho, doente ou cansado,"
+    },
+    {
+     "tela": "lembre-se do final desta história:",
+     "voz": "lembre-se do final desta história:"
+    },
+    {
+     "tela": "Deus não esquece os seus.",
+     "voz": "Deus não esquece os seus."
+    },
+    {
+     "tela": "Em Jesus, há sempre esperança, e um dia sentaremos à mesa do Rei.",
+     "voz": "Em Jesus, há sempre esperança, e um dia sentaremos à mesa do Rei."
+    },
+    {
+     "tela": "Que estas vinte lições nos ajudem a ser fiéis até o fim.",
+     "voz": "Que estas vinte lições nos ajudem a ser fiéis até o fim."
+    }
+   ]
+  }
+ ]
+}

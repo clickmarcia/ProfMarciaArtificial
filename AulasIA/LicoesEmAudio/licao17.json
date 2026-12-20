@@ -1,0 +1,751 @@
+{
+ "numero": 17,
+ "titulo": "Rei Ezequias: fidelidade e idolatria",
+ "referencia": "2 Reis 18.1 a 19.19",
+ "autor": "autor não identificado na revista",
+ "resumo": "Ezequias derrubou os ídolos e confiou no Senhor. Cercado pela Assíria, levou a carta de ameaça ao templo e a abriu diante de Deus em oração.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o rei Ezequias de Judá ajoelhado no templo de Jerusalém, com uma carta aberta estendida diante do altar, rosto em oração humilde; luz suave entrando pelas colunas; ao fundo, pela porta, as muralhas da cidade. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "2 Reis 18, versículos 1 a 19",
+   "frases": [
+    {
+     "tela": "No terceiro ano de Oseias, filho de Elá, rei de Israel, começou a reinar Ezequias,",
+     "voz": "No terceiro ano de Oseias, filho de Elá, rei de Israel, começou a reinar Ezequias,"
+    },
+    {
+     "tela": "filho de Acaz, rei de Judá.",
+     "voz": "filho de Acaz, rei de Judá."
+    },
+    {
+     "tela": "Tinha vinte e cinco anos quando começou a reinar e reinou vinte e nove anos em Jerusalém.",
+     "voz": "Tinha vinte e cinco anos quando começou a reinar e reinou vinte e nove anos em Jerusalém."
+    },
+    {
+     "tela": "Sua mãe chamava-se Abi, filha de Zacarias.",
+     "voz": "Sua mãe chamava-se Abi, filha de Zacarias."
+    },
+    {
+     "tela": "Ele fez o que era reto aos olhos de Jeová, segundo o que tinha feito Davi, seu pai.",
+     "voz": "Ele fez o que era reto aos olhos de Jeová, segundo o que tinha feito Davi, seu pai."
+    },
+    {
+     "tela": "Tirou os altos, quebrou as colunas, deitou abaixo a Aserá,",
+     "voz": "Tirou os altos, quebrou as colunas, deitou abaixo a Aserá,"
+    },
+    {
+     "tela": "fez em pedaços a serpente de cobre que Moisés tinha feito (porque até esses dias os",
+     "voz": "fez em pedaços a serpente de cobre que Moisés tinha feito (porque até esses dias os"
+    },
+    {
+     "tela": "filhos de Israel lhe queimavam incenso) e chamou-lhe Neustã.",
+     "voz": "filhos de Israel lhe queimavam incenso) e chamou-lhe Neustã."
+    },
+    {
+     "tela": "Confiou em Jeová, Deus de Israel, de modo que, depois dele, não houve,",
+     "voz": "Confiou em Jeová, Deus de Israel, de modo que, depois dele, não houve,"
+    },
+    {
+     "tela": "dentre todos os reis de Judá, quem lhe fosse semelhante, nem entre os que foram antes dele.",
+     "voz": "dentre todos os reis de Judá, quem lhe fosse semelhante, nem entre os que foram antes dele."
+    },
+    {
+     "tela": "Pois se apegou a Jeová, não se apartou dele,",
+     "voz": "Pois se apegou a Jeová, não se apartou dele,"
+    },
+    {
+     "tela": "mas guardou os mandamentos que Jeová ordenou a Moisés. Jeová era com ele;",
+     "voz": "mas guardou os mandamentos que Jeová ordenou a Moisés. Jeová era com ele;"
+    },
+    {
+     "tela": "para onde quer que saía, prosperava.",
+     "voz": "para onde quer que saía, prosperava."
+    },
+    {
+     "tela": "Rebelou-se contra o rei da Assíria e não o serviu.",
+     "voz": "Rebelou-se contra o rei da Assíria e não o serviu."
+    },
+    {
+     "tela": "Ele feriu os filisteus até Gaza, e os seus termos,",
+     "voz": "Ele feriu os filisteus até Gaza, e os seus termos,"
+    },
+    {
+     "tela": "desde a torre das atalaias até a cidade fortificada.",
+     "voz": "desde a torre das atalaias até a cidade fortificada."
+    },
+    {
+     "tela": "No quarto ano do rei Ezequias, que era o sétimo ano de Oseias, filho de Elá,",
+     "voz": "No quarto ano do rei Ezequias, que era o sétimo ano de Oseias, filho de Elá,"
+    },
+    {
+     "tela": "rei de Israel, subiu Salmaneser, rei da Assíria, contra Samaria e a sitiou.",
+     "voz": "rei de Israel, subiu Salmaneser, rei da Assíria, contra Samaria e a sitiou."
+    },
+    {
+     "tela": "Ao cabo de três anos, tomaram-na;",
+     "voz": "Ao cabo de três anos, tomaram-na;"
+    },
+    {
+     "tela": "isto é, no sexto ano de Ezequias, que era o ano nono de Oseias, rei de Israel,",
+     "voz": "isto é, no sexto ano de Ezequias, que era o ano nono de Oseias, rei de Israel,"
+    },
+    {
+     "tela": "foi Samaria tomada.",
+     "voz": "foi Samaria tomada."
+    },
+    {
+     "tela": "O rei da Assíria transferiu a Israel para Assíria, e pô-los em Hala, junto a Habor,",
+     "voz": "O rei da Assíria transferiu a Israel para Assíria, e pô-los em Hala, junto a Habor,"
+    },
+    {
+     "tela": "rio de Gozã, e nas cidades dos medos;",
+     "voz": "rio de Gozã, e nas cidades dos medos;"
+    },
+    {
+     "tela": "porque não obedeceram à voz de Jeová, seu Deus, mas transgrediram a sua aliança,",
+     "voz": "porque não obedeceram à voz de Jeová, seu Deus, mas transgrediram a sua aliança,"
+    },
+    {
+     "tela": "a saber, tudo o que Moisés, servo de Jeová, ordenou, e não o quiseram ouvir, nem observar.",
+     "voz": "a saber, tudo o que Moisés, servo de Jeová, ordenou, e não o quiseram ouvir, nem observar."
+    },
+    {
+     "tela": "No décimo quarto ano do rei Ezequias, subiu Senaqueribe, rei da Assíria,",
+     "voz": "No décimo quarto ano do rei Ezequias, subiu Senaqueribe, rei da Assíria,"
+    },
+    {
+     "tela": "contra todas as cidades fortificadas de Judá e tomou-as.",
+     "voz": "contra todas as cidades fortificadas de Judá e tomou-as."
+    },
+    {
+     "tela": "Ezequias, rei de Judá, enviou ao rei da Assíria, a Laquis, mensageiros que lhe dissessem:",
+     "voz": "Ezequias, rei de Judá, enviou ao rei da Assíria, a Laquis, mensageiros que lhe dissessem:"
+    },
+    {
+     "tela": "Estou em culpa; retira-te de mim;",
+     "voz": "Estou em culpa; retira-te de mim;"
+    },
+    {
+     "tela": "suportarei tudo o que me impuseres.",
+     "voz": "suportarei tudo o que me impuseres."
+    },
+    {
+     "tela": "O rei da Assíria, então, impôs a Ezequias, rei de Judá,",
+     "voz": "O rei da Assíria, então, impôs a Ezequias, rei de Judá,"
+    },
+    {
+     "tela": "trezentos talentos de prata e trinta talentos de ouro.",
+     "voz": "trezentos talentos de prata e trinta talentos de ouro."
+    },
+    {
+     "tela": "Ezequias deu-lhe toda a prata que se achou na Casa de Jeová e nos tesouros da casa do rei.",
+     "voz": "Ezequias deu-lhe toda a prata que se achou na Casa de Jeová e nos tesouros da casa do rei."
+    },
+    {
+     "tela": "Nesse tempo, cortou Ezequias o ouro das portas do templo de Jeová e das colunas que",
+     "voz": "Nesse tempo, cortou Ezequias o ouro das portas do templo de Jeová e das colunas que"
+    },
+    {
+     "tela": "Ezequias, rei de Judá, tinha forrado, e o deu ao rei da Assíria.",
+     "voz": "Ezequias, rei de Judá, tinha forrado, e o deu ao rei da Assíria."
+    },
+    {
+     "tela": "O rei da Assíria enviou, de Laquis, Tartã, Rabe-Saris e Rabsaqué,",
+     "voz": "O rei da Assíria enviou, de Laquis, Tartã, Rabe-Saris e Rabsaqué,"
+    },
+    {
+     "tela": "com um grande exército, ao rei Ezequias, a Jerusalém.",
+     "voz": "com um grande exército, ao rei Ezequias, a Jerusalém."
+    },
+    {
+     "tela": "Subiram e foram a Jerusalém.",
+     "voz": "Subiram e foram a Jerusalém."
+    },
+    {
+     "tela": "Tendo subido, vieram e pararam junto ao aqueduto da piscina superior que está no caminho",
+     "voz": "Tendo subido, vieram e pararam junto ao aqueduto da piscina superior que está no caminho"
+    },
+    {
+     "tela": "do campo do lavandeiro.",
+     "voz": "do campo do lavandeiro."
+    },
+    {
+     "tela": "Tendo eles chamado o rei, saíram-lhes ao encontro Eliaquim, filho de Hilquias, mordomo,",
+     "voz": "Tendo eles chamado o rei, saíram-lhes ao encontro Eliaquim, filho de Hilquias, mordomo,"
+    },
+    {
+     "tela": "e Sebna, secretário, e Joá, filho de Asafe, cronista mor. Disse-lhes Rabsaqué:",
+     "voz": "e Sebna, secretário, e Joá, filho de Asafe, cronista mor. Disse-lhes Rabsaqué:"
+    },
+    {
+     "tela": "Dizei a Ezequias: Assim diz o grande rei, o rei da Assíria:",
+     "voz": "Dizei a Ezequias: Assim diz o grande rei, o rei da Assíria:"
+    },
+    {
+     "tela": "Que confiança é essa em que te estribas?",
+     "voz": "Que confiança é essa em que te estribas?"
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 18, versículos 20 a 37",
+   "frases": [
+    {
+     "tela": "Dizes (são, porém, palavras vãs):",
+     "voz": "Dizes (são, porém, palavras vãs):"
+    },
+    {
+     "tela": "Há conselho e poder para a guerra.",
+     "voz": "Há conselho e poder para a guerra."
+    },
+    {
+     "tela": "Em quem, pois, agora confias, para que te tenhas rebelado contra mim?",
+     "voz": "Em quem, pois, agora confias, para que te tenhas rebelado contra mim?"
+    },
+    {
+     "tela": "Eis que agora confias no bordão dessa cana esmagada, que é o Egito,",
+     "voz": "Eis que agora confias no bordão dessa cana esmagada, que é o Egito,"
+    },
+    {
+     "tela": "sobre o qual se o homem se firmar, se lhe meterá pela mão e a traspassará;",
+     "voz": "sobre o qual se o homem se firmar, se lhe meterá pela mão e a traspassará;"
+    },
+    {
+     "tela": "assim é Faraó, rei do Egito, para todos os que nele confiam. Mas, se me disserdes:",
+     "voz": "assim é Faraó, rei do Egito, para todos os que nele confiam. Mas, se me disserdes:"
+    },
+    {
+     "tela": "Confiamos em Jeová, nosso Deus, não é este aquele cujos altos e altares Ezequias demolia",
+     "voz": "Confiamos em Jeová, nosso Deus, não é este aquele cujos altos e altares Ezequias demolia"
+    },
+    {
+     "tela": "e disse a Judá e a Jerusalém:",
+     "voz": "e disse a Judá e a Jerusalém:"
+    },
+    {
+     "tela": "Diante deste altar adorareis em Jerusalém?",
+     "voz": "Diante deste altar adorareis em Jerusalém?"
+    },
+    {
+     "tela": "Agora, faze um convênio com o rei da Assíria, meu amo, e dar-te-ei dois mil cavalos,",
+     "voz": "Agora, faze um convênio com o rei da Assíria, meu amo, e dar-te-ei dois mil cavalos,"
+    },
+    {
+     "tela": "se da tua parte puderes achar homens para os montar.",
+     "voz": "se da tua parte puderes achar homens para os montar."
+    },
+    {
+     "tela": "Como poderias repelir um só capitão dos menores dos servos do meu amo?",
+     "voz": "Como poderias repelir um só capitão dos menores dos servos do meu amo?"
+    },
+    {
+     "tela": "Confias no Egito para obteres cavalos e carros.",
+     "voz": "Confias no Egito para obteres cavalos e carros."
+    },
+    {
+     "tela": "É, porventura, sem a vontade de Jeová que subi contra este lugar para o destruir?",
+     "voz": "É, porventura, sem a vontade de Jeová que subi contra este lugar para o destruir?"
+    },
+    {
+     "tela": "Jeová disse-me: Sobe contra esta terra e destrói-a.",
+     "voz": "Jeová disse-me: Sobe contra esta terra e destrói-a."
+    },
+    {
+     "tela": "Então, disseram Eliaquim, filho de Hilquias, e Sebna, e Joá a Rabsaqué:",
+     "voz": "Então, disseram Eliaquim, filho de Hilquias, e Sebna, e Joá a Rabsaqué:"
+    },
+    {
+     "tela": "Rogamos-te que fales aos teus servos na língua aramaica, pois nós a entendemos;",
+     "voz": "Rogamos-te que fales aos teus servos na língua aramaica, pois nós a entendemos;"
+    },
+    {
+     "tela": "não nos fales na língua dos judeus aos ouvidos do povo que está em cima do muro.",
+     "voz": "não nos fales na língua dos judeus aos ouvidos do povo que está em cima do muro."
+    },
+    {
+     "tela": "Mas Rabsaqué respondeu-lhes:",
+     "voz": "Mas Rabsaqué respondeu-lhes:"
+    },
+    {
+     "tela": "Enviou-me, porventura, meu amo a teu amo e a ti para falar estas palavras?",
+     "voz": "Enviou-me, porventura, meu amo a teu amo e a ti para falar estas palavras?"
+    },
+    {
+     "tela": "Não me enviou aos homens que estão sentados em cima do muro,",
+     "voz": "Não me enviou aos homens que estão sentados em cima do muro,"
+    },
+    {
+     "tela": "para que juntamente convosco comam o seu excremento e bebam a sua urina?",
+     "voz": "para que juntamente convosco comam o seu excremento e bebam a sua urina?"
+    },
+    {
+     "tela": "Rabsaqué pôs-se em pé, e gritou em alta voz na língua dos judeus, e falou:",
+     "voz": "Rabsaqué pôs-se em pé, e gritou em alta voz na língua dos judeus, e falou:"
+    },
+    {
+     "tela": "Ouvi a palavra do grande rei, do rei da Assíria. Assim diz o rei:",
+     "voz": "Ouvi a palavra do grande rei, do rei da Assíria. Assim diz o rei:"
+    },
+    {
+     "tela": "Não vos engane Ezequias, porque não vos poderá livrar da sua mão,",
+     "voz": "Não vos engane Ezequias, porque não vos poderá livrar da sua mão,"
+    },
+    {
+     "tela": "nem tampouco vos faça Ezequias confiar em Jeová, dizendo:",
+     "voz": "nem tampouco vos faça Ezequias confiar em Jeová, dizendo:"
+    },
+    {
+     "tela": "Jeová, na verdade, nos livrará, e esta cidade não será entregue nas mãos do rei da Assíria.",
+     "voz": "Jeová, na verdade, nos livrará, e esta cidade não será entregue nas mãos do rei da Assíria."
+    },
+    {
+     "tela": "Não deis ouvidos a Ezequias, pois assim diz o rei da Assíria:",
+     "voz": "Não deis ouvidos a Ezequias, pois assim diz o rei da Assíria:"
+    },
+    {
+     "tela": "Fazei pazes comigo e saí para mim;",
+     "voz": "Fazei pazes comigo e saí para mim;"
+    },
+    {
+     "tela": "coma cada um de vós da sua vinha e da sua figueira,",
+     "voz": "coma cada um de vós da sua vinha e da sua figueira,"
+    },
+    {
+     "tela": "e beba cada um as águas da sua cisterna,",
+     "voz": "e beba cada um as águas da sua cisterna,"
+    },
+    {
+     "tela": "até que eu venha e vos transfira para uma terra que é semelhante à vossa terra,",
+     "voz": "até que eu venha e vos transfira para uma terra que é semelhante à vossa terra,"
+    },
+    {
+     "tela": "terra de trigo e de mosto, terra de pão e de vinhas,",
+     "voz": "terra de trigo e de mosto, terra de pão e de vinhas,"
+    },
+    {
+     "tela": "terra de azeite de oliveira e de mel, para que vivais e não morrais.",
+     "voz": "terra de azeite de oliveira e de mel, para que vivais e não morrais."
+    },
+    {
+     "tela": "Não deis ouvidos a Ezequias, porque vos engana, dizendo: Jeová nos livrará.",
+     "voz": "Não deis ouvidos a Ezequias, porque vos engana, dizendo: Jeová nos livrará."
+    },
+    {
+     "tela": "Acaso, qualquer dos deuses das nações pôde jamais livrar a sua terra das mãos do rei da",
+     "voz": "Acaso, qualquer dos deuses das nações pôde jamais livrar a sua terra das mãos do rei da"
+    },
+    {
+     "tela": "Assíria? Onde estão os deuses de Hamate e de Arpade?",
+     "voz": "Assíria? Onde estão os deuses de Hamate e de Arpade?"
+    },
+    {
+     "tela": "Onde estão os deuses de Sefarvaim, de Hena e de Iva?",
+     "voz": "Onde estão os deuses de Sefarvaim, de Hena e de Iva?"
+    },
+    {
+     "tela": "Livraram eles da minha mão a Samaria?",
+     "voz": "Livraram eles da minha mão a Samaria?"
+    },
+    {
+     "tela": "Quais são entre todos os deuses das terras os que livraram da minha mão a sua terra,",
+     "voz": "Quais são entre todos os deuses das terras os que livraram da minha mão a sua terra,"
+    },
+    {
+     "tela": "para que Jeová possa livrar da minha mão a Jerusalém?",
+     "voz": "para que Jeová possa livrar da minha mão a Jerusalém?"
+    },
+    {
+     "tela": "O povo, porém, ficou calado e não lhe respondeu palavra, pois o rei ordenou, dizendo:",
+     "voz": "O povo, porém, ficou calado e não lhe respondeu palavra, pois o rei ordenou, dizendo:"
+    },
+    {
+     "tela": "Não lhe respondais.",
+     "voz": "Não lhe respondais."
+    },
+    {
+     "tela": "Então, rasgados os vestidos, vieram Eliaquim, filho de Hilquias, mordomo, e Sebna,",
+     "voz": "Então, rasgados os vestidos, vieram Eliaquim, filho de Hilquias, mordomo, e Sebna,"
+    },
+    {
+     "tela": "secretário, e Joá, filho de Asafe, cronista mor,",
+     "voz": "secretário, e Joá, filho de Asafe, cronista mor,"
+    },
+    {
+     "tela": "ter com Ezequias e lhe referiram as palavras de Rabsaqué.",
+     "voz": "ter com Ezequias e lhe referiram as palavras de Rabsaqué."
+    }
+   ]
+  },
+  {
+   "t": "2 Reis 19, versículos 1 a 19",
+   "frases": [
+    {
+     "tela": "O que tendo ouvido o rei Ezequias, rasgou os seus vestidos,",
+     "voz": "O que tendo ouvido o rei Ezequias, rasgou os seus vestidos,"
+    },
+    {
+     "tela": "cobriu-se de saco e entrou na Casa de Jeová.",
+     "voz": "cobriu-se de saco e entrou na Casa de Jeová."
+    },
+    {
+     "tela": "Enviou Eliaquim, mordomo, e Sebna, secretário, e os anciãos dos sacerdotes,",
+     "voz": "Enviou Eliaquim, mordomo, e Sebna, secretário, e os anciãos dos sacerdotes,"
+    },
+    {
+     "tela": "cobertos de saco, ao profeta Isaías, filho de Amós. Eles lhe disseram: Assim diz Ezequias:",
+     "voz": "cobertos de saco, ao profeta Isaías, filho de Amós. Eles lhe disseram: Assim diz Ezequias:"
+    },
+    {
+     "tela": "Este dia é dia de angústia, de increpação e de contumélia,",
+     "voz": "Este dia é dia de angústia, de increpação e de contumélia,"
+    },
+    {
+     "tela": "porque os filhos são chegados ao parto, e não há força para os dar à luz.",
+     "voz": "porque os filhos são chegados ao parto, e não há força para os dar à luz."
+    },
+    {
+     "tela": "Jeová, teu Deus, ouvirá talvez todas as palavras de Rabsaqué, a quem o rei da Assíria,",
+     "voz": "Jeová, teu Deus, ouvirá talvez todas as palavras de Rabsaqué, a quem o rei da Assíria,"
+    },
+    {
+     "tela": "seu amo, enviou para afrontar ao Deus vivo, e repreenderá as palavras que Jeová,",
+     "voz": "seu amo, enviou para afrontar ao Deus vivo, e repreenderá as palavras que Jeová,"
+    },
+    {
+     "tela": "teu Deus, ouviu. Pelo que levanta a tua oração a favor do resto que ainda fica.",
+     "voz": "teu Deus, ouviu. Pelo que levanta a tua oração a favor do resto que ainda fica."
+    },
+    {
+     "tela": "Foram os servos do rei Ezequias ter com Isaías. Isaías disse-lhes:",
+     "voz": "Foram os servos do rei Ezequias ter com Isaías. Isaías disse-lhes:"
+    },
+    {
+     "tela": "Assim direis ao vosso amo: Assim diz Jeová:",
+     "voz": "Assim direis ao vosso amo: Assim diz Jeová:"
+    },
+    {
+     "tela": "Não tenhas medo das palavras que ouviste,",
+     "voz": "Não tenhas medo das palavras que ouviste,"
+    },
+    {
+     "tela": "com as quais os servos do rei da Assíria me blasfemaram.",
+     "voz": "com as quais os servos do rei da Assíria me blasfemaram."
+    },
+    {
+     "tela": "Eis que estou para lhe dar um espírito, e ouvirá uma nova e voltará para a sua terra;",
+     "voz": "Eis que estou para lhe dar um espírito, e ouvirá uma nova e voltará para a sua terra;"
+    },
+    {
+     "tela": "e fá-lo-ei cair à espada na sua terra.",
+     "voz": "e fá-lo-ei cair à espada na sua terra."
+    },
+    {
+     "tela": "Voltou Rabsaqué e achou o rei da Assíria pelejando contra Libna,",
+     "voz": "Voltou Rabsaqué e achou o rei da Assíria pelejando contra Libna,"
+    },
+    {
+     "tela": "porque tinha sabido que o rei se havia retirado de Laquis.",
+     "voz": "porque tinha sabido que o rei se havia retirado de Laquis."
+    },
+    {
+     "tela": "Ouvindo ele dizer de Tiraca, rei da Etiópia:",
+     "voz": "Ouvindo ele dizer de Tiraca, rei da Etiópia:"
+    },
+    {
+     "tela": "Eis que ele é chegado para pelejar contra ti, tornou a enviar mensageiros a Ezequias, dizendo:",
+     "voz": "Eis que ele é chegado para pelejar contra ti, tornou a enviar mensageiros a Ezequias, dizendo:"
+    },
+    {
+     "tela": "Assim falareis a Ezequias, rei de Judá:",
+     "voz": "Assim falareis a Ezequias, rei de Judá:"
+    },
+    {
+     "tela": "Não te engane o teu Deus, no qual tu confias, dizendo:",
+     "voz": "Não te engane o teu Deus, no qual tu confias, dizendo:"
+    },
+    {
+     "tela": "Jerusalém não será entregue nas mãos do rei da Assíria.",
+     "voz": "Jerusalém não será entregue nas mãos do rei da Assíria."
+    },
+    {
+     "tela": "Porque tu tens ouvido o que os reis da Assíria têm feito a todas as terras,",
+     "voz": "Porque tu tens ouvido o que os reis da Assíria têm feito a todas as terras,"
+    },
+    {
+     "tela": "destruindo-as totalmente; e serás tu poupado?",
+     "voz": "destruindo-as totalmente; e serás tu poupado?"
+    },
+    {
+     "tela": "Porventura, os deuses das nações livraram os povos que meus pais destruíram:",
+     "voz": "Porventura, os deuses das nações livraram os povos que meus pais destruíram:"
+    },
+    {
+     "tela": "Gozã, e Harã, e Rezefe, e os filhos de Éden, que estavam em Telassar?",
+     "voz": "Gozã, e Harã, e Rezefe, e os filhos de Éden, que estavam em Telassar?"
+    },
+    {
+     "tela": "Onde está o rei de Hamate, e o rei de Arpade, e o rei da cidade de Sefarvaim, de Hena e de Iva?",
+     "voz": "Onde está o rei de Hamate, e o rei de Arpade, e o rei da cidade de Sefarvaim, de Hena e de Iva?"
+    },
+    {
+     "tela": "Tendo Ezequias recebido a carta da mão dos mensageiros, leu-a,",
+     "voz": "Tendo Ezequias recebido a carta da mão dos mensageiros, leu-a,"
+    },
+    {
+     "tela": "subiu à Casa de Jeová e estendeu-a diante de Jeová.",
+     "voz": "subiu à Casa de Jeová e estendeu-a diante de Jeová."
+    },
+    {
+     "tela": "Ezequias orou diante de Jeová e disse:",
+     "voz": "Ezequias orou diante de Jeová e disse:"
+    },
+    {
+     "tela": "Jeová, Deus de Israel, que estás sentado sobre os querubins, tu, só tu,",
+     "voz": "Jeová, Deus de Israel, que estás sentado sobre os querubins, tu, só tu,"
+    },
+    {
+     "tela": "és o Deus de todos os reinos da terra;",
+     "voz": "és o Deus de todos os reinos da terra;"
+    },
+    {
+     "tela": "tu fizeste o céu e a terra.",
+     "voz": "tu fizeste o céu e a terra."
+    },
+    {
+     "tela": "Inclina, ó Jeová, os teus ouvidos e ouve;",
+     "voz": "Inclina, ó Jeová, os teus ouvidos e ouve;"
+    },
+    {
+     "tela": "abre, ó Jeová, os teus olhos, e vê, e ouve as palavras de Senaqueribe,",
+     "voz": "abre, ó Jeová, os teus olhos, e vê, e ouve as palavras de Senaqueribe,"
+    },
+    {
+     "tela": "com as quais enviou o seu mensageiro a afrontar ao Deus vivo.",
+     "voz": "com as quais enviou o seu mensageiro a afrontar ao Deus vivo."
+    },
+    {
+     "tela": "Verdade é, Jeová, que os reis da Assíria têm assolado as nações e as suas terras e",
+     "voz": "Verdade é, Jeová, que os reis da Assíria têm assolado as nações e as suas terras e"
+    },
+    {
+     "tela": "lançado os deuses delas no fogo, pois deuses não eram, mas obras de mão de homens, pau e pedra;",
+     "voz": "lançado os deuses delas no fogo, pois deuses não eram, mas obras de mão de homens, pau e pedra;"
+    },
+    {
+     "tela": "por isso, os destruíram. Agora, Jeová, nosso Deus, salva-nos das suas mãos,",
+     "voz": "por isso, os destruíram. Agora, Jeová, nosso Deus, salva-nos das suas mãos,"
+    },
+    {
+     "tela": "para que todos os reinos da terra saibam que tu, só tu, és Deus Jeová.",
+     "voz": "para que todos os reinos da terra saibam que tu, só tu, és Deus Jeová."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Depois de muitos reis que fizeram o mal, Ezequias começou a reinar em Judá, e a Bíblia diz:",
+     "voz": "Depois de muitos reis que fizeram o mal, Ezequias começou a reinar em Judá, e a Bíblia diz:"
+    },
+    {
+     "tela": "ele fez o que era reto aos olhos do Senhor.",
+     "voz": "ele fez o que era reto aos olhos do Senhor."
+    },
+    {
+     "tela": "Ezequias teve coragem de fazer o que ninguém antes tinha feito.",
+     "voz": "Ezequias teve coragem de fazer o que ninguém antes tinha feito."
+    },
+    {
+     "tela": "Derrubou os altares dos montes, quebrou as colunas dos ídolos e destruiu até a serpente",
+     "voz": "Derrubou os altares dos montes, quebrou as colunas dos ídolos e destruiu até a serpente"
+    },
+    {
+     "tela": "de bronze que Moisés tinha feito no deserto, porque o povo estava queimando incenso para ela.",
+     "voz": "de bronze que Moisés tinha feito no deserto, porque o povo estava queimando incenso para ela."
+    },
+    {
+     "tela": "Ele a chamou de Neustã, que quer dizer pedaço de bronze.",
+     "voz": "Ele a chamou de Neustã, que quer dizer pedaço de bronze."
+    },
+    {
+     "tela": "Reabriu o templo e chamou o povo para celebrar a Páscoa.",
+     "voz": "Reabriu o templo e chamou o povo para celebrar a Páscoa."
+    },
+    {
+     "tela": "Ezequias confiou no Senhor como nenhum outro rei de Judá.",
+     "voz": "Ezequias confiou no Senhor como nenhum outro rei de Judá."
+    },
+    {
+     "tela": "Mas veio uma grande prova.",
+     "voz": "Mas veio uma grande prova."
+    },
+    {
+     "tela": "A Assíria, o império mais poderoso e cruel daquele tempo, já tinha destruído o reino do Norte.",
+     "voz": "A Assíria, o império mais poderoso e cruel daquele tempo, já tinha destruído o reino do Norte."
+    },
+    {
+     "tela": "O rei Senaqueribe tomou as cidades de Judá e cercou Jerusalém.",
+     "voz": "O rei Senaqueribe tomou as cidades de Judá e cercou Jerusalém."
+    },
+    {
+     "tela": "Ezequias ficou com medo, tentou pagar tributo e chegou a tirar o ouro das portas do templo.",
+     "voz": "Ezequias ficou com medo, tentou pagar tributo e chegou a tirar o ouro das portas do templo."
+    },
+    {
+     "tela": "Não adiantou. Um oficial assírio, chamado Rabsaqué, veio até o muro e gritou em hebraico,",
+     "voz": "Não adiantou. Um oficial assírio, chamado Rabsaqué, veio até o muro e gritou em hebraico,"
+    },
+    {
+     "tela": "para todo o povo ouvir: em quem vocês estão confiando?",
+     "voz": "para todo o povo ouvir: em quem vocês estão confiando?"
+    },
+    {
+     "tela": "Nenhum deus livrou outro povo das mãos da Assíria, o Senhor também não livrará Jerusalém.",
+     "voz": "Nenhum deus livrou outro povo das mãos da Assíria, o Senhor também não livrará Jerusalém."
+    },
+    {
+     "tela": "Ezequias rasgou as suas roupas, vestiu pano de saco e foi ao templo.",
+     "voz": "Ezequias rasgou as suas roupas, vestiu pano de saco e foi ao templo."
+    },
+    {
+     "tela": "Mandou pedir oração ao profeta Isaías, que respondeu: não tenha medo.",
+     "voz": "Mandou pedir oração ao profeta Isaías, que respondeu: não tenha medo."
+    },
+    {
+     "tela": "Depois, chegou uma carta de ameaça.",
+     "voz": "Depois, chegou uma carta de ameaça."
+    },
+    {
+     "tela": "Ezequias subiu ao templo, abriu a carta diante do Senhor e orou:",
+     "voz": "Ezequias subiu ao templo, abriu a carta diante do Senhor e orou:"
+    },
+    {
+     "tela": "Senhor, só tu és Deus de todos os reinos da terra.",
+     "voz": "Senhor, só tu és Deus de todos os reinos da terra."
+    },
+    {
+     "tela": "Livra-nos, para que todos saibam que só tu és o Senhor.",
+     "voz": "Livra-nos, para que todos saibam que só tu és o Senhor."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que a fidelidade às vezes exige coragem para derrubar ídolos antigos,",
+     "voz": "Aprendemos que a fidelidade às vezes exige coragem para derrubar ídolos antigos,"
+    },
+    {
+     "tela": "até aqueles que parecem sagrados.",
+     "voz": "até aqueles que parecem sagrados."
+    },
+    {
+     "tela": "A serpente de bronze tinha sido um sinal de Deus, mas virou objeto de adoração.",
+     "voz": "A serpente de bronze tinha sido um sinal de Deus, mas virou objeto de adoração."
+    },
+    {
+     "tela": "Qualquer coisa boa pode virar ídolo se ocupar o lugar de Deus.",
+     "voz": "Qualquer coisa boa pode virar ídolo se ocupar o lugar de Deus."
+    },
+    {
+     "tela": "Aprendemos que fazer o certo não nos livra das provas.",
+     "voz": "Aprendemos que fazer o certo não nos livra das provas."
+    },
+    {
+     "tela": "Ezequias fez tudo certo e, mesmo assim, foi cercado pelo maior exército do mundo.",
+     "voz": "Ezequias fez tudo certo e, mesmo assim, foi cercado pelo maior exército do mundo."
+    },
+    {
+     "tela": "Aprendemos que o medo é real e que Deus não nos condena por senti-lo.",
+     "voz": "Aprendemos que o medo é real e que Deus não nos condena por senti-lo."
+    },
+    {
+     "tela": "O que importa é para onde levamos o nosso medo.",
+     "voz": "O que importa é para onde levamos o nosso medo."
+    },
+    {
+     "tela": "Ezequias tentou resolver sozinho primeiro, mas depois fez o melhor:",
+     "voz": "Ezequias tentou resolver sozinho primeiro, mas depois fez o melhor:"
+    },
+    {
+     "tela": "levou a carta e o medo diante de Deus.",
+     "voz": "levou a carta e o medo diante de Deus."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Rabsaqué perguntou: em quem você confia?",
+     "voz": "Rabsaqué perguntou: em quem você confia?"
+    },
+    {
+     "tela": "Essa é a pergunta da nossa vida.",
+     "voz": "Essa é a pergunta da nossa vida."
+    },
+    {
+     "tela": "Jesus, no jardim do Getsêmani, diante da hora mais difícil,",
+     "voz": "Jesus, no jardim do Getsêmani, diante da hora mais difícil,"
+    },
+    {
+     "tela": "levou a sua angústia ao Pai em oração e confiou nele até o fim.",
+     "voz": "levou a sua angústia ao Pai em oração e confiou nele até o fim."
+    },
+    {
+     "tela": "A serpente de bronze, que Ezequias destruiu porque tinha virado ídolo,",
+     "voz": "A serpente de bronze, que Ezequias destruiu porque tinha virado ídolo,"
+    },
+    {
+     "tela": "foi usada por Jesus como imagem da cruz.",
+     "voz": "foi usada por Jesus como imagem da cruz."
+    },
+    {
+     "tela": "Ele disse que, assim como Moisés levantou a serpente no deserto,",
+     "voz": "Ele disse que, assim como Moisés levantou a serpente no deserto,"
+    },
+    {
+     "tela": "o Filho do Homem seria levantado, para que todo aquele que nele crê tenha a vida eterna.",
+     "voz": "o Filho do Homem seria levantado, para que todo aquele que nele crê tenha a vida eterna."
+    },
+    {
+     "tela": "Não adoramos objetos: olhamos com fé para Jesus, crucificado e ressuscitado.",
+     "voz": "Não adoramos objetos: olhamos com fé para Jesus, crucificado e ressuscitado."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Pense: existe alguma coisa na sua vida que ocupou o lugar de Deus, mesmo que seja algo bom?",
+     "voz": "Pense: existe alguma coisa na sua vida que ocupou o lugar de Deus, mesmo que seja algo bom?"
+    },
+    {
+     "tela": "Entregue ao Senhor.",
+     "voz": "Entregue ao Senhor."
+    },
+    {
+     "tela": "E quando chegar uma notícia difícil, uma carta, um exame, uma conta, faça como Ezequias:",
+     "voz": "E quando chegar uma notícia difícil, uma carta, um exame, uma conta, faça como Ezequias:"
+    },
+    {
+     "tela": "abra diante de Deus em oração. Conte tudo a ele.",
+     "voz": "abra diante de Deus em oração. Conte tudo a ele."
+    },
+    {
+     "tela": "Peça também a oração dos irmãos.",
+     "voz": "Peça também a oração dos irmãos."
+    },
+    {
+     "tela": "Responda à pergunta de Rabsaqué com a sua vida: eu confio no Senhor.",
+     "voz": "Responda à pergunta de Rabsaqué com a sua vida: eu confio no Senhor."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,908 @@
+{
+ "numero": 5,
+ "titulo": "A idolatria de Salomão e a divisão do reino",
+ "referencia": "1 Reis 11 e 12",
+ "autor": "José Carlos Coelho",
+ "resumo": "O coração de Salomão se desviou para os ídolos, e o reino foi dividido. Mesmo assim, Deus guardou a sua promessa a Davi.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o profeta Aías, idoso, rasgando uma capa nova em doze pedaços num caminho de campo fora de Jerusalém, entregando dez pedaços ao jovem Jeroboão, surpreso; oliveiras e muralhas da cidade ao longe. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 11, versículos 1 a 22",
+   "frases": [
+    {
+     "tela": "Ora, além da filha de Faraó, amou Salomão muitas mulheres estrangeiras:",
+     "voz": "Ora, além da filha de Faraó, amou Salomão muitas mulheres estrangeiras:"
+    },
+    {
+     "tela": "mulheres moabitas, amonitas, edomitas, sidônias e heteias,",
+     "voz": "mulheres moabitas, amonitas, edomitas, sidônias e heteias,"
+    },
+    {
+     "tela": "dentre as nações de que disse Jeová aos filhos de Israel:",
+     "voz": "dentre as nações de que disse Jeová aos filhos de Israel:"
+    },
+    {
+     "tela": "Não haveis de ir a elas, nem elas a vós, pois vos perverterão o coração,",
+     "voz": "Não haveis de ir a elas, nem elas a vós, pois vos perverterão o coração,"
+    },
+    {
+     "tela": "para seguirdes os seus deuses.",
+     "voz": "para seguirdes os seus deuses."
+    },
+    {
+     "tela": "A estas se apegou Salomão pelo amor.",
+     "voz": "A estas se apegou Salomão pelo amor."
+    },
+    {
+     "tela": "Ele tinha setecentas mulheres, princesas e trezentas concubinas;",
+     "voz": "Ele tinha setecentas mulheres, princesas e trezentas concubinas;"
+    },
+    {
+     "tela": "e suas mulheres perverteram-lhe o coração.",
+     "voz": "e suas mulheres perverteram-lhe o coração."
+    },
+    {
+     "tela": "Sendo já velho, suas mulheres perverteram-lhe o coração para seguir outros deuses;",
+     "voz": "Sendo já velho, suas mulheres perverteram-lhe o coração para seguir outros deuses;"
+    },
+    {
+     "tela": "e o seu coração não foi perfeito para com Jeová, seu Deus,",
+     "voz": "e o seu coração não foi perfeito para com Jeová, seu Deus,"
+    },
+    {
+     "tela": "como o fora o coração de Davi, seu pai.",
+     "voz": "como o fora o coração de Davi, seu pai."
+    },
+    {
+     "tela": "Salomão seguiu a Astarote, deusa dos sidônios, e a Milcom, abominação dos amonitas.",
+     "voz": "Salomão seguiu a Astarote, deusa dos sidônios, e a Milcom, abominação dos amonitas."
+    },
+    {
+     "tela": "Salomão fez o mal aos olhos de Jeová e não perseverou em o seguir como o fizera Davi, seu pai.",
+     "voz": "Salomão fez o mal aos olhos de Jeová e não perseverou em o seguir como o fizera Davi, seu pai."
+    },
+    {
+     "tela": "Nesse tempo, edificou Salomão um alto a Camos, abominação de Moabe,",
+     "voz": "Nesse tempo, edificou Salomão um alto a Camos, abominação de Moabe,"
+    },
+    {
+     "tela": "no monte que está fronteiro a Jerusalém, e a Moloque, abominação dos filhos de Amom.",
+     "voz": "no monte que está fronteiro a Jerusalém, e a Moloque, abominação dos filhos de Amom."
+    },
+    {
+     "tela": "Assim fez por todas as suas mulheres estrangeiras,",
+     "voz": "Assim fez por todas as suas mulheres estrangeiras,"
+    },
+    {
+     "tela": "que queimavam incenso e ofereciam sacrifícios aos seus deuses.",
+     "voz": "que queimavam incenso e ofereciam sacrifícios aos seus deuses."
+    },
+    {
+     "tela": "Jeová irou-se contra Salomão por se ter o seu coração apartado de Jeová, Deus de Israel,",
+     "voz": "Jeová irou-se contra Salomão por se ter o seu coração apartado de Jeová, Deus de Israel,"
+    },
+    {
+     "tela": "que duas vezes lhe tinha aparecido e acerca disso lhe tinha ordenado que não seguisse a",
+     "voz": "que duas vezes lhe tinha aparecido e acerca disso lhe tinha ordenado que não seguisse a"
+    },
+    {
+     "tela": "outros deuses. Ele, porém, não guardou o que Jeová lhe ordenara.",
+     "voz": "outros deuses. Ele, porém, não guardou o que Jeová lhe ordenara."
+    },
+    {
+     "tela": "Pelo que disse Jeová a Salomão:",
+     "voz": "Pelo que disse Jeová a Salomão:"
+    },
+    {
+     "tela": "Pois que assim te portaste e não guardaste a minha aliança e os meus estatutos que te",
+     "voz": "Pois que assim te portaste e não guardaste a minha aliança e os meus estatutos que te"
+    },
+    {
+     "tela": "ordenei, hei de tirar de ti o reino e dá-lo ao teu servo.",
+     "voz": "ordenei, hei de tirar de ti o reino e dá-lo ao teu servo."
+    },
+    {
+     "tela": "Contudo, não o farei em teus dias, por amor de Davi, teu pai;",
+     "voz": "Contudo, não o farei em teus dias, por amor de Davi, teu pai;"
+    },
+    {
+     "tela": "da mão de teu filho o tirarei.",
+     "voz": "da mão de teu filho o tirarei."
+    },
+    {
+     "tela": "Todavia, não arrancarei o reino todo;",
+     "voz": "Todavia, não arrancarei o reino todo;"
+    },
+    {
+     "tela": "mas darei a teu filho uma tribo em atenção ao meu servo Davi e em atenção a Jerusalém,",
+     "voz": "mas darei a teu filho uma tribo em atenção ao meu servo Davi e em atenção a Jerusalém,"
+    },
+    {
+     "tela": "que escolhi. Levantou Jeová a Salomão um adversário na pessoa de Hadade, edomita,",
+     "voz": "que escolhi. Levantou Jeová a Salomão um adversário na pessoa de Hadade, edomita,"
+    },
+    {
+     "tela": "que era da estirpe real de Edom.",
+     "voz": "que era da estirpe real de Edom."
+    },
+    {
+     "tela": "Porque, estando Davi em Edom e tendo subido Joabe, general do exército,",
+     "voz": "Porque, estando Davi em Edom e tendo subido Joabe, general do exército,"
+    },
+    {
+     "tela": "a sepultar os mortos e ferido a todo o homem em Edom (porque seis meses se demorou ali",
+     "voz": "a sepultar os mortos e ferido a todo o homem em Edom (porque seis meses se demorou ali"
+    },
+    {
+     "tela": "Joabe e todo o Israel, até ter exterminado a todo homem em Edom.),",
+     "voz": "Joabe e todo o Israel, até ter exterminado a todo homem em Edom.),"
+    },
+    {
+     "tela": "fugiu Hadade com alguns edomitas, servos de seu pai, para ir ao Egito; e Hadade era menino.",
+     "voz": "fugiu Hadade com alguns edomitas, servos de seu pai, para ir ao Egito; e Hadade era menino."
+    },
+    {
+     "tela": "Tendo partido de Midiã, foram a Parã,",
+     "voz": "Tendo partido de Midiã, foram a Parã,"
+    },
+    {
+     "tela": "donde levaram homens consigo e foram ao Egito ter com Faraó, rei do Egito,",
+     "voz": "donde levaram homens consigo e foram ao Egito ter com Faraó, rei do Egito,"
+    },
+    {
+     "tela": "o qual lhe deu casa, e lhe proporcionou víveres, e lhe deu terra.",
+     "voz": "o qual lhe deu casa, e lhe proporcionou víveres, e lhe deu terra."
+    },
+    {
+     "tela": "Hadade achou tanta graça aos olhos de Faraó,",
+     "voz": "Hadade achou tanta graça aos olhos de Faraó,"
+    },
+    {
+     "tela": "que este o casou com a irmã de sua própria mulher, irmã da rainha-mãe Tafnes.",
+     "voz": "que este o casou com a irmã de sua própria mulher, irmã da rainha-mãe Tafnes."
+    },
+    {
+     "tela": "A irmã de Tafnes deu-lhe à luz seu filho Genubate, que Tafnes desmamou na casa de Faraó,",
+     "voz": "A irmã de Tafnes deu-lhe à luz seu filho Genubate, que Tafnes desmamou na casa de Faraó,"
+    },
+    {
+     "tela": "onde Genubate ficou por entre os filhos de Faraó.",
+     "voz": "onde Genubate ficou por entre os filhos de Faraó."
+    },
+    {
+     "tela": "Tendo Hadade ouvido, no Egito, que Davi dormia com seus pais e que Joabe,",
+     "voz": "Tendo Hadade ouvido, no Egito, que Davi dormia com seus pais e que Joabe,"
+    },
+    {
+     "tela": "general do exército, era morto, disse a Faraó:",
+     "voz": "general do exército, era morto, disse a Faraó:"
+    },
+    {
+     "tela": "Despede-me, para que eu vá para a minha terra.",
+     "voz": "Despede-me, para que eu vá para a minha terra."
+    },
+    {
+     "tela": "Então, lhe perguntou Faraó:",
+     "voz": "Então, lhe perguntou Faraó:"
+    },
+    {
+     "tela": "Mas que é o que te falta em minha casa, para que procures partir para tua terra?",
+     "voz": "Mas que é o que te falta em minha casa, para que procures partir para tua terra?"
+    },
+    {
+     "tela": "Ele lhe respondeu: Nada; contudo, deixa-me ir.",
+     "voz": "Ele lhe respondeu: Nada; contudo, deixa-me ir."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 11, versículos 23 a 43",
+   "frases": [
+    {
+     "tela": "Também Deus lhe levantou outro adversário na pessoa de Rezom, filho de Eliada,",
+     "voz": "Também Deus lhe levantou outro adversário na pessoa de Rezom, filho de Eliada,"
+    },
+    {
+     "tela": "que tinha fugido de seu senhor Hadadezer, rei de Zoba.",
+     "voz": "que tinha fugido de seu senhor Hadadezer, rei de Zoba."
+    },
+    {
+     "tela": "Ele ajuntou gente e fez-se capitão duma tropa, quando Davi matou os de Zoba.",
+     "voz": "Ele ajuntou gente e fez-se capitão duma tropa, quando Davi matou os de Zoba."
+    },
+    {
+     "tela": "Retiraram-se para Damasco, habitaram ali e reinaram em Damasco.",
+     "voz": "Retiraram-se para Damasco, habitaram ali e reinaram em Damasco."
+    },
+    {
+     "tela": "Além do mal que Hadade fazia, foi ele adversário de Israel por todos os dias de Salomão;",
+     "voz": "Além do mal que Hadade fazia, foi ele adversário de Israel por todos os dias de Salomão;"
+    },
+    {
+     "tela": "detestava a Israel e reinava sobre a Síria.",
+     "voz": "detestava a Israel e reinava sobre a Síria."
+    },
+    {
+     "tela": "Também levantou a mão contra o rei Jeroboão, filho de Nebate, efraimita de Zereda,",
+     "voz": "Também levantou a mão contra o rei Jeroboão, filho de Nebate, efraimita de Zereda,"
+    },
+    {
+     "tela": "servo de Salomão, cuja mãe era uma viúva por nome Zerua.",
+     "voz": "servo de Salomão, cuja mãe era uma viúva por nome Zerua."
+    },
+    {
+     "tela": "Esta foi a causa por que levantou a mão contra o rei:",
+     "voz": "Esta foi a causa por que levantou a mão contra o rei:"
+    },
+    {
+     "tela": "Salomão tinha edificado a Milo e cerrado a brecha da cidade de seu pai Davi.",
+     "voz": "Salomão tinha edificado a Milo e cerrado a brecha da cidade de seu pai Davi."
+    },
+    {
+     "tela": "Jeroboão era ilustre em valor.",
+     "voz": "Jeroboão era ilustre em valor."
+    },
+    {
+     "tela": "Salomão viu que era um moço laborioso e deu-lhe a superintendência sobre toda a leva de",
+     "voz": "Salomão viu que era um moço laborioso e deu-lhe a superintendência sobre toda a leva de"
+    },
+    {
+     "tela": "trabalhadores forçados da casa de José.",
+     "voz": "trabalhadores forçados da casa de José."
+    },
+    {
+     "tela": "Sucedeu, nesse tempo, que, saindo Jeroboão de Jerusalém, o profeta Aías, silonita,",
+     "voz": "Sucedeu, nesse tempo, que, saindo Jeroboão de Jerusalém, o profeta Aías, silonita,"
+    },
+    {
+     "tela": "o encontrou no caminho. Aías se tinha vestido de uma capa nova, e estavam sós os dois no campo.",
+     "voz": "o encontrou no caminho. Aías se tinha vestido de uma capa nova, e estavam sós os dois no campo."
+    },
+    {
+     "tela": "Aías pegou na capa nova, de que estava vestido, e rasgou-a em doze pedaços. Disse a Jeroboão:",
+     "voz": "Aías pegou na capa nova, de que estava vestido, e rasgou-a em doze pedaços. Disse a Jeroboão:"
+    },
+    {
+     "tela": "Toma dez pedaços, pois assim diz Jeová, Deus de Israel:",
+     "voz": "Toma dez pedaços, pois assim diz Jeová, Deus de Israel:"
+    },
+    {
+     "tela": "Eis que da mão de Salomão hei de rasgar o reino, e a ti te hei de dar dez tribos;",
+     "voz": "Eis que da mão de Salomão hei de rasgar o reino, e a ti te hei de dar dez tribos;"
+    },
+    {
+     "tela": "ele, porém, terá uma tribo em atenção ao meu servo Davi e em atenção a Jerusalém,",
+     "voz": "ele, porém, terá uma tribo em atenção ao meu servo Davi e em atenção a Jerusalém,"
+    },
+    {
+     "tela": "cidade que escolhi dentre todas as tribos de Israel.",
+     "voz": "cidade que escolhi dentre todas as tribos de Israel."
+    },
+    {
+     "tela": "Isso farei, porque me deixaram a mim, e adoraram a Astarote, deusa dos sidônios,",
+     "voz": "Isso farei, porque me deixaram a mim, e adoraram a Astarote, deusa dos sidônios,"
+    },
+    {
+     "tela": "a Camos, deus de Moabe e a Milcom, deus dos filhos de Amom,",
+     "voz": "a Camos, deus de Moabe e a Milcom, deus dos filhos de Amom,"
+    },
+    {
+     "tela": "e não andaram nos meus caminhos,",
+     "voz": "e não andaram nos meus caminhos,"
+    },
+    {
+     "tela": "para fazer o que é reto aos meus olhos e para guardar os meus estatutos e os meus",
+     "voz": "para fazer o que é reto aos meus olhos e para guardar os meus estatutos e os meus"
+    },
+    {
+     "tela": "juízos, como o fez Davi, seu pai.",
+     "voz": "juízos, como o fez Davi, seu pai."
+    },
+    {
+     "tela": "Todavia, não hei de tirar da sua mão o reino todo;",
+     "voz": "Todavia, não hei de tirar da sua mão o reino todo;"
+    },
+    {
+     "tela": "mas fá-lo-ei príncipe todos os dias da sua vida, em atenção ao meu servo Davi,",
+     "voz": "mas fá-lo-ei príncipe todos os dias da sua vida, em atenção ao meu servo Davi,"
+    },
+    {
+     "tela": "a quem escolhi, porque guardou os meus mandamentos e os meus estatutos.",
+     "voz": "a quem escolhi, porque guardou os meus mandamentos e os meus estatutos."
+    },
+    {
+     "tela": "Tirarei, porém, o reino das mãos de seu filho e to darei a ti, a saber, dez tribos.",
+     "voz": "Tirarei, porém, o reino das mãos de seu filho e to darei a ti, a saber, dez tribos."
+    },
+    {
+     "tela": "A seu filho darei uma tribo, para que sempre fique ao meu servo Davi uma lâmpada diante",
+     "voz": "A seu filho darei uma tribo, para que sempre fique ao meu servo Davi uma lâmpada diante"
+    },
+    {
+     "tela": "de mim, em Jerusalém, cidade que escolhi para ali pôr o meu nome.",
+     "voz": "de mim, em Jerusalém, cidade que escolhi para ali pôr o meu nome."
+    },
+    {
+     "tela": "A ti te tomarei, e reinarás sobre tudo o que desejar a tua alma e serás rei sobre Israel.",
+     "voz": "A ti te tomarei, e reinarás sobre tudo o que desejar a tua alma e serás rei sobre Israel."
+    },
+    {
+     "tela": "Se ouvires tudo o que eu te ordenar, e andares nos meus caminhos,",
+     "voz": "Se ouvires tudo o que eu te ordenar, e andares nos meus caminhos,"
+    },
+    {
+     "tela": "e fizeres o que é reto aos meus olhos,",
+     "voz": "e fizeres o que é reto aos meus olhos,"
+    },
+    {
+     "tela": "guardando os meus estatutos e os meus mandamentos, como o fez Davi, meu servo,",
+     "voz": "guardando os meus estatutos e os meus mandamentos, como o fez Davi, meu servo,"
+    },
+    {
+     "tela": "eu serei contigo, e te edificarei uma casa firme, como o fiz para Davi, e te darei Israel.",
+     "voz": "eu serei contigo, e te edificarei uma casa firme, como o fiz para Davi, e te darei Israel."
+    },
+    {
+     "tela": "Por isso, afligirei a descendência de Davi, porém não para sempre.",
+     "voz": "Por isso, afligirei a descendência de Davi, porém não para sempre."
+    },
+    {
+     "tela": "Portanto, Salomão procurou tirar a vida a Jeroboão;",
+     "voz": "Portanto, Salomão procurou tirar a vida a Jeroboão;"
+    },
+    {
+     "tela": "mas Jeroboão levantou-se, e fugiu para o Egito a ter com Sisaque, rei do Egito,",
+     "voz": "mas Jeroboão levantou-se, e fugiu para o Egito a ter com Sisaque, rei do Egito,"
+    },
+    {
+     "tela": "e ali ficou até a morte de Salomão.",
+     "voz": "e ali ficou até a morte de Salomão."
+    },
+    {
+     "tela": "Ora, o resto dos atos de Salomão, e tudo quanto fez, e a sua sabedoria,",
+     "voz": "Ora, o resto dos atos de Salomão, e tudo quanto fez, e a sua sabedoria,"
+    },
+    {
+     "tela": "não está tudo escrito no Livro dos Atos de Salomão?",
+     "voz": "não está tudo escrito no Livro dos Atos de Salomão?"
+    },
+    {
+     "tela": "O tempo que Salomão reinou em Jerusalém sobre todo o Israel foram quarenta anos.",
+     "voz": "O tempo que Salomão reinou em Jerusalém sobre todo o Israel foram quarenta anos."
+    },
+    {
+     "tela": "Adormeceu Salomão com seus pais e foi enterrado na Cidade de Davi, seu pai;",
+     "voz": "Adormeceu Salomão com seus pais e foi enterrado na Cidade de Davi, seu pai;"
+    },
+    {
+     "tela": "Roboão, seu filho, reinou em seu lugar.",
+     "voz": "Roboão, seu filho, reinou em seu lugar."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 12, versículos 1 a 17",
+   "frases": [
+    {
+     "tela": "Foi Roboão a Siquém, pois todo o Israel lá se congregara para o fazer rei.",
+     "voz": "Foi Roboão a Siquém, pois todo o Israel lá se congregara para o fazer rei."
+    },
+    {
+     "tela": "Tendo Jeroboão, filho de Nebate, ouvido isso (pois estava ainda no Egito,",
+     "voz": "Tendo Jeroboão, filho de Nebate, ouvido isso (pois estava ainda no Egito,"
+    },
+    {
+     "tela": "para onde tinha fugido da presença do rei Salomão, onde habitava,",
+     "voz": "para onde tinha fugido da presença do rei Salomão, onde habitava,"
+    },
+    {
+     "tela": "e donde mandaram chamá-lo.), veio com toda a congregação de Israel, e falaram a Roboão,",
+     "voz": "e donde mandaram chamá-lo.), veio com toda a congregação de Israel, e falaram a Roboão,"
+    },
+    {
+     "tela": "dizendo: Teu pai fez pesado o nosso jugo;",
+     "voz": "dizendo: Teu pai fez pesado o nosso jugo;"
+    },
+    {
+     "tela": "agora, alivia a dura servidão de teu pai e o pesado jugo que nos impôs, e nós te serviremos.",
+     "voz": "agora, alivia a dura servidão de teu pai e o pesado jugo que nos impôs, e nós te serviremos."
+    },
+    {
+     "tela": "Ele lhes respondeu: Ide-vos e, depois de três dias, voltai a mim. Retirou-se o povo.",
+     "voz": "Ele lhes respondeu: Ide-vos e, depois de três dias, voltai a mim. Retirou-se o povo."
+    },
+    {
+     "tela": "Teve o rei Roboão conselho com os velhos que tinham assistido diante de seu pai Salomão,",
+     "voz": "Teve o rei Roboão conselho com os velhos que tinham assistido diante de seu pai Salomão,"
+    },
+    {
+     "tela": "quando este ainda vivia, dizendo:",
+     "voz": "quando este ainda vivia, dizendo:"
+    },
+    {
+     "tela": "Que me aconselhais vós que eu responda a este povo? Eles lhe disseram:",
+     "voz": "Que me aconselhais vós que eu responda a este povo? Eles lhe disseram:"
+    },
+    {
+     "tela": "Se te tornares hoje servo deste povo, e o servires, e lhe atenderes,",
+     "voz": "Se te tornares hoje servo deste povo, e o servires, e lhe atenderes,"
+    },
+    {
+     "tela": "e lhe falares boas palavras, eles se farão teus servos para sempre.",
+     "voz": "e lhe falares boas palavras, eles se farão teus servos para sempre."
+    },
+    {
+     "tela": "Ele, porém, abandonou o conselho que os velhos lhe tinham dado e teve conselho com os",
+     "voz": "Ele, porém, abandonou o conselho que os velhos lhe tinham dado e teve conselho com os"
+    },
+    {
+     "tela": "mancebos que haviam crescido com ele e lhe assistiam. Perguntou-lhes:",
+     "voz": "mancebos que haviam crescido com ele e lhe assistiam. Perguntou-lhes:"
+    },
+    {
+     "tela": "Que aconselhais vós que respondamos a este povo, que me disse:",
+     "voz": "Que aconselhais vós que respondamos a este povo, que me disse:"
+    },
+    {
+     "tela": "Alivia o jugo que teu pai nos impôs?",
+     "voz": "Alivia o jugo que teu pai nos impôs?"
+    },
+    {
+     "tela": "Responderam-lhe os mancebos que haviam crescido com ele:",
+     "voz": "Responderam-lhe os mancebos que haviam crescido com ele:"
+    },
+    {
+     "tela": "Assim dirás a este povo que te falou:",
+     "voz": "Assim dirás a este povo que te falou:"
+    },
+    {
+     "tela": "Teu pai fez pesado o nosso jugo, porém alivia-o de sobre nós; assim lhe falarás:",
+     "voz": "Teu pai fez pesado o nosso jugo, porém alivia-o de sobre nós; assim lhe falarás:"
+    },
+    {
+     "tela": "Meu dedo mínimo é mais grosso do que os lombos de meu pai.",
+     "voz": "Meu dedo mínimo é mais grosso do que os lombos de meu pai."
+    },
+    {
+     "tela": "Assim que, se meu pai vos carregou de um jugo pesado,",
+     "voz": "Assim que, se meu pai vos carregou de um jugo pesado,"
+    },
+    {
+     "tela": "eu hei de acrescentar ainda sobre o vosso jugo;",
+     "voz": "eu hei de acrescentar ainda sobre o vosso jugo;"
+    },
+    {
+     "tela": "meu pai vos castigou com açoites, porém eu hei de vos castigar com escorpiões.",
+     "voz": "meu pai vos castigou com açoites, porém eu hei de vos castigar com escorpiões."
+    },
+    {
+     "tela": "Veio Jeroboão com todo o povo a Roboão, no terceiro dia, como o rei lhes ordenou, dizendo:",
+     "voz": "Veio Jeroboão com todo o povo a Roboão, no terceiro dia, como o rei lhes ordenou, dizendo:"
+    },
+    {
+     "tela": "Voltai a mim ao terceiro dia.",
+     "voz": "Voltai a mim ao terceiro dia."
+    },
+    {
+     "tela": "O rei respondeu asperamente ao povo e deixou o conselho que os velhos lhe tinham dado;",
+     "voz": "O rei respondeu asperamente ao povo e deixou o conselho que os velhos lhe tinham dado;"
+    },
+    {
+     "tela": "e falou-lhe segundo o conselho dos mancebos, dizendo:",
+     "voz": "e falou-lhe segundo o conselho dos mancebos, dizendo:"
+    },
+    {
+     "tela": "Meu pai fez pesado o vosso jugo, porém eu hei de acrescentar sobre o vosso jugo;",
+     "voz": "Meu pai fez pesado o vosso jugo, porém eu hei de acrescentar sobre o vosso jugo;"
+    },
+    {
+     "tela": "meu pai vos castigou com açoites, porém eu hei de vos castigar com escorpiões.",
+     "voz": "meu pai vos castigou com açoites, porém eu hei de vos castigar com escorpiões."
+    },
+    {
+     "tela": "O rei não deu ouvidos ao povo, porque isso veio da parte de Jeová,",
+     "voz": "O rei não deu ouvidos ao povo, porque isso veio da parte de Jeová,"
+    },
+    {
+     "tela": "para confirmar a palavra que Jeová falou a Jeroboão, filho de Nebate,",
+     "voz": "para confirmar a palavra que Jeová falou a Jeroboão, filho de Nebate,"
+    },
+    {
+     "tela": "por intermédio de Aías, silonita.",
+     "voz": "por intermédio de Aías, silonita."
+    },
+    {
+     "tela": "Vendo o povo que o rei não lhe dava ouvidos, respondeu-lhe:",
+     "voz": "Vendo o povo que o rei não lhe dava ouvidos, respondeu-lhe:"
+    },
+    {
+     "tela": "Que parte temos nós em Davi?",
+     "voz": "Que parte temos nós em Davi?"
+    },
+    {
+     "tela": "Nem temos herança no filho de Jessé.",
+     "voz": "Nem temos herança no filho de Jessé."
+    },
+    {
+     "tela": "Às vossas tendas, ó Israel!",
+     "voz": "Às vossas tendas, ó Israel!"
+    },
+    {
+     "tela": "Agora, cuida da tua casa, ó Davi!",
+     "voz": "Agora, cuida da tua casa, ó Davi!"
+    },
+    {
+     "tela": "Assim, Israel se foi para as suas tendas.",
+     "voz": "Assim, Israel se foi para as suas tendas."
+    },
+    {
+     "tela": "Mas, quanto aos filhos de Israel que habitavam nas cidades de Judá, sobre eles reinou Roboão.",
+     "voz": "Mas, quanto aos filhos de Israel que habitavam nas cidades de Judá, sobre eles reinou Roboão."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 12, versículos 18 a 33",
+   "frases": [
+    {
+     "tela": "Então, o rei Roboão enviou Adorão, que estava sobre a leva dos trabalhadores forçados;",
+     "voz": "Então, o rei Roboão enviou Adorão, que estava sobre a leva dos trabalhadores forçados;"
+    },
+    {
+     "tela": "e todo o Israel o apedrejou até que ele morreu.",
+     "voz": "e todo o Israel o apedrejou até que ele morreu."
+    },
+    {
+     "tela": "O rei Roboão, a toda a pressa, montou no seu carro, a fim de fugir para Jerusalém.",
+     "voz": "O rei Roboão, a toda a pressa, montou no seu carro, a fim de fugir para Jerusalém."
+    },
+    {
+     "tela": "Assim, Israel se rebelou contra a casa de Davi até o dia de hoje.",
+     "voz": "Assim, Israel se rebelou contra a casa de Davi até o dia de hoje."
+    },
+    {
+     "tela": "Tendo ouvido todo o Israel que Jeroboão tinha voltado,",
+     "voz": "Tendo ouvido todo o Israel que Jeroboão tinha voltado,"
+    },
+    {
+     "tela": "mandaram chamá-lo para a congregação e fizeram-no rei sobre todo o Israel;",
+     "voz": "mandaram chamá-lo para a congregação e fizeram-no rei sobre todo o Israel;"
+    },
+    {
+     "tela": "não houve ninguém que seguisse a casa de Davi, senão somente a tribo de Judá.",
+     "voz": "não houve ninguém que seguisse a casa de Davi, senão somente a tribo de Judá."
+    },
+    {
+     "tela": "Tendo Roboão chegado a Jerusalém, fez ajuntar toda a casa de Judá e a tribo de Benjamim,",
+     "voz": "Tendo Roboão chegado a Jerusalém, fez ajuntar toda a casa de Judá e a tribo de Benjamim,"
+    },
+    {
+     "tela": "cento e oitenta mil homens escolhidos, que eram guerreiros,",
+     "voz": "cento e oitenta mil homens escolhidos, que eram guerreiros,"
+    },
+    {
+     "tela": "para pelejar contra a casa de Israel, a fim de restituir o reino a Roboão, filho de Salomão.",
+     "voz": "para pelejar contra a casa de Israel, a fim de restituir o reino a Roboão, filho de Salomão."
+    },
+    {
+     "tela": "Veio, porém, a palavra de Deus a Semaías, homem de Deus, dizendo:",
+     "voz": "Veio, porém, a palavra de Deus a Semaías, homem de Deus, dizendo:"
+    },
+    {
+     "tela": "Fala a Roboão, filho de Salomão, rei de Judá, e a toda a casa de Judá e de Benjamim,",
+     "voz": "Fala a Roboão, filho de Salomão, rei de Judá, e a toda a casa de Judá e de Benjamim,"
+    },
+    {
+     "tela": "e ao restante do povo: Assim diz Jeová:",
+     "voz": "e ao restante do povo: Assim diz Jeová:"
+    },
+    {
+     "tela": "Não subireis, nem pelejareis contra vossos irmãos, filhos de Israel;",
+     "voz": "Não subireis, nem pelejareis contra vossos irmãos, filhos de Israel;"
+    },
+    {
+     "tela": "volte cada um para casa, porque isso veio da minha parte.",
+     "voz": "volte cada um para casa, porque isso veio da minha parte."
+    },
+    {
+     "tela": "Ouviram a palavra de Jeová, voltaram e se foram em obediência a ela.",
+     "voz": "Ouviram a palavra de Jeová, voltaram e se foram em obediência a ela."
+    },
+    {
+     "tela": "Então, edificou Jeroboão a Siquém, na região montanhosa de Efraim, e residiu ali;",
+     "voz": "Então, edificou Jeroboão a Siquém, na região montanhosa de Efraim, e residiu ali;"
+    },
+    {
+     "tela": "dali saiu e edificou a Penuel.",
+     "voz": "dali saiu e edificou a Penuel."
+    },
+    {
+     "tela": "Disse Jeroboão no seu coração:",
+     "voz": "Disse Jeroboão no seu coração:"
+    },
+    {
+     "tela": "Agora, tornará o reino para a casa de Davi.",
+     "voz": "Agora, tornará o reino para a casa de Davi."
+    },
+    {
+     "tela": "Se este povo subir para oferecer sacrifícios na Casa de Jeová, em Jerusalém,",
+     "voz": "Se este povo subir para oferecer sacrifícios na Casa de Jeová, em Jerusalém,"
+    },
+    {
+     "tela": "o coração dele se tornará para o seu senhor Roboão, rei de Judá;",
+     "voz": "o coração dele se tornará para o seu senhor Roboão, rei de Judá;"
+    },
+    {
+     "tela": "a mim me matarão e voltarão para Roboão, rei de Judá.",
+     "voz": "a mim me matarão e voltarão para Roboão, rei de Judá."
+    },
+    {
+     "tela": "Pelo que o rei, depois de conselhos tomados, fez de ouro dois bezerros e disse ao povo:",
+     "voz": "Pelo que o rei, depois de conselhos tomados, fez de ouro dois bezerros e disse ao povo:"
+    },
+    {
+     "tela": "Basta de subirdes a Jerusalém;",
+     "voz": "Basta de subirdes a Jerusalém;"
+    },
+    {
+     "tela": "eis os teus deuses, ó Israel, que te tiraram da terra do Egito.",
+     "voz": "eis os teus deuses, ó Israel, que te tiraram da terra do Egito."
+    },
+    {
+     "tela": "Pôs um em Betel e o outro colocou ele em Dã.",
+     "voz": "Pôs um em Betel e o outro colocou ele em Dã."
+    },
+    {
+     "tela": "Isso se tornou em pecado, pois o povo ia até Dã a adorar o bezerro.",
+     "voz": "Isso se tornou em pecado, pois o povo ia até Dã a adorar o bezerro."
+    },
+    {
+     "tela": "Nos altos, fez casas e, dentre todo o povo,",
+     "voz": "Nos altos, fez casas e, dentre todo o povo,"
+    },
+    {
+     "tela": "constituiu sacerdotes que não eram dos filhos de Levi.",
+     "voz": "constituiu sacerdotes que não eram dos filhos de Levi."
+    },
+    {
+     "tela": "Jeroboão ordenou uma festa no oitavo mês, aos quinze dias do mês,",
+     "voz": "Jeroboão ordenou uma festa no oitavo mês, aos quinze dias do mês,"
+    },
+    {
+     "tela": "como a festa que se celebrava em Judá, e subiu ao altar.",
+     "voz": "como a festa que se celebrava em Judá, e subiu ao altar."
+    },
+    {
+     "tela": "Assim fez em Betel, oferecendo sacrifícios aos bezerros que tinha fabricado;",
+     "voz": "Assim fez em Betel, oferecendo sacrifícios aos bezerros que tinha fabricado;"
+    },
+    {
+     "tela": "e estabeleceu em Betel os sacerdotes dos altos que fizera.",
+     "voz": "e estabeleceu em Betel os sacerdotes dos altos que fizera."
+    },
+    {
+     "tela": "Subiu ao altar que ele fizera em Betel, ao décimo quinto dia do oitavo mês, isto é,",
+     "voz": "Subiu ao altar que ele fizera em Betel, ao décimo quinto dia do oitavo mês, isto é,"
+    },
+    {
+     "tela": "do mês que ele tinha escolhido a seu bel prazer;",
+     "voz": "do mês que ele tinha escolhido a seu bel prazer;"
+    },
+    {
+     "tela": "e ordenou uma festa para os filhos de Israel e subiu ao altar para queimar incenso.",
+     "voz": "e ordenou uma festa para os filhos de Israel e subiu ao altar para queimar incenso."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "O rei Salomão, tão sábio, terminou a vida de um jeito triste.",
+     "voz": "O rei Salomão, tão sábio, terminou a vida de um jeito triste."
+    },
+    {
+     "tela": "Ele se casou com muitas mulheres estrangeiras, o que a lei de Deus proibia.",
+     "voz": "Ele se casou com muitas mulheres estrangeiras, o que a lei de Deus proibia."
+    },
+    {
+     "tela": "Na velhice, elas desviaram o seu coração para outros deuses.",
+     "voz": "Na velhice, elas desviaram o seu coração para outros deuses."
+    },
+    {
+     "tela": "Salomão chegou a construir altares para ídolos dos povos vizinhos.",
+     "voz": "Salomão chegou a construir altares para ídolos dos povos vizinhos."
+    },
+    {
+     "tela": "O Senhor, que tinha aparecido a ele duas vezes, ficou irado e disse:",
+     "voz": "O Senhor, que tinha aparecido a ele duas vezes, ficou irado e disse:"
+    },
+    {
+     "tela": "vou tirar o reino da sua família, mas por amor de Davi deixarei uma tribo para o seu filho.",
+     "voz": "vou tirar o reino da sua família, mas por amor de Davi deixarei uma tribo para o seu filho."
+    },
+    {
+     "tela": "Então surgiram inimigos. Um deles foi Jeroboão, um servo de Salomão.",
+     "voz": "Então surgiram inimigos. Um deles foi Jeroboão, um servo de Salomão."
+    },
+    {
+     "tela": "O profeta Aías o encontrou no caminho,",
+     "voz": "O profeta Aías o encontrou no caminho,"
+    },
+    {
+     "tela": "rasgou uma capa nova em doze pedaços e lhe deu dez, dizendo que ele reinaria sobre dez tribos.",
+     "voz": "rasgou uma capa nova em doze pedaços e lhe deu dez, dizendo que ele reinaria sobre dez tribos."
+    },
+    {
+     "tela": "Depois de quarenta anos de reinado, Salomão morreu,",
+     "voz": "Depois de quarenta anos de reinado, Salomão morreu,"
+    },
+    {
+     "tela": "e o seu filho Roboão foi a Siquém para ser feito rei. O povo pediu:",
+     "voz": "e o seu filho Roboão foi a Siquém para ser feito rei. O povo pediu:"
+    },
+    {
+     "tela": "alivie o peso que o seu pai colocou sobre nós, e nós o serviremos.",
+     "voz": "alivie o peso que o seu pai colocou sobre nós, e nós o serviremos."
+    },
+    {
+     "tela": "Os conselheiros mais velhos disseram:",
+     "voz": "Os conselheiros mais velhos disseram:"
+    },
+    {
+     "tela": "fale com bondade, e eles o servirão para sempre.",
+     "voz": "fale com bondade, e eles o servirão para sempre."
+    },
+    {
+     "tela": "Mas Roboão ouviu os jovens da sua idade e respondeu com dureza:",
+     "voz": "Mas Roboão ouviu os jovens da sua idade e respondeu com dureza:"
+    },
+    {
+     "tela": "o meu pai pôs um peso sobre vocês, eu vou aumentá-lo.",
+     "voz": "o meu pai pôs um peso sobre vocês, eu vou aumentá-lo."
+    },
+    {
+     "tela": "Então dez tribos se separaram e fizeram Jeroboão rei.",
+     "voz": "Então dez tribos se separaram e fizeram Jeroboão rei."
+    },
+    {
+     "tela": "Só Judá ficou com Roboão.",
+     "voz": "Só Judá ficou com Roboão."
+    },
+    {
+     "tela": "Com medo de perder o povo, Jeroboão fez dois bezerros de ouro e disse:",
+     "voz": "Com medo de perder o povo, Jeroboão fez dois bezerros de ouro e disse:"
+    },
+    {
+     "tela": "aqui estão os seus deuses.",
+     "voz": "aqui estão os seus deuses."
+    },
+    {
+     "tela": "E isso se tornou pecado para Israel.",
+     "voz": "E isso se tornou pecado para Israel."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que um coração dividido entre Deus e outras coisas acaba dividindo também a",
+     "voz": "Aprendemos que um coração dividido entre Deus e outras coisas acaba dividindo também a"
+    },
+    {
+     "tela": "família e a nação. O desvio de Salomão não aconteceu de uma vez.",
+     "voz": "família e a nação. O desvio de Salomão não aconteceu de uma vez."
+    },
+    {
+     "tela": "Foi aos poucos, uma concessão de cada vez.",
+     "voz": "Foi aos poucos, uma concessão de cada vez."
+    },
+    {
+     "tela": "Por isso precisamos vigiar o coração em todas as idades, também na velhice.",
+     "voz": "Por isso precisamos vigiar o coração em todas as idades, também na velhice."
+    },
+    {
+     "tela": "Aprendemos ainda o valor de ouvir os conselhos dos mais velhos.",
+     "voz": "Aprendemos ainda o valor de ouvir os conselhos dos mais velhos."
+    },
+    {
+     "tela": "Roboão desprezou a sabedoria dos anciãos e perdeu a maior parte do reino.",
+     "voz": "Roboão desprezou a sabedoria dos anciãos e perdeu a maior parte do reino."
+    },
+    {
+     "tela": "A dureza afasta as pessoas; a bondade as aproxima.",
+     "voz": "A dureza afasta as pessoas; a bondade as aproxima."
+    },
+    {
+     "tela": "E aprendemos com Jeroboão que não se pode inventar uma religião de conveniência.",
+     "voz": "E aprendemos com Jeroboão que não se pode inventar uma religião de conveniência."
+    },
+    {
+     "tela": "Ele adaptou a fé para proteger o seu poder, e levou o povo inteiro para longe de Deus.",
+     "voz": "Ele adaptou a fé para proteger o seu poder, e levou o povo inteiro para longe de Deus."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Mesmo rasgando o reino, Deus guardou uma tribo para a família de Davi,",
+     "voz": "Mesmo rasgando o reino, Deus guardou uma tribo para a família de Davi,"
+    },
+    {
+     "tela": "como uma lâmpada acesa em Jerusalém.",
+     "voz": "como uma lâmpada acesa em Jerusalém."
+    },
+    {
+     "tela": "Essa lâmpada nunca se apagou, porque dela viria Jesus, o Filho de Davi. Roboão disse ao povo:",
+     "voz": "Essa lâmpada nunca se apagou, porque dela viria Jesus, o Filho de Davi. Roboão disse ao povo:"
+    },
+    {
+     "tela": "eu vou aumentar o seu peso. Jesus diz o contrário:",
+     "voz": "eu vou aumentar o seu peso. Jesus diz o contrário:"
+    },
+    {
+     "tela": "vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei,",
+     "voz": "vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei,"
+    },
+    {
+     "tela": "porque o meu jugo é suave e o meu fardo é leve.",
+     "voz": "porque o meu jugo é suave e o meu fardo é leve."
+    },
+    {
+     "tela": "Jeroboão dividiu o povo para manter o poder.",
+     "voz": "Jeroboão dividiu o povo para manter o poder."
+    },
+    {
+     "tela": "Jesus derrubou os muros que separam as pessoas e fez de todos os que creem um só povo,",
+     "voz": "Jesus derrubou os muros que separam as pessoas e fez de todos os que creem um só povo,"
+    },
+    {
+     "tela": "a sua igreja.",
+     "voz": "a sua igreja."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Pergunte a si mesmo: existe alguma coisa ocupando o lugar de Deus no meu coração?",
+     "voz": "Pergunte a si mesmo: existe alguma coisa ocupando o lugar de Deus no meu coração?"
+    },
+    {
+     "tela": "Pode ser uma preocupação, um apego ou um costume.",
+     "voz": "Pode ser uma preocupação, um apego ou um costume."
+    },
+    {
+     "tela": "Entregue isso ao Senhor em oração.",
+     "voz": "Entregue isso ao Senhor em oração."
+    },
+    {
+     "tela": "Valorize os conselhos dos mais velhos e, se você é uma pessoa mais experiente,",
+     "voz": "Valorize os conselhos dos mais velhos e, se você é uma pessoa mais experiente,"
+    },
+    {
+     "tela": "aconselhe com amor e paciência.",
+     "voz": "aconselhe com amor e paciência."
+    },
+    {
+     "tela": "Fale com bondade em casa e na igreja;",
+     "voz": "Fale com bondade em casa e na igreja;"
+    },
+    {
+     "tela": "palavras duras dividem, palavras mansas unem.",
+     "voz": "palavras duras dividem, palavras mansas unem."
+    },
+    {
+     "tela": "E se você se sente cansado ou carregado, leve o seu fardo a Jesus hoje. O jugo dele é suave.",
+     "voz": "E se você se sente cansado ou carregado, leve o seu fardo a Jesus hoje. O jugo dele é suave."
+    }
+   ]
+  }
+ ]
+}

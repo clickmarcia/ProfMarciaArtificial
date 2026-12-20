@@ -1,0 +1,483 @@
+{
+ "numero": 7,
+ "titulo": "Início do ministério de Elias contra Acabe",
+ "referencia": "1 Reis 16.29 a 17.24",
+ "autor": "Penha Azevedo",
+ "resumo": "Na seca, Deus sustentou Elias com corvos e depois por meio de uma viúva pobre. A farinha e o azeite não acabaram.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o profeta Elias, de barba e manto de pelos, sentado junto a um pequeno riacho entre rochas, enquanto dois corvos pousam trazendo pão e carne; luz suave da manhã no vale de Querite. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 16, versículos 29 a 34",
+   "frases": [
+    {
+     "tela": "No trigésimo oitavo ano de Asa, rei de Judá, começou Acabe, filho de Onri,",
+     "voz": "No trigésimo oitavo ano de Asa, rei de Judá, começou Acabe, filho de Onri,"
+    },
+    {
+     "tela": "a reinar sobre Israel; e reinou sobre Israel, em Samaria, vinte e dois anos.",
+     "voz": "a reinar sobre Israel; e reinou sobre Israel, em Samaria, vinte e dois anos."
+    },
+    {
+     "tela": "Acabe, filho de Onri, fez o mal à vista de Jeová mais do que todos os que foram antes dele.",
+     "voz": "Acabe, filho de Onri, fez o mal à vista de Jeová mais do que todos os que foram antes dele."
+    },
+    {
+     "tela": "Como se fora coisa de somenos importância andar ele nos pecados de Jeroboão,",
+     "voz": "Como se fora coisa de somenos importância andar ele nos pecados de Jeroboão,"
+    },
+    {
+     "tela": "filho de Nebate, tomou por mulher a Jezabel, filha de Etbaal, rei dos sidônios, e foi,",
+     "voz": "filho de Nebate, tomou por mulher a Jezabel, filha de Etbaal, rei dos sidônios, e foi,"
+    },
+    {
+     "tela": "e serviu a Baal, e o adorou.",
+     "voz": "e serviu a Baal, e o adorou."
+    },
+    {
+     "tela": "Levantou um altar para Baal na casa de Baal, que ele tinha edificado em Samaria.",
+     "voz": "Levantou um altar para Baal na casa de Baal, que ele tinha edificado em Samaria."
+    },
+    {
+     "tela": "Também fabricou Acabe a Aserá, e fez muito mais para irritar a Jeová, Deus de Israel,",
+     "voz": "Também fabricou Acabe a Aserá, e fez muito mais para irritar a Jeová, Deus de Israel,"
+    },
+    {
+     "tela": "do que todos os reis de Israel que foram antes dele.",
+     "voz": "do que todos os reis de Israel que foram antes dele."
+    },
+    {
+     "tela": "Foi em seus dias que Hiel, betelita, edificou a Jericó;",
+     "voz": "Foi em seus dias que Hiel, betelita, edificou a Jericó;"
+    },
+    {
+     "tela": "quando lançou os seus alicerces, morreu-lhe Abirão, seu primogênito;",
+     "voz": "quando lançou os seus alicerces, morreu-lhe Abirão, seu primogênito;"
+    },
+    {
+     "tela": "e, quando colocou as suas portas, morreu-lhe Segube, seu filho mais moço,",
+     "voz": "e, quando colocou as suas portas, morreu-lhe Segube, seu filho mais moço,"
+    },
+    {
+     "tela": "conforme a palavra que Jeová falou por intermédio de Josué, filho de Num.",
+     "voz": "conforme a palavra que Jeová falou por intermédio de Josué, filho de Num."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 17, versículos 1 a 12",
+   "frases": [
+    {
+     "tela": "Elias, tisbita, que era dos que peregrinavam em Gileade, disse a Acabe:",
+     "voz": "Elias, tisbita, que era dos que peregrinavam em Gileade, disse a Acabe:"
+    },
+    {
+     "tela": "Pela vida de Jeová, Deus de Israel, em cuja presença estou,",
+     "voz": "Pela vida de Jeová, Deus de Israel, em cuja presença estou,"
+    },
+    {
+     "tela": "não haverá neste ano nem orvalho nem chuva, senão conforme a minha palavra.",
+     "voz": "não haverá neste ano nem orvalho nem chuva, senão conforme a minha palavra."
+    },
+    {
+     "tela": "Veio a ele a palavra de Jeová, dizendo:",
+     "voz": "Veio a ele a palavra de Jeová, dizendo:"
+    },
+    {
+     "tela": "Retira-te daqui, vai para a banda do oriente e esconde-te junto da torrente de Querite,",
+     "voz": "Retira-te daqui, vai para a banda do oriente e esconde-te junto da torrente de Querite,"
+    },
+    {
+     "tela": "que está defronte do Jordão. Beberás da torrente;",
+     "voz": "que está defronte do Jordão. Beberás da torrente;"
+    },
+    {
+     "tela": "eu ordenei aos corvos que te sustentem ali mesmo.",
+     "voz": "eu ordenei aos corvos que te sustentem ali mesmo."
+    },
+    {
+     "tela": "Partiu e fez conforme a ordem de Jeová,",
+     "voz": "Partiu e fez conforme a ordem de Jeová,"
+    },
+    {
+     "tela": "porque foi e habitou junto da torrente de Querite, que está defronte do Jordão.",
+     "voz": "porque foi e habitou junto da torrente de Querite, que está defronte do Jordão."
+    },
+    {
+     "tela": "Os corvos traziam-lhe pela manhã pão e carne, também, de tarde, pão e carne;",
+     "voz": "Os corvos traziam-lhe pela manhã pão e carne, também, de tarde, pão e carne;"
+    },
+    {
+     "tela": "e ele bebia da torrente. Mas passados dias, secou a torrente, porque não chovia sobre a terra.",
+     "voz": "e ele bebia da torrente. Mas passados dias, secou a torrente, porque não chovia sobre a terra."
+    },
+    {
+     "tela": "Veio-lhe a palavra de Jeová, dizendo:",
+     "voz": "Veio-lhe a palavra de Jeová, dizendo:"
+    },
+    {
+     "tela": "Levanta-te, vai para Sarepta, que pertence a Sidom, e ali habita.",
+     "voz": "Levanta-te, vai para Sarepta, que pertence a Sidom, e ali habita."
+    },
+    {
+     "tela": "Eis que ordenei ali a uma mulher viúva que te sustente.",
+     "voz": "Eis que ordenei ali a uma mulher viúva que te sustente."
+    },
+    {
+     "tela": "Levantou-se e foi para Sarepta.",
+     "voz": "Levantou-se e foi para Sarepta."
+    },
+    {
+     "tela": "Quando chegou à porta da cidade, estava ali uma mulher viúva apanhando lenha;",
+     "voz": "Quando chegou à porta da cidade, estava ali uma mulher viúva apanhando lenha;"
+    },
+    {
+     "tela": "ele a chamou e lhe disse:",
+     "voz": "ele a chamou e lhe disse:"
+    },
+    {
+     "tela": "Traze-me, num vaso, um pouco de água para eu beber.",
+     "voz": "Traze-me, num vaso, um pouco de água para eu beber."
+    },
+    {
+     "tela": "Indo ela a trazê-la, ele a chamou e lhe disse:",
+     "voz": "Indo ela a trazê-la, ele a chamou e lhe disse:"
+    },
+    {
+     "tela": "Traze-me também um bocado de pão na tua mão. Ela respondeu:",
+     "voz": "Traze-me também um bocado de pão na tua mão. Ela respondeu:"
+    },
+    {
+     "tela": "Pela vida de Jeová, teu Deus, não tenho pão,",
+     "voz": "Pela vida de Jeová, teu Deus, não tenho pão,"
+    },
+    {
+     "tela": "senão somente um punhado de farinha no vaso e um pouco de azeite na almotolia.",
+     "voz": "senão somente um punhado de farinha no vaso e um pouco de azeite na almotolia."
+    },
+    {
+     "tela": "Eis que ando apanhando uns gravetos para ir prepará-lo para mim e para meu filho,",
+     "voz": "Eis que ando apanhando uns gravetos para ir prepará-lo para mim e para meu filho,"
+    },
+    {
+     "tela": "a fim de que o comamos e morramos.",
+     "voz": "a fim de que o comamos e morramos."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 17, versículos 13 a 24",
+   "frases": [
+    {
+     "tela": "Elias disse-lhe: Não temas, vai e faze como disseste;",
+     "voz": "Elias disse-lhe: Não temas, vai e faze como disseste;"
+    },
+    {
+     "tela": "mas primeiro faze dele para mim um pãozinho e traze-mo cá fora;",
+     "voz": "mas primeiro faze dele para mim um pãozinho e traze-mo cá fora;"
+    },
+    {
+     "tela": "para ti e para teu filho o farás depois.",
+     "voz": "para ti e para teu filho o farás depois."
+    },
+    {
+     "tela": "Porque assim diz Jeová, Deus de Israel:",
+     "voz": "Porque assim diz Jeová, Deus de Israel:"
+    },
+    {
+     "tela": "A farinha que está no vaso não se acabará, nem o azeite da almotolia faltará,",
+     "voz": "A farinha que está no vaso não se acabará, nem o azeite da almotolia faltará,"
+    },
+    {
+     "tela": "até o dia em que Jeová faça cair chuva sobre a terra.",
+     "voz": "até o dia em que Jeová faça cair chuva sobre a terra."
+    },
+    {
+     "tela": "Ela foi e fez conforme a palavra de Elias;",
+     "voz": "Ela foi e fez conforme a palavra de Elias;"
+    },
+    {
+     "tela": "comeram ele, e ela, e sua casa muitos dias.",
+     "voz": "comeram ele, e ela, e sua casa muitos dias."
+    },
+    {
+     "tela": "A farinha não se acabou no vaso, nem o azeite faltou na almotolia,",
+     "voz": "A farinha não se acabou no vaso, nem o azeite faltou na almotolia,"
+    },
+    {
+     "tela": "conforme a palavra que Jeová falou por meio de Elias.",
+     "voz": "conforme a palavra que Jeová falou por meio de Elias."
+    },
+    {
+     "tela": "Depois dessas coisas, adoeceu o filho da mulher, dona da casa,",
+     "voz": "Depois dessas coisas, adoeceu o filho da mulher, dona da casa,"
+    },
+    {
+     "tela": "e a sua doença foi tão grave, que não lhe ficou mais fôlego.",
+     "voz": "e a sua doença foi tão grave, que não lhe ficou mais fôlego."
+    },
+    {
+     "tela": "Então, disse ela a Elias:",
+     "voz": "Então, disse ela a Elias:"
+    },
+    {
+     "tela": "Que tenho eu contigo, ó homem de Deus?",
+     "voz": "Que tenho eu contigo, ó homem de Deus?"
+    },
+    {
+     "tela": "Vieste a mim para trazeres à memória o meu pecado e para matares a meu filho! Ele lhe disse:",
+     "voz": "Vieste a mim para trazeres à memória o meu pecado e para matares a meu filho! Ele lhe disse:"
+    },
+    {
+     "tela": "Dá-me teu filho. Tomou-o do seu regaço, e levou-o para cima, à câmara, onde ele mesmo assistia,",
+     "voz": "Dá-me teu filho. Tomou-o do seu regaço, e levou-o para cima, à câmara, onde ele mesmo assistia,"
+    },
+    {
+     "tela": "e pô-lo em cima do seu leito. Clamou a Jeová e disse:",
+     "voz": "e pô-lo em cima do seu leito. Clamou a Jeová e disse:"
+    },
+    {
+     "tela": "Ó Jeová, meu Deus, trouxeste também o mal sobre a viúva em cuja casa assisto,",
+     "voz": "Ó Jeová, meu Deus, trouxeste também o mal sobre a viúva em cuja casa assisto,"
+    },
+    {
+     "tela": "matando-lhe o filho? Estendeu-se sobre o menino três vezes, e clamou a Jeová, e disse:",
+     "voz": "matando-lhe o filho? Estendeu-se sobre o menino três vezes, e clamou a Jeová, e disse:"
+    },
+    {
+     "tela": "Ó Jeová, meu Deus, faze que a alma deste menino torne a entrar nele.",
+     "voz": "Ó Jeová, meu Deus, faze que a alma deste menino torne a entrar nele."
+    },
+    {
+     "tela": "Jeová ouviu a voz de Elias, e a alma do menino tornou a entrar nele, e reviveu.",
+     "voz": "Jeová ouviu a voz de Elias, e a alma do menino tornou a entrar nele, e reviveu."
+    },
+    {
+     "tela": "Elias tomou o menino, e desceu-o da sua câmara à casa, e entregou-o à sua mãe, e disse: Vê!",
+     "voz": "Elias tomou o menino, e desceu-o da sua câmara à casa, e entregou-o à sua mãe, e disse: Vê!"
+    },
+    {
+     "tela": "Teu filho vive! Então, disse a mulher a Elias:",
+     "voz": "Teu filho vive! Então, disse a mulher a Elias:"
+    },
+    {
+     "tela": "Agora, sei que tu és um homem de Deus e que a palavra de Jeová na tua boca é verdade.",
+     "voz": "Agora, sei que tu és um homem de Deus e que a palavra de Jeová na tua boca é verdade."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Acabe se tornou rei de Israel e fez mais mal do que todos os reis antes dele.",
+     "voz": "Acabe se tornou rei de Israel e fez mais mal do que todos os reis antes dele."
+    },
+    {
+     "tela": "Casou-se com Jezabel, filha do rei de Sidom, e passou a adorar Baal,",
+     "voz": "Casou-se com Jezabel, filha do rei de Sidom, e passou a adorar Baal,"
+    },
+    {
+     "tela": "o deus que o povo acreditava dar a chuva e as colheitas.",
+     "voz": "o deus que o povo acreditava dar a chuva e as colheitas."
+    },
+    {
+     "tela": "Construiu um templo e um altar para Baal em Samaria.",
+     "voz": "Construiu um templo e um altar para Baal em Samaria."
+    },
+    {
+     "tela": "Então apareceu Elias, um profeta de Tisbé, e disse a Acabe:",
+     "voz": "Então apareceu Elias, um profeta de Tisbé, e disse a Acabe:"
+    },
+    {
+     "tela": "Vive o Senhor, Deus de Israel, que nestes anos não haverá orvalho nem chuva,",
+     "voz": "Vive o Senhor, Deus de Israel, que nestes anos não haverá orvalho nem chuva,"
+    },
+    {
+     "tela": "senão segundo a minha palavra.",
+     "voz": "senão segundo a minha palavra."
+    },
+    {
+     "tela": "Deus mandou Elias se esconder junto ao ribeiro de Querite.",
+     "voz": "Deus mandou Elias se esconder junto ao ribeiro de Querite."
+    },
+    {
+     "tela": "Lá, ele bebia água do ribeiro, e os corvos lhe traziam pão e carne de manhã e de tarde.",
+     "voz": "Lá, ele bebia água do ribeiro, e os corvos lhe traziam pão e carne de manhã e de tarde."
+    },
+    {
+     "tela": "Depois de um tempo, o ribeiro secou.",
+     "voz": "Depois de um tempo, o ribeiro secou."
+    },
+    {
+     "tela": "Deus então mandou Elias para Sarepta, uma cidade estrangeira, na terra de Jezabel.",
+     "voz": "Deus então mandou Elias para Sarepta, uma cidade estrangeira, na terra de Jezabel."
+    },
+    {
+     "tela": "Na entrada da cidade, ele encontrou uma viúva apanhando lenha e pediu água e um pedaço de pão.",
+     "voz": "Na entrada da cidade, ele encontrou uma viúva apanhando lenha e pediu água e um pedaço de pão."
+    },
+    {
+     "tela": "Ela respondeu que só tinha um punhado de farinha e um pouco de azeite,",
+     "voz": "Ela respondeu que só tinha um punhado de farinha e um pouco de azeite,"
+    },
+    {
+     "tela": "para fazer uma última refeição para ela e o filho. Elias disse:",
+     "voz": "para fazer uma última refeição para ela e o filho. Elias disse:"
+    },
+    {
+     "tela": "não tenha medo, faça primeiro um pãozinho para mim,",
+     "voz": "não tenha medo, faça primeiro um pãozinho para mim,"
+    },
+    {
+     "tela": "porque a farinha não acabará e o azeite não faltará até o dia em que o Senhor mandar chuva.",
+     "voz": "porque a farinha não acabará e o azeite não faltará até o dia em que o Senhor mandar chuva."
+    },
+    {
+     "tela": "Ela obedeceu, e foi assim.",
+     "voz": "Ela obedeceu, e foi assim."
+    },
+    {
+     "tela": "Algum tempo depois, o filho da viúva adoeceu e morreu.",
+     "voz": "Algum tempo depois, o filho da viúva adoeceu e morreu."
+    },
+    {
+     "tela": "Elias levou o menino para o quarto, clamou ao Senhor três vezes, e o menino voltou a viver.",
+     "voz": "Elias levou o menino para o quarto, clamou ao Senhor três vezes, e o menino voltou a viver."
+    },
+    {
+     "tela": "A mulher disse:",
+     "voz": "A mulher disse:"
+    },
+    {
+     "tela": "agora sei que você é homem de Deus e que a palavra do Senhor na sua boca é verdade.",
+     "voz": "agora sei que você é homem de Deus e que a palavra do Senhor na sua boca é verdade."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que Deus cuida dos seus servos no lugar escondido.",
+     "voz": "Aprendemos que Deus cuida dos seus servos no lugar escondido."
+    },
+    {
+     "tela": "Antes de enviar Elias em público, Deus o preparou em silêncio, junto ao ribeiro.",
+     "voz": "Antes de enviar Elias em público, Deus o preparou em silêncio, junto ao ribeiro."
+    },
+    {
+     "tela": "Os tempos de espera também fazem parte do plano de Deus.",
+     "voz": "Os tempos de espera também fazem parte do plano de Deus."
+    },
+    {
+     "tela": "Aprendemos que, quando um recurso acaba, Deus abre outro caminho.",
+     "voz": "Aprendemos que, quando um recurso acaba, Deus abre outro caminho."
+    },
+    {
+     "tela": "O ribeiro secou, mas o Senhor já tinha preparado uma viúva em Sarepta.",
+     "voz": "O ribeiro secou, mas o Senhor já tinha preparado uma viúva em Sarepta."
+    },
+    {
+     "tela": "Aprendemos ainda com a fé daquela mulher.",
+     "voz": "Aprendemos ainda com a fé daquela mulher."
+    },
+    {
+     "tela": "Ela tinha pouquíssimo e, mesmo assim, deu primeiro.",
+     "voz": "Ela tinha pouquíssimo e, mesmo assim, deu primeiro."
+    },
+    {
+     "tela": "E Deus multiplicou o pouco.",
+     "voz": "E Deus multiplicou o pouco."
+    },
+    {
+     "tela": "A seca mostrou que Baal não tinha poder nenhum.",
+     "voz": "A seca mostrou que Baal não tinha poder nenhum."
+    },
+    {
+     "tela": "Quem manda na chuva, no pão e na vida é o Senhor.",
+     "voz": "Quem manda na chuva, no pão e na vida é o Senhor."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Jesus lembrou da viúva de Sarepta numa pregação em Nazaré,",
+     "voz": "Jesus lembrou da viúva de Sarepta numa pregação em Nazaré,"
+    },
+    {
+     "tela": "para mostrar que a graça de Deus alcança também os estrangeiros.",
+     "voz": "para mostrar que a graça de Deus alcança também os estrangeiros."
+    },
+    {
+     "tela": "Como Elias, Jesus alimentou uma multidão com muito pouco:",
+     "voz": "Como Elias, Jesus alimentou uma multidão com muito pouco:"
+    },
+    {
+     "tela": "cinco pães e dois peixinhos.",
+     "voz": "cinco pães e dois peixinhos."
+    },
+    {
+     "tela": "Em Naim, Jesus encontrou uma viúva levando o filho único para ser enterrado,",
+     "voz": "Em Naim, Jesus encontrou uma viúva levando o filho único para ser enterrado,"
+    },
+    {
+     "tela": "teve compaixão dela e devolveu o filho vivo. O povo disse:",
+     "voz": "teve compaixão dela e devolveu o filho vivo. O povo disse:"
+    },
+    {
+     "tela": "um grande profeta se levantou entre nós.",
+     "voz": "um grande profeta se levantou entre nós."
+    },
+    {
+     "tela": "Jesus é o pão da vida, que nunca acaba, e ele mesmo disse:",
+     "voz": "Jesus é o pão da vida, que nunca acaba, e ele mesmo disse:"
+    },
+    {
+     "tela": "eu sou a ressurreição e a vida.",
+     "voz": "eu sou a ressurreição e a vida."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Se você está num tempo de espera ou de escassez, confie:",
+     "voz": "Se você está num tempo de espera ou de escassez, confie:"
+    },
+    {
+     "tela": "o mesmo Deus que alimentou Elias cuida de você.",
+     "voz": "o mesmo Deus que alimentou Elias cuida de você."
+    },
+    {
+     "tela": "Ele conhece cada necessidade da sua casa.",
+     "voz": "Ele conhece cada necessidade da sua casa."
+    },
+    {
+     "tela": "Ofereça ao Senhor o pouco que você tem, seja tempo, oração,",
+     "voz": "Ofereça ao Senhor o pouco que você tem, seja tempo, oração,"
+    },
+    {
+     "tela": "uma visita ou uma ajuda a alguém, e veja Deus multiplicar.",
+     "voz": "uma visita ou uma ajuda a alguém, e veja Deus multiplicar."
+    },
+    {
+     "tela": "Tenha um coração aberto aos de fora, como Deus teve com a viúva estrangeira.",
+     "voz": "Tenha um coração aberto aos de fora, como Deus teve com a viúva estrangeira."
+    },
+    {
+     "tela": "E nas horas de dor, clame ao Senhor como Elias clamou.",
+     "voz": "E nas horas de dor, clame ao Senhor como Elias clamou."
+    },
+    {
+     "tela": "A palavra de Deus é verdade, e ele é o Senhor da vida.",
+     "voz": "A palavra de Deus é verdade, e ele é o Senhor da vida."
+    }
+   ]
+  }
+ ]
+}

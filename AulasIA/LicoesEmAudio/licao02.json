@@ -1,0 +1,1058 @@
+{
+ "numero": 2,
+ "titulo": "Início do reinado de Salomão",
+ "referencia": "1 Reis 2.12 a 4.34",
+ "autor": "Bruno Faé",
+ "resumo": "Salomão pediu a Deus um coração sábio e recebeu sabedoria, riqueza e paz. Mas só agrada a Deus quem obedece de verdade.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: o jovem rei Salomão ajoelhado em oração à noite em Gibeão, diante de um altar simples, com uma luz dourada e suave descendo do céu estrelado sobre ele; ao fundo, tendas e colinas da antiga Israel. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 2, versículos 12 a 29",
+   "frases": [
+    {
+     "tela": "Salomão sentou-se no trono de seu pai Davi, e o seu reino fortificou-se sobremaneira.",
+     "voz": "Salomão sentou-se no trono de seu pai Davi, e o seu reino fortificou-se sobremaneira."
+    },
+    {
+     "tela": "Então, foi Adonias, filho de Hagite, ter com Bate-Seba, mãe de Salomão, que lhe perguntou:",
+     "voz": "Então, foi Adonias, filho de Hagite, ter com Bate-Seba, mãe de Salomão, que lhe perguntou:"
+    },
+    {
+     "tela": "É de paz a tua vinda? Respondeu ele: É de paz. E acrescentou:",
+     "voz": "É de paz a tua vinda? Respondeu ele: É de paz. E acrescentou:"
+    },
+    {
+     "tela": "Tenho alguma coisa que te dizer. Ela tornou: Dize-a. Então, ele disse:",
+     "voz": "Tenho alguma coisa que te dizer. Ela tornou: Dize-a. Então, ele disse:"
+    },
+    {
+     "tela": "Tu sabes que o reino era meu e que todo o Israel me tinha escolhido com preferência para",
+     "voz": "Tu sabes que o reino era meu e que todo o Israel me tinha escolhido com preferência para"
+    },
+    {
+     "tela": "reinar; contudo, o reino foi transferido e passou a ser de meu irmão, porque Jeová lho deu.",
+     "voz": "reinar; contudo, o reino foi transferido e passou a ser de meu irmão, porque Jeová lho deu."
+    },
+    {
+     "tela": "Agora, uma só coisa te peço; não ma recuses. Ela lhe disse: Fala. Ele disse:",
+     "voz": "Agora, uma só coisa te peço; não ma recuses. Ela lhe disse: Fala. Ele disse:"
+    },
+    {
+     "tela": "Fala ao rei Salomão (pois não to recusará.) que me dê por mulher a Abisague, sunamita.",
+     "voz": "Fala ao rei Salomão (pois não to recusará.) que me dê por mulher a Abisague, sunamita."
+    },
+    {
+     "tela": "Bate-Seba respondeu: Pois bem, eu falarei por ti ao rei.",
+     "voz": "Bate-Seba respondeu: Pois bem, eu falarei por ti ao rei."
+    },
+    {
+     "tela": "Portanto, Bate-Seba foi ter com o rei Salomão, para lhe falar por Adonias.",
+     "voz": "Portanto, Bate-Seba foi ter com o rei Salomão, para lhe falar por Adonias."
+    },
+    {
+     "tela": "O rei levantou-se para a receber, e fez-lhe uma reverência, e sentou-se no seu trono,",
+     "voz": "O rei levantou-se para a receber, e fez-lhe uma reverência, e sentou-se no seu trono,"
+    },
+    {
+     "tela": "e mandou pôr um trono para a rainha-mãe, que se assentou à sua direita. Disse ela:",
+     "voz": "e mandou pôr um trono para a rainha-mãe, que se assentou à sua direita. Disse ela:"
+    },
+    {
+     "tela": "É só uma pequena coisa que eu te peço; não ma recuses. O rei respondeu-lhe:",
+     "voz": "É só uma pequena coisa que eu te peço; não ma recuses. O rei respondeu-lhe:"
+    },
+    {
+     "tela": "Pede, minha mãe, pois não ta recusarei. Ela disse:",
+     "voz": "Pede, minha mãe, pois não ta recusarei. Ela disse:"
+    },
+    {
+     "tela": "Dê-se Abisague, sunamita, por mulher a Adonias, teu irmão.",
+     "voz": "Dê-se Abisague, sunamita, por mulher a Adonias, teu irmão."
+    },
+    {
+     "tela": "Respondeu o rei Salomão à sua mãe:",
+     "voz": "Respondeu o rei Salomão à sua mãe:"
+    },
+    {
+     "tela": "Por que pedes tu a Abisague, sunamita, para Adonias?",
+     "voz": "Por que pedes tu a Abisague, sunamita, para Adonias?"
+    },
+    {
+     "tela": "Pede também para ele o reino (pois é meu irmão mais velho.);",
+     "voz": "Pede também para ele o reino (pois é meu irmão mais velho.);"
+    },
+    {
+     "tela": "sim, para ele, e para o sacerdote Abiatar, e para Joabe, filho de Zeruia.",
+     "voz": "sim, para ele, e para o sacerdote Abiatar, e para Joabe, filho de Zeruia."
+    },
+    {
+     "tela": "Jurou o rei Salomão por Jeová, dizendo:",
+     "voz": "Jurou o rei Salomão por Jeová, dizendo:"
+    },
+    {
+     "tela": "Assim me faça Deus e ainda mais, se Adonias não falou esta palavra contra a sua própria vida.",
+     "voz": "Assim me faça Deus e ainda mais, se Adonias não falou esta palavra contra a sua própria vida."
+    },
+    {
+     "tela": "Agora, juro pela vida de Jeová, que me estabeleceu e me colocou no trono de Davi,",
+     "voz": "Agora, juro pela vida de Jeová, que me estabeleceu e me colocou no trono de Davi,"
+    },
+    {
+     "tela": "meu pai, fazendo-me uma casa, como prometeu, que hoje será morto Adonias.",
+     "voz": "meu pai, fazendo-me uma casa, como prometeu, que hoje será morto Adonias."
+    },
+    {
+     "tela": "O rei Salomão deu ordem a Benaia, filho de Joiada, o qual o agrediu de modo que morreu.",
+     "voz": "O rei Salomão deu ordem a Benaia, filho de Joiada, o qual o agrediu de modo que morreu."
+    },
+    {
+     "tela": "Disse também o rei ao sacerdote Abiatar:",
+     "voz": "Disse também o rei ao sacerdote Abiatar:"
+    },
+    {
+     "tela": "Vai-te para Anatote, para os teus campos, porque és digno de morte.",
+     "voz": "Vai-te para Anatote, para os teus campos, porque és digno de morte."
+    },
+    {
+     "tela": "Eu te não tirarei a vida hoje, porque levaste a arca do Senhor Jeová diante de meu pai",
+     "voz": "Eu te não tirarei a vida hoje, porque levaste a arca do Senhor Jeová diante de meu pai"
+    },
+    {
+     "tela": "Davi, e porque foste afligido em todas as aflições de meu pai.",
+     "voz": "Davi, e porque foste afligido em todas as aflições de meu pai."
+    },
+    {
+     "tela": "Expulsou Salomão a Abiatar, para que não fosse sacerdote de Jeová,",
+     "voz": "Expulsou Salomão a Abiatar, para que não fosse sacerdote de Jeová,"
+    },
+    {
+     "tela": "a fim de se cumprir a palavra que Jeová tinha proferido em Siló acerca da casa de Eli.",
+     "voz": "a fim de se cumprir a palavra que Jeová tinha proferido em Siló acerca da casa de Eli."
+    },
+    {
+     "tela": "Chegando essa notícia a Joabe (pois Joabe tinha seguido o partido de Adonias,",
+     "voz": "Chegando essa notícia a Joabe (pois Joabe tinha seguido o partido de Adonias,"
+    },
+    {
+     "tela": "ainda que não seguiu o de Absalão.),",
+     "voz": "ainda que não seguiu o de Absalão.),"
+    },
+    {
+     "tela": "fugiu ele para a tenda de Jeová e abraçou-se com os chifres do altar. Foi dito ao rei Salomão:",
+     "voz": "fugiu ele para a tenda de Jeová e abraçou-se com os chifres do altar. Foi dito ao rei Salomão:"
+    },
+    {
+     "tela": "Joabe fugiu para a tenda de Jeová e eis que está junto ao altar.",
+     "voz": "Joabe fugiu para a tenda de Jeová e eis que está junto ao altar."
+    },
+    {
+     "tela": "Salomão mandou a Benaia, filho de Joiada, dizendo: Vai, fere-o.",
+     "voz": "Salomão mandou a Benaia, filho de Joiada, dizendo: Vai, fere-o."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 2, versículos 30 a 46",
+   "frases": [
+    {
+     "tela": "Foi Benaia à tenda de Jeová e disse-lhe: Assim diz o rei: Sai para fora. Respondeu Joabe:",
+     "voz": "Foi Benaia à tenda de Jeová e disse-lhe: Assim diz o rei: Sai para fora. Respondeu Joabe:"
+    },
+    {
+     "tela": "Não sairei, porém hei de morrer aqui.",
+     "voz": "Não sairei, porém hei de morrer aqui."
+    },
+    {
+     "tela": "Benaia deu parte disso ao rei, dizendo:",
+     "voz": "Benaia deu parte disso ao rei, dizendo:"
+    },
+    {
+     "tela": "Assim falou Joabe e assim me respondeu. Disse-lhe o rei: Faze como ele te disse.",
+     "voz": "Assim falou Joabe e assim me respondeu. Disse-lhe o rei: Faze como ele te disse."
+    },
+    {
+     "tela": "Mata-o e sepulta-o, para que tires de sobre mim e de sobre a casa de meu pai o sangue",
+     "voz": "Mata-o e sepulta-o, para que tires de sobre mim e de sobre a casa de meu pai o sangue"
+    },
+    {
+     "tela": "que Joabe sem causa derramou.",
+     "voz": "que Joabe sem causa derramou."
+    },
+    {
+     "tela": "Jeová fará recair o sangue dele sobre a sua cabeça,",
+     "voz": "Jeová fará recair o sangue dele sobre a sua cabeça,"
+    },
+    {
+     "tela": "porque deu sobre dois homens mais justos e melhores do que ele e,",
+     "voz": "porque deu sobre dois homens mais justos e melhores do que ele e,"
+    },
+    {
+     "tela": "sem meu pai Davi o saber, matou à espada a Abner,",
+     "voz": "sem meu pai Davi o saber, matou à espada a Abner,"
+    },
+    {
+     "tela": "filho de Ner e general do exército de Israel, e a Amasa,",
+     "voz": "filho de Ner e general do exército de Israel, e a Amasa,"
+    },
+    {
+     "tela": "filho de Jéter e general do exército de Judá.",
+     "voz": "filho de Jéter e general do exército de Judá."
+    },
+    {
+     "tela": "Assim, o sangue destes recairá para sempre sobre a cabeça de Joabe e sobre a cabeça da",
+     "voz": "Assim, o sangue destes recairá para sempre sobre a cabeça de Joabe e sobre a cabeça da"
+    },
+    {
+     "tela": "sua descendência;",
+     "voz": "sua descendência;"
+    },
+    {
+     "tela": "mas a Davi, e à sua descendência, e à sua casa, e ao seu trono dê Jeová paz para sempre.",
+     "voz": "mas a Davi, e à sua descendência, e à sua casa, e ao seu trono dê Jeová paz para sempre."
+    },
+    {
+     "tela": "Subiu Benaia, filho de Joiada, agrediu a Joabe e matou-o.",
+     "voz": "Subiu Benaia, filho de Joiada, agrediu a Joabe e matou-o."
+    },
+    {
+     "tela": "Joabe foi sepultado em sua casa, no deserto.",
+     "voz": "Joabe foi sepultado em sua casa, no deserto."
+    },
+    {
+     "tela": "Em lugar dele, constituiu o rei por general do exército a Benaia, filho de Joiada, e,",
+     "voz": "Em lugar dele, constituiu o rei por general do exército a Benaia, filho de Joiada, e,"
+    },
+    {
+     "tela": "em lugar de Abiatar, constituiu o rei por sacerdote a Zadoque.",
+     "voz": "em lugar de Abiatar, constituiu o rei por sacerdote a Zadoque."
+    },
+    {
+     "tela": "Mandou o rei também chamar a Simei e disse-lhe:",
+     "voz": "Mandou o rei também chamar a Simei e disse-lhe:"
+    },
+    {
+     "tela": "Edifica-te uma casa em Jerusalém e habita aí;",
+     "voz": "Edifica-te uma casa em Jerusalém e habita aí;"
+    },
+    {
+     "tela": "daí não saias nem para uma nem para outra parte.",
+     "voz": "daí não saias nem para uma nem para outra parte."
+    },
+    {
+     "tela": "Pois fica sabendo que, no dia em que saíres e passares a torrente de Cedrom,",
+     "voz": "Pois fica sabendo que, no dia em que saíres e passares a torrente de Cedrom,"
+    },
+    {
+     "tela": "sem falta hás de morrer. O teu sangue recairá sobre a tua cabeça. Respondeu Simei ao rei:",
+     "voz": "sem falta hás de morrer. O teu sangue recairá sobre a tua cabeça. Respondeu Simei ao rei:"
+    },
+    {
+     "tela": "Boa é essa palavra. Como disse o rei, meu senhor, assim fará o teu servo.",
+     "voz": "Boa é essa palavra. Como disse o rei, meu senhor, assim fará o teu servo."
+    },
+    {
+     "tela": "Simei habitou em Jerusalém muitos dias.",
+     "voz": "Simei habitou em Jerusalém muitos dias."
+    },
+    {
+     "tela": "Ao fim de três anos, fugiram dois dos servos de Simei para Aquis, filho de Maaca, rei de Gate.",
+     "voz": "Ao fim de três anos, fugiram dois dos servos de Simei para Aquis, filho de Maaca, rei de Gate."
+    },
+    {
+     "tela": "Disseram a Simei: Eis que os teus servos estão em Gate.",
+     "voz": "Disseram a Simei: Eis que os teus servos estão em Gate."
+    },
+    {
+     "tela": "Levantou-se Simei, albardou o seu jumento e foi a Gate ter com Aquis, em busca dos seus servos;",
+     "voz": "Levantou-se Simei, albardou o seu jumento e foi a Gate ter com Aquis, em busca dos seus servos;"
+    },
+    {
+     "tela": "assim foi Simei e trouxe de Gate os seus servos.",
+     "voz": "assim foi Simei e trouxe de Gate os seus servos."
+    },
+    {
+     "tela": "Avisou-se a Salomão que Simei tinha ido de Jerusalém a Gate e que tinha voltado.",
+     "voz": "Avisou-se a Salomão que Simei tinha ido de Jerusalém a Gate e que tinha voltado."
+    },
+    {
+     "tela": "Então, mandou o rei chamar a Simei e lhe disse:",
+     "voz": "Então, mandou o rei chamar a Simei e lhe disse:"
+    },
+    {
+     "tela": "Não te fiz eu jurar por Jeová e não te protestei, dizendo:",
+     "voz": "Não te fiz eu jurar por Jeová e não te protestei, dizendo:"
+    },
+    {
+     "tela": "Fica sabendo que, no dia em que saíres e andares onde quer que seja, sem falta hás de morrer?",
+     "voz": "Fica sabendo que, no dia em que saíres e andares onde quer que seja, sem falta hás de morrer?"
+    },
+    {
+     "tela": "E tu me respondeste: Boa é essa palavra que acabo de ouvir.",
+     "voz": "E tu me respondeste: Boa é essa palavra que acabo de ouvir."
+    },
+    {
+     "tela": "Por que não guardaste logo o juramento de Jeová, e a ordem que te dei?",
+     "voz": "Por que não guardaste logo o juramento de Jeová, e a ordem que te dei?"
+    },
+    {
+     "tela": "Disse mais o rei a Simei:",
+     "voz": "Disse mais o rei a Simei:"
+    },
+    {
+     "tela": "Tu sabes, e o teu coração reconhece toda a maldade que fizeste a Davi, meu pai;",
+     "voz": "Tu sabes, e o teu coração reconhece toda a maldade que fizeste a Davi, meu pai;"
+    },
+    {
+     "tela": "por isso, Jeová te fará recair sobre a cabeça a tua maldade.",
+     "voz": "por isso, Jeová te fará recair sobre a cabeça a tua maldade."
+    },
+    {
+     "tela": "O rei Salomão será abençoado, e o trono de Davi será estabelecido perante Jeová, para sempre.",
+     "voz": "O rei Salomão será abençoado, e o trono de Davi será estabelecido perante Jeová, para sempre."
+    },
+    {
+     "tela": "O rei deu ordem a Benaia, filho de Joiada;",
+     "voz": "O rei deu ordem a Benaia, filho de Joiada;"
+    },
+    {
+     "tela": "este saiu e agrediu a Simei, de modo que morreu.",
+     "voz": "este saiu e agrediu a Simei, de modo que morreu."
+    },
+    {
+     "tela": "Estabeleceu-se o reino na mão de Salomão.",
+     "voz": "Estabeleceu-se o reino na mão de Salomão."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 3, versículos 1 a 14",
+   "frases": [
+    {
+     "tela": "Salomão aparentou-se com Faraó, rei do Egito,",
+     "voz": "Salomão aparentou-se com Faraó, rei do Egito,"
+    },
+    {
+     "tela": "pois tomou por mulher a filha de Faraó e a levou para a Cidade de Davi,",
+     "voz": "pois tomou por mulher a filha de Faraó e a levou para a Cidade de Davi,"
+    },
+    {
+     "tela": "até que acabasse de edificar a sua casa, e a Casa de Jeová, e o muro à roda de Jerusalém.",
+     "voz": "até que acabasse de edificar a sua casa, e a Casa de Jeová, e o muro à roda de Jerusalém."
+    },
+    {
+     "tela": "Entretanto, o povo oferecia sacrifícios sobre os altos, porque, até aqueles dias,",
+     "voz": "Entretanto, o povo oferecia sacrifícios sobre os altos, porque, até aqueles dias,"
+    },
+    {
+     "tela": "não se tinha edificado casa ao nome de Jeová.",
+     "voz": "não se tinha edificado casa ao nome de Jeová."
+    },
+    {
+     "tela": "Salomão amava a Jeová, andando nos estatutos de seu pai Davi,",
+     "voz": "Salomão amava a Jeová, andando nos estatutos de seu pai Davi,"
+    },
+    {
+     "tela": "exceto que ele oferecia sacrifícios e queimava incenso nos altos.",
+     "voz": "exceto que ele oferecia sacrifícios e queimava incenso nos altos."
+    },
+    {
+     "tela": "Foi o rei a Gibeão, para oferecer sacrifícios, porque aquele era o grande alto.",
+     "voz": "Foi o rei a Gibeão, para oferecer sacrifícios, porque aquele era o grande alto."
+    },
+    {
+     "tela": "Ofereceu Salomão mil holocaustos sobre aquele altar.",
+     "voz": "Ofereceu Salomão mil holocaustos sobre aquele altar."
+    },
+    {
+     "tela": "Em Gibeão, apareceu Jeová a Salomão, em sonho de noite. Disse-lhe Deus:",
+     "voz": "Em Gibeão, apareceu Jeová a Salomão, em sonho de noite. Disse-lhe Deus:"
+    },
+    {
+     "tela": "Pede-me o que queres que eu te dê. Respondeu Salomão:",
+     "voz": "Pede-me o que queres que eu te dê. Respondeu Salomão:"
+    },
+    {
+     "tela": "Tu usaste de grande misericórdia com meu pai Davi, teu servo,",
+     "voz": "Tu usaste de grande misericórdia com meu pai Davi, teu servo,"
+    },
+    {
+     "tela": "segundo ele andou diante de ti em verdade, e justiça, e em retidão de coração para contigo;",
+     "voz": "segundo ele andou diante de ti em verdade, e justiça, e em retidão de coração para contigo;"
+    },
+    {
+     "tela": "guardaste-lhe esta grande misericórdia deste-lhe um filho que se assentasse no seu",
+     "voz": "guardaste-lhe esta grande misericórdia deste-lhe um filho que se assentasse no seu"
+    },
+    {
+     "tela": "trono, como hoje está.",
+     "voz": "trono, como hoje está."
+    },
+    {
+     "tela": "Agora, ó Jeová, meu Deus, tu me fizeste reinar a mim em lugar de Davi, meu pai.",
+     "voz": "Agora, ó Jeová, meu Deus, tu me fizeste reinar a mim em lugar de Davi, meu pai."
+    },
+    {
+     "tela": "Eu sou um menino pequenino;",
+     "voz": "Eu sou um menino pequenino;"
+    },
+    {
+     "tela": "não sei sair, nem entrar.",
+     "voz": "não sei sair, nem entrar."
+    },
+    {
+     "tela": "Teu servo está no meio de teu povo que escolheste,",
+     "voz": "Teu servo está no meio de teu povo que escolheste,"
+    },
+    {
+     "tela": "dum povo grande que nem se pode contar, nem reduzir a número pela multidão.",
+     "voz": "dum povo grande que nem se pode contar, nem reduzir a número pela multidão."
+    },
+    {
+     "tela": "Dá, pois, ao teu servo um coração dócil para poder julgar ao teu povo e para poder",
+     "voz": "Dá, pois, ao teu servo um coração dócil para poder julgar ao teu povo e para poder"
+    },
+    {
+     "tela": "discernir entre o bem e o mal.",
+     "voz": "discernir entre o bem e o mal."
+    },
+    {
+     "tela": "Por que quem poderá julgar a este teu povo tão grande?",
+     "voz": "Por que quem poderá julgar a este teu povo tão grande?"
+    },
+    {
+     "tela": "Agradou ao Senhor essa oração, por ter Salomão pedido uma tal coisa. Disse-lhe Deus:",
+     "voz": "Agradou ao Senhor essa oração, por ter Salomão pedido uma tal coisa. Disse-lhe Deus:"
+    },
+    {
+     "tela": "Porquanto pediste essa coisa e não pediste muitos dias, nem riquezas,",
+     "voz": "Porquanto pediste essa coisa e não pediste muitos dias, nem riquezas,"
+    },
+    {
+     "tela": "nem a vida dos teus inimigos, porém pediste entendimento para discernires o que é justo,",
+     "voz": "nem a vida dos teus inimigos, porém pediste entendimento para discernires o que é justo,"
+    },
+    {
+     "tela": "eis que faço segundo as tuas palavras.",
+     "voz": "eis que faço segundo as tuas palavras."
+    },
+    {
+     "tela": "Eis que te dou um coração sábio e entendido, de modo que, antes de ti,",
+     "voz": "Eis que te dou um coração sábio e entendido, de modo que, antes de ti,"
+    },
+    {
+     "tela": "não houve quem te fosse semelhante, nem depois de ti se levantará teu igual.",
+     "voz": "não houve quem te fosse semelhante, nem depois de ti se levantará teu igual."
+    },
+    {
+     "tela": "Também te dei o que me não pediste, a saber, riquezas e glória,",
+     "voz": "Também te dei o que me não pediste, a saber, riquezas e glória,"
+    },
+    {
+     "tela": "de modo que não haverá nenhum dentre os reis semelhante a ti, por todos os teus dias.",
+     "voz": "de modo que não haverá nenhum dentre os reis semelhante a ti, por todos os teus dias."
+    },
+    {
+     "tela": "Se tu andares nos meus caminhos, guardando os meus estatutos e os meus mandamentos,",
+     "voz": "Se tu andares nos meus caminhos, guardando os meus estatutos e os meus mandamentos,"
+    },
+    {
+     "tela": "como andou teu pai Davi, prolongarei os teus dias.",
+     "voz": "como andou teu pai Davi, prolongarei os teus dias."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 3, versículos 15 a 28",
+   "frases": [
+    {
+     "tela": "Então, despertou Salomão, e eis que era sonho.",
+     "voz": "Então, despertou Salomão, e eis que era sonho."
+    },
+    {
+     "tela": "Tendo vindo a Jerusalém, pôs-se diante da arca da Aliança do Senhor,",
+     "voz": "Tendo vindo a Jerusalém, pôs-se diante da arca da Aliança do Senhor,"
+    },
+    {
+     "tela": "ofereceu holocaustos e ofertas pacíficas e deu um banquete a todos os seus servos.",
+     "voz": "ofereceu holocaustos e ofertas pacíficas e deu um banquete a todos os seus servos."
+    },
+    {
+     "tela": "Vieram ter com o rei duas mulheres prostitutas e puseram-se diante dele.",
+     "voz": "Vieram ter com o rei duas mulheres prostitutas e puseram-se diante dele."
+    },
+    {
+     "tela": "Disse-lhe uma das mulheres: Ah! Meu senhor!",
+     "voz": "Disse-lhe uma das mulheres: Ah! Meu senhor!"
+    },
+    {
+     "tela": "Eu e esta mulher moramos na mesma casa.",
+     "voz": "Eu e esta mulher moramos na mesma casa."
+    },
+    {
+     "tela": "Dei à luz um filho, estando ela comigo.",
+     "voz": "Dei à luz um filho, estando ela comigo."
+    },
+    {
+     "tela": "Três dias depois de ter eu dado à luz, também esta mulher deu à luz um filho.",
+     "voz": "Três dias depois de ter eu dado à luz, também esta mulher deu à luz um filho."
+    },
+    {
+     "tela": "Nós estávamos juntas; nenhuma outra pessoa estava conosco na casa, somente nós estávamos ali.",
+     "voz": "Nós estávamos juntas; nenhuma outra pessoa estava conosco na casa, somente nós estávamos ali."
+    },
+    {
+     "tela": "Durante a noite, morreu o filho desta mulher, porque se deitara sobre ele.",
+     "voz": "Durante a noite, morreu o filho desta mulher, porque se deitara sobre ele."
+    },
+    {
+     "tela": "Levantando-se ela à meia noite, enquanto dormia a tua escrava,",
+     "voz": "Levantando-se ela à meia noite, enquanto dormia a tua escrava,"
+    },
+    {
+     "tela": "tirou-me do lado a meu filho, e deitou-o no seu seio, e a seu filho morto deitou-o no meu seio.",
+     "voz": "tirou-me do lado a meu filho, e deitou-o no seu seio, e a seu filho morto deitou-o no meu seio."
+    },
+    {
+     "tela": "Levantando-me eu pela manhã, para dar de mamar a meu filho, eis que estava ele morto;",
+     "voz": "Levantando-me eu pela manhã, para dar de mamar a meu filho, eis que estava ele morto;"
+    },
+    {
+     "tela": "mas, depois de eu o ter examinado de dia, eis que não era ele o filho que me nascera.",
+     "voz": "mas, depois de eu o ter examinado de dia, eis que não era ele o filho que me nascera."
+    },
+    {
+     "tela": "A outra mulher respondeu: Não é assim;",
+     "voz": "A outra mulher respondeu: Não é assim;"
+    },
+    {
+     "tela": "mas o vivo é meu filho, e o morto é o teu. A primeira replicou: Não;",
+     "voz": "mas o vivo é meu filho, e o morto é o teu. A primeira replicou: Não;"
+    },
+    {
+     "tela": "mas o morto é teu filho, e o vivo é o meu.",
+     "voz": "mas o morto é teu filho, e o vivo é o meu."
+    },
+    {
+     "tela": "Assim falavam diante do rei. Disse o rei: Esta diz:",
+     "voz": "Assim falavam diante do rei. Disse o rei: Esta diz:"
+    },
+    {
+     "tela": "O que está vivo é meu filho, e o teu é o morto; e a outra responde:",
+     "voz": "O que está vivo é meu filho, e o teu é o morto; e a outra responde:"
+    },
+    {
+     "tela": "Não, mas teu filho é o morto, e o meu é o vivo. Disse, pois, o rei: Trazei-me uma espada.",
+     "voz": "Não, mas teu filho é o morto, e o meu é o vivo. Disse, pois, o rei: Trazei-me uma espada."
+    },
+    {
+     "tela": "Trouxeram uma espada diante do rei.",
+     "voz": "Trouxeram uma espada diante do rei."
+    },
+    {
+     "tela": "Dividi, disse o rei, em duas partes o menino que está vivo e dai metade a uma e metade a outra.",
+     "voz": "Dividi, disse o rei, em duas partes o menino que está vivo e dai metade a uma e metade a outra."
+    },
+    {
+     "tela": "Então, a mulher de quem era o filho que estava vivo falou ao rei (porque as suas",
+     "voz": "Então, a mulher de quem era o filho que estava vivo falou ao rei (porque as suas"
+    },
+    {
+     "tela": "entranhas se lhe enterneceram por seu filho.): Ah! Meu senhor!",
+     "voz": "entranhas se lhe enterneceram por seu filho.): Ah! Meu senhor!"
+    },
+    {
+     "tela": "Dai-lhe a ela o menino que está vivo e de modo nenhum o mateis. A outra, porém, disse:",
+     "voz": "Dai-lhe a ela o menino que está vivo e de modo nenhum o mateis. A outra, porém, disse:"
+    },
+    {
+     "tela": "Não será ele nem meu nem teu; dividi-o. Respondeu o rei:",
+     "voz": "Não será ele nem meu nem teu; dividi-o. Respondeu o rei:"
+    },
+    {
+     "tela": "Dai a esta o menino vivo e de modo nenhum o mateis; esta é sua mãe.",
+     "voz": "Dai a esta o menino vivo e de modo nenhum o mateis; esta é sua mãe."
+    },
+    {
+     "tela": "Todo o Israel ouviu a sentença que o rei havia proferido;",
+     "voz": "Todo o Israel ouviu a sentença que o rei havia proferido;"
+    },
+    {
+     "tela": "tiveram medo do rei, porque viram que estava nele a sabedoria de Deus, para fazer justiça.",
+     "voz": "tiveram medo do rei, porque viram que estava nele a sabedoria de Deus, para fazer justiça."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 4, versículos 1 a 17",
+   "frases": [
+    {
+     "tela": "O rei Salomão reinou sobre todo o Israel.",
+     "voz": "O rei Salomão reinou sobre todo o Israel."
+    },
+    {
+     "tela": "Estes eram os príncipes que tinha:",
+     "voz": "Estes eram os príncipes que tinha:"
+    },
+    {
+     "tela": "Azarias, filho de Zadoque, era sacerdote;",
+     "voz": "Azarias, filho de Zadoque, era sacerdote;"
+    },
+    {
+     "tela": "Eliorefe e Aías, filhos de Sisa, secretários;",
+     "voz": "Eliorefe e Aías, filhos de Sisa, secretários;"
+    },
+    {
+     "tela": "Josafá, filho de Ailude, era o cronista;",
+     "voz": "Josafá, filho de Ailude, era o cronista;"
+    },
+    {
+     "tela": "Benaia, filho de Joiada, era general do exército;",
+     "voz": "Benaia, filho de Joiada, era general do exército;"
+    },
+    {
+     "tela": "Zadoque e Abiatar eram sacerdotes;",
+     "voz": "Zadoque e Abiatar eram sacerdotes;"
+    },
+    {
+     "tela": "Azarias, filho de Natã, estava sobre os oficiais;",
+     "voz": "Azarias, filho de Natã, estava sobre os oficiais;"
+    },
+    {
+     "tela": "Zabude, filho de Natã, era ministro de Estado e amigo do rei; Abisar era mordomo;",
+     "voz": "Zabude, filho de Natã, era ministro de Estado e amigo do rei; Abisar era mordomo;"
+    },
+    {
+     "tela": "e Adonirão, filho de Abda, estava sobre os que trabalhavam forçados.",
+     "voz": "e Adonirão, filho de Abda, estava sobre os que trabalhavam forçados."
+    },
+    {
+     "tela": "Salomão tinha doze oficiais sobre todo o Israel, que proviam de mantimentos o rei e sua casa;",
+     "voz": "Salomão tinha doze oficiais sobre todo o Israel, que proviam de mantimentos o rei e sua casa;"
+    },
+    {
+     "tela": "cada um tinha que fornecer mantimento para um mês no ano. São estes os seus nomes:",
+     "voz": "cada um tinha que fornecer mantimento para um mês no ano. São estes os seus nomes:"
+    },
+    {
+     "tela": "Ben-Hur, na região montanhosa de Efraim;",
+     "voz": "Ben-Hur, na região montanhosa de Efraim;"
+    },
+    {
+     "tela": "Ben-Dequer, em Macaz, Saalbim, Bete-Semes e Elom-Bete-Hanã; Ben-Hesede, em Arubote;",
+     "voz": "Ben-Dequer, em Macaz, Saalbim, Bete-Semes e Elom-Bete-Hanã; Ben-Hesede, em Arubote;"
+    },
+    {
+     "tela": "a este pertencia Socó e toda a terra de Hefer;",
+     "voz": "a este pertencia Socó e toda a terra de Hefer;"
+    },
+    {
+     "tela": "Ben-Abinadabe, no alto de Dor, o qual tinha por mulher a Tafate, filha de Salomão;",
+     "voz": "Ben-Abinadabe, no alto de Dor, o qual tinha por mulher a Tafate, filha de Salomão;"
+    },
+    {
+     "tela": "Baaná, filho de Ailude, em Taanaque, e Megido, e em toda Bete-Seã,",
+     "voz": "Baaná, filho de Ailude, em Taanaque, e Megido, e em toda Bete-Seã,"
+    },
+    {
+     "tela": "que está junto a Zaretã, debaixo de Jezreel, desde Bete-Seã até Abel-Meolá,",
+     "voz": "que está junto a Zaretã, debaixo de Jezreel, desde Bete-Seã até Abel-Meolá,"
+    },
+    {
+     "tela": "para além de Jocmeão; Ben-Geder, em Ramote-Gileade;",
+     "voz": "para além de Jocmeão; Ben-Geder, em Ramote-Gileade;"
+    },
+    {
+     "tela": "a este pertenciam as aldeias de Jair, filho de Manassés, as quais estão em Gileade,",
+     "voz": "a este pertenciam as aldeias de Jair, filho de Manassés, as quais estão em Gileade,"
+    },
+    {
+     "tela": "e também a região de Argobe, que é em Basã,",
+     "voz": "e também a região de Argobe, que é em Basã,"
+    },
+    {
+     "tela": "sessenta grandes cidades com muros e ferrolhos de bronze;",
+     "voz": "sessenta grandes cidades com muros e ferrolhos de bronze;"
+    },
+    {
+     "tela": "Ainadabe, filho de Ido, em Maanaim;",
+     "voz": "Ainadabe, filho de Ido, em Maanaim;"
+    },
+    {
+     "tela": "Aimaás, em Naftali, o qual tomou por mulher a Basemate, filha de Salomão;",
+     "voz": "Aimaás, em Naftali, o qual tomou por mulher a Basemate, filha de Salomão;"
+    },
+    {
+     "tela": "Baaná, filho de Husai, em Aser e Alote;",
+     "voz": "Baaná, filho de Husai, em Aser e Alote;"
+    },
+    {
+     "tela": "Josafá, filho de Parua, em Issacar;",
+     "voz": "Josafá, filho de Parua, em Issacar;"
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 4, versículos 18 a 34",
+   "frases": [
+    {
+     "tela": "Simei, filho de Ela, em Benjamim;",
+     "voz": "Simei, filho de Ela, em Benjamim;"
+    },
+    {
+     "tela": "Geber, filho de Uri, na terra de Gileade, país de Seom, rei dos amorreus, e de Ogue,",
+     "voz": "Geber, filho de Uri, na terra de Gileade, país de Seom, rei dos amorreus, e de Ogue,"
+    },
+    {
+     "tela": "rei de Basã; e era ele o único oficial que estava nessa terra.",
+     "voz": "rei de Basã; e era ele o único oficial que estava nessa terra."
+    },
+    {
+     "tela": "Judá e Israel eram tão numerosos como a areia que está à beira do mar;",
+     "voz": "Judá e Israel eram tão numerosos como a areia que está à beira do mar;"
+    },
+    {
+     "tela": "comiam, e bebiam, e se alegravam.",
+     "voz": "comiam, e bebiam, e se alegravam."
+    },
+    {
+     "tela": "Salomão dominava sobre todos os reinos desde o rio até a terra dos filisteus e até o",
+     "voz": "Salomão dominava sobre todos os reinos desde o rio até a terra dos filisteus e até o"
+    },
+    {
+     "tela": "termo do Egito, os quais lhe pagavam tributo e o serviam todos os dias da sua vida.",
+     "voz": "termo do Egito, os quais lhe pagavam tributo e o serviam todos os dias da sua vida."
+    },
+    {
+     "tela": "Os víveres para a mesa de Salomão eram cada dia trinta coros de flor de farinha e",
+     "voz": "Os víveres para a mesa de Salomão eram cada dia trinta coros de flor de farinha e"
+    },
+    {
+     "tela": "sessenta coros de farinha;",
+     "voz": "sessenta coros de farinha;"
+    },
+    {
+     "tela": "dez bois cevados, e vinte bois tirados das pastagens, e cem ovelhas, afora veados,",
+     "voz": "dez bois cevados, e vinte bois tirados das pastagens, e cem ovelhas, afora veados,"
+    },
+    {
+     "tela": "e gazelas, e cabras monteses, e aves cevadas.",
+     "voz": "e gazelas, e cabras monteses, e aves cevadas."
+    },
+    {
+     "tela": "Pois dominava ele sobre toda a região e sobre todos os reis aquém do rio,",
+     "voz": "Pois dominava ele sobre toda a região e sobre todos os reis aquém do rio,"
+    },
+    {
+     "tela": "desde Tifsa até Gaza, e tinha paz por todo o derredor.",
+     "voz": "desde Tifsa até Gaza, e tinha paz por todo o derredor."
+    },
+    {
+     "tela": "Em Judá e Israel, habitava cada qual em segurança,",
+     "voz": "Em Judá e Israel, habitava cada qual em segurança,"
+    },
+    {
+     "tela": "debaixo da sua videira e debaixo da sua figueira, desde Dã até Berseba,",
+     "voz": "debaixo da sua videira e debaixo da sua figueira, desde Dã até Berseba,"
+    },
+    {
+     "tela": "por todos os dias de Salomão.",
+     "voz": "por todos os dias de Salomão."
+    },
+    {
+     "tela": "Salomão tinha quarenta mil manjedouras de cavalos para os seus carros e doze mil cavaleiros.",
+     "voz": "Salomão tinha quarenta mil manjedouras de cavalos para os seus carros e doze mil cavaleiros."
+    },
+    {
+     "tela": "Os sobreditos oficiais, cada qual no seu mês,",
+     "voz": "Os sobreditos oficiais, cada qual no seu mês,"
+    },
+    {
+     "tela": "proviam de mantimentos o rei Salomão e todos os que chegavam à sua mesa;",
+     "voz": "proviam de mantimentos o rei Salomão e todos os que chegavam à sua mesa;"
+    },
+    {
+     "tela": "coisa nenhuma deixavam faltar.",
+     "voz": "coisa nenhuma deixavam faltar."
+    },
+    {
+     "tela": "Também levavam cevada e palha para os cavalos e ginetes para o lugar em que estava o",
+     "voz": "Também levavam cevada e palha para os cavalos e ginetes para o lugar em que estava o"
+    },
+    {
+     "tela": "rei, cada um segundo o seu cargo.",
+     "voz": "rei, cada um segundo o seu cargo."
+    },
+    {
+     "tela": "Deu também Deus a Salomão sabedoria e entendimento em alto grau e conhecimentos",
+     "voz": "Deu também Deus a Salomão sabedoria e entendimento em alto grau e conhecimentos"
+    },
+    {
+     "tela": "múltiplos, como a areia que está à beira do mar.",
+     "voz": "múltiplos, como a areia que está à beira do mar."
+    },
+    {
+     "tela": "A sabedoria de Salomão excedia à de todos os filhos do Oriente e a toda a sabedoria do Egito.",
+     "voz": "A sabedoria de Salomão excedia à de todos os filhos do Oriente e a toda a sabedoria do Egito."
+    },
+    {
+     "tela": "Era mais sábio do que todos os homens, mais sábio do que Etã, ezraíta, e do que Hemã,",
+     "voz": "Era mais sábio do que todos os homens, mais sábio do que Etã, ezraíta, e do que Hemã,"
+    },
+    {
+     "tela": "e do que Calcol, e do que Darda, filhos de Maol.",
+     "voz": "e do que Calcol, e do que Darda, filhos de Maol."
+    },
+    {
+     "tela": "Correu a sua fama por todas as nações circunvizinhas.",
+     "voz": "Correu a sua fama por todas as nações circunvizinhas."
+    },
+    {
+     "tela": "Falou também três mil provérbios, e foram os seus cânticos mil e cinco.",
+     "voz": "Falou também três mil provérbios, e foram os seus cânticos mil e cinco."
+    },
+    {
+     "tela": "Tratou de todas as árvores, desde o cedro que está no Líbano até o hissopo que sai da parede;",
+     "voz": "Tratou de todas as árvores, desde o cedro que está no Líbano até o hissopo que sai da parede;"
+    },
+    {
+     "tela": "tratou também dos animais, e das aves, e dos répteis, e dos peixes.",
+     "voz": "tratou também dos animais, e das aves, e dos répteis, e dos peixes."
+    },
+    {
+     "tela": "De todos os povos vinham pessoas a ouvir a sabedoria de Salomão,",
+     "voz": "De todos os povos vinham pessoas a ouvir a sabedoria de Salomão,"
+    },
+    {
+     "tela": "da parte de todos os reis que tinham ouvido da sua sabedoria.",
+     "voz": "da parte de todos os reis que tinham ouvido da sua sabedoria."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Depois da morte de Davi, Salomão assentou-se no trono, e o seu reino ficou firme.",
+     "voz": "Depois da morte de Davi, Salomão assentou-se no trono, e o seu reino ficou firme."
+    },
+    {
+     "tela": "Ele precisou resolver ameaças que vinham de dentro da própria família e da corte,",
+     "voz": "Ele precisou resolver ameaças que vinham de dentro da própria família e da corte,"
+    },
+    {
+     "tela": "e cumpriu as ordens que o pai tinha deixado.",
+     "voz": "e cumpriu as ordens que o pai tinha deixado."
+    },
+    {
+     "tela": "Logo no começo, a Bíblia mostra que Salomão amava o Senhor.",
+     "voz": "Logo no começo, a Bíblia mostra que Salomão amava o Senhor."
+    },
+    {
+     "tela": "Mas também conta que ele se casou com a filha do faraó, do Egito,",
+     "voz": "Mas também conta que ele se casou com a filha do faraó, do Egito,"
+    },
+    {
+     "tela": "para fazer uma aliança política, e que oferecia sacrifícios nos lugares altos.",
+     "voz": "para fazer uma aliança política, e que oferecia sacrifícios nos lugares altos."
+    },
+    {
+     "tela": "Certa noite, em Gibeão, o Senhor apareceu a Salomão em sonho e disse:",
+     "voz": "Certa noite, em Gibeão, o Senhor apareceu a Salomão em sonho e disse:"
+    },
+    {
+     "tela": "Peça o que você quiser, e eu lhe darei.",
+     "voz": "Peça o que você quiser, e eu lhe darei."
+    },
+    {
+     "tela": "Salomão não pediu riqueza, nem vida longa, nem a morte dos inimigos.",
+     "voz": "Salomão não pediu riqueza, nem vida longa, nem a morte dos inimigos."
+    },
+    {
+     "tela": "Pediu um coração que soubesse ouvir,",
+     "voz": "Pediu um coração que soubesse ouvir,"
+    },
+    {
+     "tela": "para governar o povo com justiça e distinguir o bem do mal.",
+     "voz": "para governar o povo com justiça e distinguir o bem do mal."
+    },
+    {
+     "tela": "Deus se agradou desse pedido.",
+     "voz": "Deus se agradou desse pedido."
+    },
+    {
+     "tela": "Deu a ele sabedoria e entendimento como ninguém tinha tido,",
+     "voz": "Deu a ele sabedoria e entendimento como ninguém tinha tido,"
+    },
+    {
+     "tela": "e ainda acrescentou riqueza e honra.",
+     "voz": "e ainda acrescentou riqueza e honra."
+    },
+    {
+     "tela": "Logo depois, duas mulheres vieram ao rei disputando um bebê, e Salomão, com sabedoria,",
+     "voz": "Logo depois, duas mulheres vieram ao rei disputando um bebê, e Salomão, com sabedoria,"
+    },
+    {
+     "tela": "descobriu quem era a verdadeira mãe.",
+     "voz": "descobriu quem era a verdadeira mãe."
+    },
+    {
+     "tela": "O povo viu que a sabedoria de Deus estava nele.",
+     "voz": "O povo viu que a sabedoria de Deus estava nele."
+    },
+    {
+     "tela": "O reino teve paz em todas as fronteiras,",
+     "voz": "O reino teve paz em todas as fronteiras,"
+    },
+    {
+     "tela": "e cada família vivia tranquila debaixo da sua videira e da sua figueira.",
+     "voz": "e cada família vivia tranquila debaixo da sua videira e da sua figueira."
+    },
+    {
+     "tela": "Salomão escreveu provérbios e cânticos e conhecia as plantas e os animais.",
+     "voz": "Salomão escreveu provérbios e cânticos e conhecia as plantas e os animais."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que a sabedoria verdadeira é um presente de Deus e que podemos pedi-la em oração.",
+     "voz": "Aprendemos que a sabedoria verdadeira é um presente de Deus e que podemos pedi-la em oração."
+    },
+    {
+     "tela": "Salomão era jovem e se sentia pequeno diante da tarefa.",
+     "voz": "Salomão era jovem e se sentia pequeno diante da tarefa."
+    },
+    {
+     "tela": "Ele foi humilde e pediu ajuda ao Senhor.",
+     "voz": "Ele foi humilde e pediu ajuda ao Senhor."
+    },
+    {
+     "tela": "Mas aprendemos também uma lição séria.",
+     "voz": "Mas aprendemos também uma lição séria."
+    },
+    {
+     "tela": "Salomão amava a Deus, era inteligente e muito capaz, e mesmo assim, desde o início,",
+     "voz": "Salomão amava a Deus, era inteligente e muito capaz, e mesmo assim, desde o início,"
+    },
+    {
+     "tela": "fez escolhas que a Palavra de Deus proibia.",
+     "voz": "fez escolhas que a Palavra de Deus proibia."
+    },
+    {
+     "tela": "Esse pequeno desvio cresceria com os anos.",
+     "voz": "Esse pequeno desvio cresceria com os anos."
+    },
+    {
+     "tela": "Isso nos ensina que não basta saber muito, nem sentir amor por Deus.",
+     "voz": "Isso nos ensina que não basta saber muito, nem sentir amor por Deus."
+    },
+    {
+     "tela": "O que mostra que amamos o Senhor é a obediência no dia a dia. Jesus disse:",
+     "voz": "O que mostra que amamos o Senhor é a obediência no dia a dia. Jesus disse:"
+    },
+    {
+     "tela": "quem guarda os meus mandamentos, esse é o que me ama.",
+     "voz": "quem guarda os meus mandamentos, esse é o que me ama."
+    },
+    {
+     "tela": "Conhecimento é precioso e deve ser valorizado, mas deve andar junto com um coração obediente.",
+     "voz": "Conhecimento é precioso e deve ser valorizado, mas deve andar junto com um coração obediente."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Salomão foi o rei mais sábio de Israel, mas a sua sabedoria tinha limites,",
+     "voz": "Salomão foi o rei mais sábio de Israel, mas a sua sabedoria tinha limites,"
+    },
+    {
+     "tela": "e o seu coração acabou se desviando.",
+     "voz": "e o seu coração acabou se desviando."
+    },
+    {
+     "tela": "Jesus disse que ali, nele mesmo, estava alguém maior do que Salomão.",
+     "voz": "Jesus disse que ali, nele mesmo, estava alguém maior do que Salomão."
+    },
+    {
+     "tela": "Em Cristo estão escondidos todos os tesouros da sabedoria e do conhecimento.",
+     "voz": "Em Cristo estão escondidos todos os tesouros da sabedoria e do conhecimento."
+    },
+    {
+     "tela": "Salomão julgou bem uma causa difícil entre duas mães.",
+     "voz": "Salomão julgou bem uma causa difícil entre duas mães."
+    },
+    {
+     "tela": "Jesus é o juiz perfeito, que conhece cada coração e julga com justiça e misericórdia.",
+     "voz": "Jesus é o juiz perfeito, que conhece cada coração e julga com justiça e misericórdia."
+    },
+    {
+     "tela": "O reino de Salomão teve paz por um tempo.",
+     "voz": "O reino de Salomão teve paz por um tempo."
+    },
+    {
+     "tela": "Jesus é o Príncipe da Paz, e a paz que ele dá não acaba.",
+     "voz": "Jesus é o Príncipe da Paz, e a paz que ele dá não acaba."
+    },
+    {
+     "tela": "E a sabedoria que Salomão pediu, Deus promete dar a todos que pedirem com fé,",
+     "voz": "E a sabedoria que Salomão pediu, Deus promete dar a todos que pedirem com fé,"
+    },
+    {
+     "tela": "por meio de Jesus.",
+     "voz": "por meio de Jesus."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Nesta semana, faça a oração de Salomão:",
+     "voz": "Nesta semana, faça a oração de Salomão:"
+    },
+    {
+     "tela": "Senhor, dá-me um coração que saiba ouvir.",
+     "voz": "Senhor, dá-me um coração que saiba ouvir."
+    },
+    {
+     "tela": "Peça sabedoria para as decisões da sua casa,",
+     "voz": "Peça sabedoria para as decisões da sua casa,"
+    },
+    {
+     "tela": "para conversar com a família e para cuidar da sua saúde e dos seus bens. Continue aprendendo:",
+     "voz": "para conversar com a família e para cuidar da sua saúde e dos seus bens. Continue aprendendo:"
+    },
+    {
+     "tela": "leia a Bíblia, ouça, pergunte.",
+     "voz": "leia a Bíblia, ouça, pergunte."
+    },
+    {
+     "tela": "Nunca é tarde para aprender.",
+     "voz": "Nunca é tarde para aprender."
+    },
+    {
+     "tela": "E examine o seu coração com sinceridade.",
+     "voz": "E examine o seu coração com sinceridade."
+    },
+    {
+     "tela": "Existe alguma área em que você sabe o que Deus quer, mas ainda não obedece?",
+     "voz": "Existe alguma área em que você sabe o que Deus quer, mas ainda não obedece?"
+    },
+    {
+     "tela": "Entregue essa área ao Senhor hoje. Lembre-se:",
+     "voz": "Entregue essa área ao Senhor hoje. Lembre-se:"
+    },
+    {
+     "tela": "o que agrada a Deus não é só o que sabemos ou sentimos, mas a nossa obediência com amor.",
+     "voz": "o que agrada a Deus não é só o que sabemos ou sentimos, mas a nossa obediência com amor."
+    }
+   ]
+  }
+ ]
+}

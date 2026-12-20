@@ -1,0 +1,1423 @@
+{
+ "numero": 10,
+ "titulo": "Fim do reinado de Acabe",
+ "referencia": "1 Reis 20 a 22",
+ "autor": "autor não identificado na revista",
+ "resumo": "Deus deu muitas chances a Acabe, mas ele preferiu os próprios interesses. A Palavra do Senhor se cumpriu, e o seu reinado chegou ao fim.",
+ "prompt_imagem": "Ilustração bíblica em estilo pintura aquarelada calorosa, sem nenhum texto ou letra na imagem: Nabote, um agricultor israelita idoso e digno, de pé no meio da sua vinha carregada de uvas, recusando com a mão no peito a oferta do rei Acabe, que aparece contrariado ao lado de um servo; palácio de Jezreel ao fundo. Cores suaves, contraste alto, composição simples e legível para pessoas idosas, personagens bíblicos retratados com respeito, formato paisagem.",
+ "biblia": [
+  {
+   "t": "1 Reis 20, versículos 1 a 22",
+   "frases": [
+    {
+     "tela": "Ben-Hadade, rei da Síria, ajuntou todo o seu exército;",
+     "voz": "Ben-Hadade, rei da Síria, ajuntou todo o seu exército;"
+    },
+    {
+     "tela": "e havia com ele trinta e dois reis, e cavalos, e carros.",
+     "voz": "e havia com ele trinta e dois reis, e cavalos, e carros."
+    },
+    {
+     "tela": "Subindo, sitiou a Samaria e pelejou contra ela.",
+     "voz": "Subindo, sitiou a Samaria e pelejou contra ela."
+    },
+    {
+     "tela": "Enviou mensageiros a Acabe, rei de Israel, na cidade, e disse-lhe: Assim diz Ben-Hadade:",
+     "voz": "Enviou mensageiros a Acabe, rei de Israel, na cidade, e disse-lhe: Assim diz Ben-Hadade:"
+    },
+    {
+     "tela": "A tua prata e o teu ouro é meu;",
+     "voz": "A tua prata e o teu ouro é meu;"
+    },
+    {
+     "tela": "também o melhor de tuas mulheres e filhos é meu.",
+     "voz": "também o melhor de tuas mulheres e filhos é meu."
+    },
+    {
+     "tela": "O rei de Israel respondeu:",
+     "voz": "O rei de Israel respondeu:"
+    },
+    {
+     "tela": "É conforme a tua palavra, ó rei, meu senhor;",
+     "voz": "É conforme a tua palavra, ó rei, meu senhor;"
+    },
+    {
+     "tela": "eu sou teu, e tudo o que tenho.",
+     "voz": "eu sou teu, e tudo o que tenho."
+    },
+    {
+     "tela": "Voltaram os mensageiros e disseram: Assim diz Ben-Hadade:",
+     "voz": "Voltaram os mensageiros e disseram: Assim diz Ben-Hadade:"
+    },
+    {
+     "tela": "Enviei-te, na verdade, mensageiros que dissessem:",
+     "voz": "Enviei-te, na verdade, mensageiros que dissessem:"
+    },
+    {
+     "tela": "Tu me hás de entregar a tua prata, e o teu ouro, e tuas mulheres, e teus filhos.",
+     "voz": "Tu me hás de entregar a tua prata, e o teu ouro, e tuas mulheres, e teus filhos."
+    },
+    {
+     "tela": "Amanhã a estas horas, te enviarei os meus servos,",
+     "voz": "Amanhã a estas horas, te enviarei os meus servos,"
+    },
+    {
+     "tela": "que esquadrinharão a tua casa e as casas dos teus servos;",
+     "voz": "que esquadrinharão a tua casa e as casas dos teus servos;"
+    },
+    {
+     "tela": "meterão as mãos em tudo o que tens de precioso e o levarão.",
+     "voz": "meterão as mãos em tudo o que tens de precioso e o levarão."
+    },
+    {
+     "tela": "O rei de Israel chamou todos os anciãos da terra e disse-lhes:",
+     "voz": "O rei de Israel chamou todos os anciãos da terra e disse-lhes:"
+    },
+    {
+     "tela": "Notai e vede como este homem procura o mal;",
+     "voz": "Notai e vede como este homem procura o mal;"
+    },
+    {
+     "tela": "pois me mandou pedir minhas mulheres, meus filhos, a minha prata e o meu ouro;",
+     "voz": "pois me mandou pedir minhas mulheres, meus filhos, a minha prata e o meu ouro;"
+    },
+    {
+     "tela": "e não lhos neguei a ele. Todos os anciãos e todo o povo lhe disseram:",
+     "voz": "e não lhos neguei a ele. Todos os anciãos e todo o povo lhe disseram:"
+    },
+    {
+     "tela": "Não ouças, nem consintas.",
+     "voz": "Não ouças, nem consintas."
+    },
+    {
+     "tela": "Pelo que disse aos mensageiros de Ben-Hadade:",
+     "voz": "Pelo que disse aos mensageiros de Ben-Hadade:"
+    },
+    {
+     "tela": "Dizei ao rei, meu senhor:",
+     "voz": "Dizei ao rei, meu senhor:"
+    },
+    {
+     "tela": "Farei tudo o que mandaste pedir no princípio ao teu servo;",
+     "voz": "Farei tudo o que mandaste pedir no princípio ao teu servo;"
+    },
+    {
+     "tela": "mas essa coisa não a posso fazer.",
+     "voz": "mas essa coisa não a posso fazer."
+    },
+    {
+     "tela": "Foram-se os mensageiros, e referiram-lhe a resposta.",
+     "voz": "Foram-se os mensageiros, e referiram-lhe a resposta."
+    },
+    {
+     "tela": "Ben-Hadade tornou a enviar-lhe mensageiros e disse-lhe:",
+     "voz": "Ben-Hadade tornou a enviar-lhe mensageiros e disse-lhe:"
+    },
+    {
+     "tela": "Assim me façam os deuses e ainda mais,",
+     "voz": "Assim me façam os deuses e ainda mais,"
+    },
+    {
+     "tela": "se o pó de Samaria bastar para encher as mãos de todo o povo que me segue.",
+     "voz": "se o pó de Samaria bastar para encher as mãos de todo o povo que me segue."
+    },
+    {
+     "tela": "O rei de Israel respondeu: Dizei-lhe:",
+     "voz": "O rei de Israel respondeu: Dizei-lhe:"
+    },
+    {
+     "tela": "Não se vanglorie quem veste as armas como quem as depõe.",
+     "voz": "Não se vanglorie quem veste as armas como quem as depõe."
+    },
+    {
+     "tela": "Quando Ben-Hadade ouviu essa resposta, estando bebendo com os reis nas tendas,",
+     "voz": "Quando Ben-Hadade ouviu essa resposta, estando bebendo com os reis nas tendas,"
+    },
+    {
+     "tela": "disse aos seus servos: Ponde-vos de prontidão.",
+     "voz": "disse aos seus servos: Ponde-vos de prontidão."
+    },
+    {
+     "tela": "Puseram-se de prontidão contra a cidade.",
+     "voz": "Puseram-se de prontidão contra a cidade."
+    },
+    {
+     "tela": "Eis que um profeta, chegando-se a Acabe, rei de Israel, lhe disse: Assim diz Jeová:",
+     "voz": "Eis que um profeta, chegando-se a Acabe, rei de Israel, lhe disse: Assim diz Jeová:"
+    },
+    {
+     "tela": "Vês toda esta grande multidão?",
+     "voz": "Vês toda esta grande multidão?"
+    },
+    {
+     "tela": "Pois, hoje, a entregarei nas tuas mãos, e saberás que eu sou Jeová. Perguntou Acabe: Por quem?",
+     "voz": "Pois, hoje, a entregarei nas tuas mãos, e saberás que eu sou Jeová. Perguntou Acabe: Por quem?"
+    },
+    {
+     "tela": "Ele respondeu: Assim diz Jeová:",
+     "voz": "Ele respondeu: Assim diz Jeová:"
+    },
+    {
+     "tela": "Pelos servos dos príncipes das províncias. Acabe perguntou: Quem começará a batalha?",
+     "voz": "Pelos servos dos príncipes das províncias. Acabe perguntou: Quem começará a batalha?"
+    },
+    {
+     "tela": "Respondeu ele: Tu.",
+     "voz": "Respondeu ele: Tu."
+    },
+    {
+     "tela": "Então, fez revista dos servos dos príncipes das províncias, e eram duzentos e trinta e dois;",
+     "voz": "Então, fez revista dos servos dos príncipes das províncias, e eram duzentos e trinta e dois;"
+    },
+    {
+     "tela": "depois deles, fez revista de todo o povo, a saber, dos filhos de Israel, e eram sete mil.",
+     "voz": "depois deles, fez revista de todo o povo, a saber, dos filhos de Israel, e eram sete mil."
+    },
+    {
+     "tela": "Saíram ao meio-dia.",
+     "voz": "Saíram ao meio-dia."
+    },
+    {
+     "tela": "Ben-Hadade, porém, estava bebendo e embriagando-se nas tendas com os trinta e dois reis",
+     "voz": "Ben-Hadade, porém, estava bebendo e embriagando-se nas tendas com os trinta e dois reis"
+    },
+    {
+     "tela": "que o ajudavam. Saíram primeiro os servos dos príncipes das províncias;",
+     "voz": "que o ajudavam. Saíram primeiro os servos dos príncipes das províncias;"
+    },
+    {
+     "tela": "e Ben-Hadade enviou espias, que lhe vieram dizer:",
+     "voz": "e Ben-Hadade enviou espias, que lhe vieram dizer:"
+    },
+    {
+     "tela": "São homens que saíram de Samaria. Ele disse:",
+     "voz": "São homens que saíram de Samaria. Ele disse:"
+    },
+    {
+     "tela": "Ou eles venham tratar de paz, tomai-os vivos;",
+     "voz": "Ou eles venham tratar de paz, tomai-os vivos;"
+    },
+    {
+     "tela": "ou venham pelejar, tomai-os vivos.",
+     "voz": "ou venham pelejar, tomai-os vivos."
+    },
+    {
+     "tela": "Os servos dos príncipes das províncias e o exército que os seguia saíram da cidade.",
+     "voz": "Os servos dos príncipes das províncias e o exército que os seguia saíram da cidade."
+    },
+    {
+     "tela": "Eles feriram, cada um ao que se lhe opunha;",
+     "voz": "Eles feriram, cada um ao que se lhe opunha;"
+    },
+    {
+     "tela": "e os siros fugiram, e Israel os perseguiu.",
+     "voz": "e os siros fugiram, e Israel os perseguiu."
+    },
+    {
+     "tela": "Ben-Hadade, rei da Síria, escapou a cavalo com cavaleiros.",
+     "voz": "Ben-Hadade, rei da Síria, escapou a cavalo com cavaleiros."
+    },
+    {
+     "tela": "Saiu o rei de Israel e feriu os cavalos e os carros, fazendo nos siros grande matança.",
+     "voz": "Saiu o rei de Israel e feriu os cavalos e os carros, fazendo nos siros grande matança."
+    },
+    {
+     "tela": "Então, o profeta se chegou ao rei de Israel e lhe disse:",
+     "voz": "Então, o profeta se chegou ao rei de Israel e lhe disse:"
+    },
+    {
+     "tela": "Vai, fortifica-te, considera e vê o que fazes, porque, daqui a um ano,",
+     "voz": "Vai, fortifica-te, considera e vê o que fazes, porque, daqui a um ano,"
+    },
+    {
+     "tela": "subirá o rei da Síria contra ti.",
+     "voz": "subirá o rei da Síria contra ti."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 20, versículos 23 a 43",
+   "frases": [
+    {
+     "tela": "Os servos do rei da Síria disseram-lhe:",
+     "voz": "Os servos do rei da Síria disseram-lhe:"
+    },
+    {
+     "tela": "O seu deus é deus de montes;",
+     "voz": "O seu deus é deus de montes;"
+    },
+    {
+     "tela": "por isso, eram mais fortes do que nós;",
+     "voz": "por isso, eram mais fortes do que nós;"
+    },
+    {
+     "tela": "mas pelejemos contra eles em planície e, com certeza, seremos mais fortes do que eles.",
+     "voz": "mas pelejemos contra eles em planície e, com certeza, seremos mais fortes do que eles."
+    },
+    {
+     "tela": "Faze isto: tira os reis, cada um do seu lugar, e substitui-os por capitães,",
+     "voz": "Faze isto: tira os reis, cada um do seu lugar, e substitui-os por capitães,"
+    },
+    {
+     "tela": "e forma um exército igual em número ao que perdeste, cavalo por cavalo e carro por carro.",
+     "voz": "e forma um exército igual em número ao que perdeste, cavalo por cavalo e carro por carro."
+    },
+    {
+     "tela": "Pelejaremos contra eles em planície e, com certeza, seremos mais fortes do que eles.",
+     "voz": "Pelejaremos contra eles em planície e, com certeza, seremos mais fortes do que eles."
+    },
+    {
+     "tela": "Ele deu ouvidos ao que disseram e assim o fez.",
+     "voz": "Ele deu ouvidos ao que disseram e assim o fez."
+    },
+    {
+     "tela": "Passado um ano, fez Ben-Hadade revista dos siros e subiu a Afeca para pelejar contra Israel.",
+     "voz": "Passado um ano, fez Ben-Hadade revista dos siros e subiu a Afeca para pelejar contra Israel."
+    },
+    {
+     "tela": "Também dos filhos de Israel se fez revista,",
+     "voz": "Também dos filhos de Israel se fez revista,"
+    },
+    {
+     "tela": "e foram providos de víveres e marcharam contra eles.",
+     "voz": "e foram providos de víveres e marcharam contra eles."
+    },
+    {
+     "tela": "Os filhos de Israel acamparam-se em frente deles, como dois pequenos rebanhos de cabritos;",
+     "voz": "Os filhos de Israel acamparam-se em frente deles, como dois pequenos rebanhos de cabritos;"
+    },
+    {
+     "tela": "os siros, porém, enchiam a terra.",
+     "voz": "os siros, porém, enchiam a terra."
+    },
+    {
+     "tela": "Chegou um homem de Deus e disse ao rei de Israel: Assim diz Jeová:",
+     "voz": "Chegou um homem de Deus e disse ao rei de Israel: Assim diz Jeová:"
+    },
+    {
+     "tela": "Porque os Siros disseram:",
+     "voz": "Porque os Siros disseram:"
+    },
+    {
+     "tela": "Jeová é deus de montes e não é deus de vales, portanto,",
+     "voz": "Jeová é deus de montes e não é deus de vales, portanto,"
+    },
+    {
+     "tela": "entregarei toda esta grande multidão nas tuas mãos, e sabereis que eu sou Jeová.",
+     "voz": "entregarei toda esta grande multidão nas tuas mãos, e sabereis que eu sou Jeová."
+    },
+    {
+     "tela": "Estiveram acampados sete dias uns em frente de outros.",
+     "voz": "Estiveram acampados sete dias uns em frente de outros."
+    },
+    {
+     "tela": "Ao sétimo dia, deu-se batalha, e os filhos de Israel, num dia,",
+     "voz": "Ao sétimo dia, deu-se batalha, e os filhos de Israel, num dia,"
+    },
+    {
+     "tela": "mataram dos siros cerca de cem mil homens de pé.",
+     "voz": "mataram dos siros cerca de cem mil homens de pé."
+    },
+    {
+     "tela": "Os restantes, porém, fugiram para Afeca e entraram na cidade;",
+     "voz": "Os restantes, porém, fugiram para Afeca e entraram na cidade;"
+    },
+    {
+     "tela": "e caiu o muro sobre vinte e sete mil homens que restavam.",
+     "voz": "e caiu o muro sobre vinte e sete mil homens que restavam."
+    },
+    {
+     "tela": "Ben-Hadade fugiu, entrou na cidade e meteu-se numa câmara interior. Disseram-lhe os servos:",
+     "voz": "Ben-Hadade fugiu, entrou na cidade e meteu-se numa câmara interior. Disseram-lhe os servos:"
+    },
+    {
+     "tela": "Eis que temos ouvido dizer que os reis da casa de Israel são clementes;",
+     "voz": "Eis que temos ouvido dizer que os reis da casa de Israel são clementes;"
+    },
+    {
+     "tela": "ponhamos, pois, sacos sobre os lombos e cordas à roda das cabeças e saiamos a ter com o",
+     "voz": "ponhamos, pois, sacos sobre os lombos e cordas à roda das cabeças e saiamos a ter com o"
+    },
+    {
+     "tela": "rei de Israel; talvez ele te salve a vida.",
+     "voz": "rei de Israel; talvez ele te salve a vida."
+    },
+    {
+     "tela": "Cingiram-se de sacos pelos lombos, puseram cordas à roda das cabeças e,",
+     "voz": "Cingiram-se de sacos pelos lombos, puseram cordas à roda das cabeças e,"
+    },
+    {
+     "tela": "indo ter com o rei de Israel, disseram:",
+     "voz": "indo ter com o rei de Israel, disseram:"
+    },
+    {
+     "tela": "Diz o teu servo Ben-Hadade: Concede-me a vida. O rei de Israel disse: Vive ele ainda?",
+     "voz": "Diz o teu servo Ben-Hadade: Concede-me a vida. O rei de Israel disse: Vive ele ainda?"
+    },
+    {
+     "tela": "Ele é meu irmão. Ora, os homens observavam atenciosamente,",
+     "voz": "Ele é meu irmão. Ora, os homens observavam atenciosamente,"
+    },
+    {
+     "tela": "e logo se apoderaram da expressão que tinha usado, e disseram: Teu irmão Ben-Hadade! Ele disse:",
+     "voz": "e logo se apoderaram da expressão que tinha usado, e disseram: Teu irmão Ben-Hadade! Ele disse:"
+    },
+    {
+     "tela": "Ide, trazei-mo. Ben-Hadade saiu a ter com ele;",
+     "voz": "Ide, trazei-mo. Ben-Hadade saiu a ter com ele;"
+    },
+    {
+     "tela": "e ele o fez subir ao carro. Ben-Hadade disse-lhe:",
+     "voz": "e ele o fez subir ao carro. Ben-Hadade disse-lhe:"
+    },
+    {
+     "tela": "Restituirei a ti as cidades que meu pai tomou a teu pai;",
+     "voz": "Restituirei a ti as cidades que meu pai tomou a teu pai;"
+    },
+    {
+     "tela": "e farás para ti ruas em Damasco, como meu pai as fez em Samaria.",
+     "voz": "e farás para ti ruas em Damasco, como meu pai as fez em Samaria."
+    },
+    {
+     "tela": "Eu, disse Acabe, feita esta aliança, te deixarei ir.",
+     "voz": "Eu, disse Acabe, feita esta aliança, te deixarei ir."
+    },
+    {
+     "tela": "Fez a aliança com ele e o deixou ir.",
+     "voz": "Fez a aliança com ele e o deixou ir."
+    },
+    {
+     "tela": "Ora, certo homem dentre os filhos dos profetas disse, por ordem de Jeová, ao seu companheiro:",
+     "voz": "Ora, certo homem dentre os filhos dos profetas disse, por ordem de Jeová, ao seu companheiro:"
+    },
+    {
+     "tela": "Fere-me, te peço. O homem recusou feri-lo. Ele lhe disse:",
+     "voz": "Fere-me, te peço. O homem recusou feri-lo. Ele lhe disse:"
+    },
+    {
+     "tela": "Porquanto não obedeceste a voz de Jeová, eis que, em te apartando de mim, te matará um leão.",
+     "voz": "Porquanto não obedeceste a voz de Jeová, eis que, em te apartando de mim, te matará um leão."
+    },
+    {
+     "tela": "Logo que dele se apartara, um leão o encontrou e matou.",
+     "voz": "Logo que dele se apartara, um leão o encontrou e matou."
+    },
+    {
+     "tela": "Tendo ele encontrado outro homem, disse-lhe: Fere-me, te peço. O homem o bateu e feriu.",
+     "voz": "Tendo ele encontrado outro homem, disse-lhe: Fere-me, te peço. O homem o bateu e feriu."
+    },
+    {
+     "tela": "Partiu o profeta, ficou esperando ao rei no caminho e disfarçou-se,",
+     "voz": "Partiu o profeta, ficou esperando ao rei no caminho e disfarçou-se,"
+    },
+    {
+     "tela": "cobrindo os olhos com o seu turbante.",
+     "voz": "cobrindo os olhos com o seu turbante."
+    },
+    {
+     "tela": "Ao passar o rei, gritou e disse:",
+     "voz": "Ao passar o rei, gritou e disse:"
+    },
+    {
+     "tela": "O teu servo estava no meio da peleja;",
+     "voz": "O teu servo estava no meio da peleja;"
+    },
+    {
+     "tela": "eis um homem, voltando-se, me trouxe outro homem e disse: Guarda-me este homem;",
+     "voz": "eis um homem, voltando-se, me trouxe outro homem e disse: Guarda-me este homem;"
+    },
+    {
+     "tela": "se ele vier de qualquer maneira a faltar,",
+     "voz": "se ele vier de qualquer maneira a faltar,"
+    },
+    {
+     "tela": "a tua vida responderá pela vida dele ou senão pagarás um talento de prata.",
+     "voz": "a tua vida responderá pela vida dele ou senão pagarás um talento de prata."
+    },
+    {
+     "tela": "Estando o teu servo ocupado na peleja de uma e outra parte, ele desapareceu.",
+     "voz": "Estando o teu servo ocupado na peleja de uma e outra parte, ele desapareceu."
+    },
+    {
+     "tela": "Respondeu-lhe o rei de Israel:",
+     "voz": "Respondeu-lhe o rei de Israel:"
+    },
+    {
+     "tela": "Esta será a tua sentença; tu mesmo a pronunciaste.",
+     "voz": "Esta será a tua sentença; tu mesmo a pronunciaste."
+    },
+    {
+     "tela": "Ele se apressou e tirou de sobre os olhos o turbante;",
+     "voz": "Ele se apressou e tirou de sobre os olhos o turbante;"
+    },
+    {
+     "tela": "e o rei de Israel reconheceu que era um dos profetas. Ele lhe disse: Assim diz Jeová:",
+     "voz": "e o rei de Israel reconheceu que era um dos profetas. Ele lhe disse: Assim diz Jeová:"
+    },
+    {
+     "tela": "Porquanto deixaste escapar da tua mão o homem que eu havia votado à destruição,",
+     "voz": "Porquanto deixaste escapar da tua mão o homem que eu havia votado à destruição,"
+    },
+    {
+     "tela": "portanto, a tua vida responderá pela vida dele, e o teu povo, pelo povo dele.",
+     "voz": "portanto, a tua vida responderá pela vida dele, e o teu povo, pelo povo dele."
+    },
+    {
+     "tela": "Foi-se o rei de Israel, desgostoso e indignado, para sua casa e veio para Samaria.",
+     "voz": "Foi-se o rei de Israel, desgostoso e indignado, para sua casa e veio para Samaria."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 21, versículos 1 a 15",
+   "frases": [
+    {
+     "tela": "Sucedeu, depois dessas coisas, que Nabote, jezreelita,",
+     "voz": "Sucedeu, depois dessas coisas, que Nabote, jezreelita,"
+    },
+    {
+     "tela": "tinha uma vinha que estava em Jezreel, perto do palácio de Acabe, rei de Samaria.",
+     "voz": "tinha uma vinha que estava em Jezreel, perto do palácio de Acabe, rei de Samaria."
+    },
+    {
+     "tela": "Acabe disse a Nabote:",
+     "voz": "Acabe disse a Nabote:"
+    },
+    {
+     "tela": "Dá-me a tua vinha, para que me sirva de horta, pois está perto da minha casa.",
+     "voz": "Dá-me a tua vinha, para que me sirva de horta, pois está perto da minha casa."
+    },
+    {
+     "tela": "Dar-te-ei por ela uma vinha melhor ou, se for do teu agrado,",
+     "voz": "Dar-te-ei por ela uma vinha melhor ou, se for do teu agrado,"
+    },
+    {
+     "tela": "dar-te-ei em dinheiro o que ela vale.",
+     "voz": "dar-te-ei em dinheiro o que ela vale."
+    },
+    {
+     "tela": "Respondeu Nabote a Acabe:",
+     "voz": "Respondeu Nabote a Acabe:"
+    },
+    {
+     "tela": "Deus me guarde de que eu te dê a herança de meus pais.",
+     "voz": "Deus me guarde de que eu te dê a herança de meus pais."
+    },
+    {
+     "tela": "Veio Acabe para sua casa, desgostoso e indignado por causa da palavra que Nabote,",
+     "voz": "Veio Acabe para sua casa, desgostoso e indignado por causa da palavra que Nabote,"
+    },
+    {
+     "tela": "jezreelita, lhe falara; pois este lhe dissera:",
+     "voz": "jezreelita, lhe falara; pois este lhe dissera:"
+    },
+    {
+     "tela": "Não te darei a herança de meus pais.",
+     "voz": "Não te darei a herança de meus pais."
+    },
+    {
+     "tela": "Tendo-se deitado na sua cama, voltou o rosto e não quis comer.",
+     "voz": "Tendo-se deitado na sua cama, voltou o rosto e não quis comer."
+    },
+    {
+     "tela": "Porém Jezabel, sua mulher, veio ter com ele e lhe disse:",
+     "voz": "Porém Jezabel, sua mulher, veio ter com ele e lhe disse:"
+    },
+    {
+     "tela": "Por que está o teu espírito tão desgostoso, que não comes pão? Ele lhe respondeu:",
+     "voz": "Por que está o teu espírito tão desgostoso, que não comes pão? Ele lhe respondeu:"
+    },
+    {
+     "tela": "Porque falei a Nabote, jezreelita, e lhe disse:",
+     "voz": "Porque falei a Nabote, jezreelita, e lhe disse:"
+    },
+    {
+     "tela": "Dá-me, por dinheiro, a tua vinha, ou, se te apraz, te darei por ela outra vinha;",
+     "voz": "Dá-me, por dinheiro, a tua vinha, ou, se te apraz, te darei por ela outra vinha;"
+    },
+    {
+     "tela": "e ele respondeu: Não te darei a minha vinha.",
+     "voz": "e ele respondeu: Não te darei a minha vinha."
+    },
+    {
+     "tela": "Disse-lhe Jezabel, sua mulher:",
+     "voz": "Disse-lhe Jezabel, sua mulher:"
+    },
+    {
+     "tela": "És tu mesmo que estás governando agora o reino de Israel!",
+     "voz": "És tu mesmo que estás governando agora o reino de Israel!"
+    },
+    {
+     "tela": "Levanta-te, come, e seja alegre o teu coração;",
+     "voz": "Levanta-te, come, e seja alegre o teu coração;"
+    },
+    {
+     "tela": "eu te darei a vinha de Nabote, jezreelita.",
+     "voz": "eu te darei a vinha de Nabote, jezreelita."
+    },
+    {
+     "tela": "Escreveu ela cartas em nome de Acabe e, selando-as com o selo dele,",
+     "voz": "Escreveu ela cartas em nome de Acabe e, selando-as com o selo dele,"
+    },
+    {
+     "tela": "enviou as cartas aos anciãos e aos nobres que havia na cidade e habitavam com Nabote.",
+     "voz": "enviou as cartas aos anciãos e aos nobres que havia na cidade e habitavam com Nabote."
+    },
+    {
+     "tela": "Eis o que escreveu nas cartas:",
+     "voz": "Eis o que escreveu nas cartas:"
+    },
+    {
+     "tela": "Proclamai um jejum e dai a Nabote um lugar proeminente entre o povo;",
+     "voz": "Proclamai um jejum e dai a Nabote um lugar proeminente entre o povo;"
+    },
+    {
+     "tela": "ponde defronte dele dois homens, filhos de Belial, que testemunhem contra ele, dizendo:",
+     "voz": "ponde defronte dele dois homens, filhos de Belial, que testemunhem contra ele, dizendo:"
+    },
+    {
+     "tela": "Amaldiçoaste a Deus e ao rei.",
+     "voz": "Amaldiçoaste a Deus e ao rei."
+    },
+    {
+     "tela": "Depois, levai-o para fora e apedrejai-o, até que morra.",
+     "voz": "Depois, levai-o para fora e apedrejai-o, até que morra."
+    },
+    {
+     "tela": "Os homens da cidade dele, os anciãos e os nobres que nela habitavam,",
+     "voz": "Os homens da cidade dele, os anciãos e os nobres que nela habitavam,"
+    },
+    {
+     "tela": "fizeram como Jezabel lhes ordenara, conforme estava escrito nas cartas que ela lhes enviara.",
+     "voz": "fizeram como Jezabel lhes ordenara, conforme estava escrito nas cartas que ela lhes enviara."
+    },
+    {
+     "tela": "Proclamaram um jejum e deram a Nabote um lugar proeminente entre o povo.",
+     "voz": "Proclamaram um jejum e deram a Nabote um lugar proeminente entre o povo."
+    },
+    {
+     "tela": "Entraram os dois homens, filhos de Belial, e sentaram-se defronte dele.",
+     "voz": "Entraram os dois homens, filhos de Belial, e sentaram-se defronte dele."
+    },
+    {
+     "tela": "Esses homens de Belial deram testemunho contra Nabote na presença do povo, dizendo:",
+     "voz": "Esses homens de Belial deram testemunho contra Nabote na presença do povo, dizendo:"
+    },
+    {
+     "tela": "Nabote amaldiçoou a Deus e ao rei.",
+     "voz": "Nabote amaldiçoou a Deus e ao rei."
+    },
+    {
+     "tela": "Então, o levaram para fora da cidade e o apedrejaram, de sorte que morreu.",
+     "voz": "Então, o levaram para fora da cidade e o apedrejaram, de sorte que morreu."
+    },
+    {
+     "tela": "Depois, mandaram dizer a Jezabel:",
+     "voz": "Depois, mandaram dizer a Jezabel:"
+    },
+    {
+     "tela": "Nabote foi apedrejado e morreu.",
+     "voz": "Nabote foi apedrejado e morreu."
+    },
+    {
+     "tela": "Tendo Jezabel ouvido que Nabote fora apedrejado e morrera, disse a Acabe:",
+     "voz": "Tendo Jezabel ouvido que Nabote fora apedrejado e morrera, disse a Acabe:"
+    },
+    {
+     "tela": "Levanta-te e toma posse da vinha que Nabote, jezreelita, recusou dar-te por dinheiro,",
+     "voz": "Levanta-te e toma posse da vinha que Nabote, jezreelita, recusou dar-te por dinheiro,"
+    },
+    {
+     "tela": "pois Nabote já não vive, mas é morto.",
+     "voz": "pois Nabote já não vive, mas é morto."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 21, versículos 16 a 29",
+   "frases": [
+    {
+     "tela": "Tendo Acabe ouvido que Nabote era morto, levantou-se para descer à vinha de Nabote,",
+     "voz": "Tendo Acabe ouvido que Nabote era morto, levantou-se para descer à vinha de Nabote,"
+    },
+    {
+     "tela": "jezreelita, a fim de tomar posse dela.",
+     "voz": "jezreelita, a fim de tomar posse dela."
+    },
+    {
+     "tela": "A palavra de Jeová veio a Elias, tesbita, dizendo:",
+     "voz": "A palavra de Jeová veio a Elias, tesbita, dizendo:"
+    },
+    {
+     "tela": "Levanta-te, desce para te encontrar com Acabe, rei de Israel, que habita em Samaria.",
+     "voz": "Levanta-te, desce para te encontrar com Acabe, rei de Israel, que habita em Samaria."
+    },
+    {
+     "tela": "Eis que está na vinha de Nabote, aonde desceu para tomar posse dela. Falar-lhe-ás, dizendo:",
+     "voz": "Eis que está na vinha de Nabote, aonde desceu para tomar posse dela. Falar-lhe-ás, dizendo:"
+    },
+    {
+     "tela": "Assim diz Jeová: Mataste e, ainda por cima, te apoderaste da vinha? Dir-lhe-ás:",
+     "voz": "Assim diz Jeová: Mataste e, ainda por cima, te apoderaste da vinha? Dir-lhe-ás:"
+    },
+    {
+     "tela": "Assim diz Jeová:",
+     "voz": "Assim diz Jeová:"
+    },
+    {
+     "tela": "No lugar em que os cães lamberam o sangue de Nabote, lamberão os cães o teu próprio sangue.",
+     "voz": "No lugar em que os cães lamberam o sangue de Nabote, lamberão os cães o teu próprio sangue."
+    },
+    {
+     "tela": "Acabe perguntou a Elias: Achaste-me, ó meu inimigo? Respondeu ele:",
+     "voz": "Acabe perguntou a Elias: Achaste-me, ó meu inimigo? Respondeu ele:"
+    },
+    {
+     "tela": "Achei-te, porquanto te vendeste para fazeres o mal aos olhos de Jeová.",
+     "voz": "Achei-te, porquanto te vendeste para fazeres o mal aos olhos de Jeová."
+    },
+    {
+     "tela": "Eis que trarei o mal sobre ti, e te arruinarei, e exterminarei de Acabe todo homem,",
+     "voz": "Eis que trarei o mal sobre ti, e te arruinarei, e exterminarei de Acabe todo homem,"
+    },
+    {
+     "tela": "tanto escravo como livre, em Israel.",
+     "voz": "tanto escravo como livre, em Israel."
+    },
+    {
+     "tela": "Farei a tua casa como a casa de Jeroboão, filho de Nebate, e como a casa de Baasa,",
+     "voz": "Farei a tua casa como a casa de Jeroboão, filho de Nebate, e como a casa de Baasa,"
+    },
+    {
+     "tela": "filho de Aías, por causa da provocação com que me irritaste e fizeste pecar a Israel.",
+     "voz": "filho de Aías, por causa da provocação com que me irritaste e fizeste pecar a Israel."
+    },
+    {
+     "tela": "Também de Jezabel falou Jeová:",
+     "voz": "Também de Jezabel falou Jeová:"
+    },
+    {
+     "tela": "Os cães comerão a Jezabel junto à muralha de Jezreel.",
+     "voz": "Os cães comerão a Jezabel junto à muralha de Jezreel."
+    },
+    {
+     "tela": "Quem morrer a Acabe na cidade, o comê-lo-ão os cães;",
+     "voz": "Quem morrer a Acabe na cidade, o comê-lo-ão os cães;"
+    },
+    {
+     "tela": "e quem lhe morrer no campo, comê-lo-ão as aves do céu (Não houve, porém,",
+     "voz": "e quem lhe morrer no campo, comê-lo-ão as aves do céu (Não houve, porém,"
+    },
+    {
+     "tela": "ninguém como Acabe, que se vendeu para fazer o que era mau aos olhos de Jeová,",
+     "voz": "ninguém como Acabe, que se vendeu para fazer o que era mau aos olhos de Jeová,"
+    },
+    {
+     "tela": "sendo instigado por sua mulher Jezabel.",
+     "voz": "sendo instigado por sua mulher Jezabel."
+    },
+    {
+     "tela": "Procedeu mui perversamente, seguindo a ídolos, conforme tudo o que fizeram os amorreus,",
+     "voz": "Procedeu mui perversamente, seguindo a ídolos, conforme tudo o que fizeram os amorreus,"
+    },
+    {
+     "tela": "aos quais Jeová desapossou diante dos filhos de Israel.).",
+     "voz": "aos quais Jeová desapossou diante dos filhos de Israel.)."
+    },
+    {
+     "tela": "Tendo Acabe ouvido essas palavras, rasgou os seus vestidos,",
+     "voz": "Tendo Acabe ouvido essas palavras, rasgou os seus vestidos,"
+    },
+    {
+     "tela": "cobriu de saco a sua carne e jejuou;",
+     "voz": "cobriu de saco a sua carne e jejuou;"
+    },
+    {
+     "tela": "deitava-se em saco e andava humildemente.",
+     "voz": "deitava-se em saco e andava humildemente."
+    },
+    {
+     "tela": "Então, veio a palavra de Jeová a Elias, tesbita, dizendo:",
+     "voz": "Então, veio a palavra de Jeová a Elias, tesbita, dizendo:"
+    },
+    {
+     "tela": "Estás vendo como Acabe se humilha diante de mim?",
+     "voz": "Estás vendo como Acabe se humilha diante de mim?"
+    },
+    {
+     "tela": "Porque se humilha diante de mim, não trarei o mal nos seus dias, mas,",
+     "voz": "Porque se humilha diante de mim, não trarei o mal nos seus dias, mas,"
+    },
+    {
+     "tela": "nos dias de seu filho, trarei o mal sobre a sua casa.",
+     "voz": "nos dias de seu filho, trarei o mal sobre a sua casa."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 22, versículos 1 a 18",
+   "frases": [
+    {
+     "tela": "Passaram-se três anos sem haver guerra entre a Síria e Israel.",
+     "voz": "Passaram-se três anos sem haver guerra entre a Síria e Israel."
+    },
+    {
+     "tela": "No terceiro ano, porém, desceu Josafá, rei de Judá, a ter com o rei de Israel.",
+     "voz": "No terceiro ano, porém, desceu Josafá, rei de Judá, a ter com o rei de Israel."
+    },
+    {
+     "tela": "Disse o rei de Israel aos seus servos:",
+     "voz": "Disse o rei de Israel aos seus servos:"
+    },
+    {
+     "tela": "Não sabeis vós que Ramote-Gileade é nossa,",
+     "voz": "Não sabeis vós que Ramote-Gileade é nossa,"
+    },
+    {
+     "tela": "e nós ficamos quietos e não a tiramos das mãos do rei da Síria? Perguntou a Josafá:",
+     "voz": "e nós ficamos quietos e não a tiramos das mãos do rei da Síria? Perguntou a Josafá:"
+    },
+    {
+     "tela": "Virás comigo à guerra contra Ramote-Gileade?",
+     "voz": "Virás comigo à guerra contra Ramote-Gileade?"
+    },
+    {
+     "tela": "Respondeu Josafá ao rei de Israel: Como tu és, sou eu;",
+     "voz": "Respondeu Josafá ao rei de Israel: Como tu és, sou eu;"
+    },
+    {
+     "tela": "o meu povo, como o teu povo, os meus cavalos, como os teus cavalos.",
+     "voz": "o meu povo, como o teu povo, os meus cavalos, como os teus cavalos."
+    },
+    {
+     "tela": "Disse Josafá ao rei de Israel:",
+     "voz": "Disse Josafá ao rei de Israel:"
+    },
+    {
+     "tela": "Consulta a palavra de Jeová.",
+     "voz": "Consulta a palavra de Jeová."
+    },
+    {
+     "tela": "O rei de Israel ajuntou os profetas, cerca de quatrocentos homens, e perguntou-lhes:",
+     "voz": "O rei de Israel ajuntou os profetas, cerca de quatrocentos homens, e perguntou-lhes:"
+    },
+    {
+     "tela": "Irei à peleja contra Ramote-Gileade ou deixarei de ir? Responderam eles:",
+     "voz": "Irei à peleja contra Ramote-Gileade ou deixarei de ir? Responderam eles:"
+    },
+    {
+     "tela": "Sobe, porque Jeová a entregará nas mãos do rei. Mas Josafá disse:",
+     "voz": "Sobe, porque Jeová a entregará nas mãos do rei. Mas Josafá disse:"
+    },
+    {
+     "tela": "Não há aqui ainda algum profeta de Jeová para o consultarmos?",
+     "voz": "Não há aqui ainda algum profeta de Jeová para o consultarmos?"
+    },
+    {
+     "tela": "O rei de Israel respondeu a Josafá:",
+     "voz": "O rei de Israel respondeu a Josafá:"
+    },
+    {
+     "tela": "Ainda há um homem por quem podemos consultar a Jeová, Micaías, filho de Inlá.",
+     "voz": "Ainda há um homem por quem podemos consultar a Jeová, Micaías, filho de Inlá."
+    },
+    {
+     "tela": "Eu, porém, o aborreço, porque ele não profetiza acerca de mim o bem, mas o mal. Josafá disse:",
+     "voz": "Eu, porém, o aborreço, porque ele não profetiza acerca de mim o bem, mas o mal. Josafá disse:"
+    },
+    {
+     "tela": "Não fale assim o rei. Chamou o rei de Israel a um oficial e disse:",
+     "voz": "Não fale assim o rei. Chamou o rei de Israel a um oficial e disse:"
+    },
+    {
+     "tela": "Traze-me aqui depressa a Micaías, filho de Inlá.",
+     "voz": "Traze-me aqui depressa a Micaías, filho de Inlá."
+    },
+    {
+     "tela": "Ora, o rei de Israel e Josafá, rei de Judá, estavam sentados, cada um no seu trono,",
+     "voz": "Ora, o rei de Israel e Josafá, rei de Judá, estavam sentados, cada um no seu trono,"
+    },
+    {
+     "tela": "vestidos de trajes reais, numa eira à entrada da porta de Samaria;",
+     "voz": "vestidos de trajes reais, numa eira à entrada da porta de Samaria;"
+    },
+    {
+     "tela": "e todos os profetas profetizavam diante deles.",
+     "voz": "e todos os profetas profetizavam diante deles."
+    },
+    {
+     "tela": "Zedequias, filho de Quenaaná, fez para si uns chifres de ferro e disse: Assim diz Jeová:",
+     "voz": "Zedequias, filho de Quenaaná, fez para si uns chifres de ferro e disse: Assim diz Jeová:"
+    },
+    {
+     "tela": "Com estes repelirás os siros, até serem eles consumidos.",
+     "voz": "Com estes repelirás os siros, até serem eles consumidos."
+    },
+    {
+     "tela": "Todos os profetas profetizavam da mesma maneira, dizendo:",
+     "voz": "Todos os profetas profetizavam da mesma maneira, dizendo:"
+    },
+    {
+     "tela": "Sobe a Ramote-Gileade e sê bem sucedido, porque Jeová a entregará nas mãos do rei.",
+     "voz": "Sobe a Ramote-Gileade e sê bem sucedido, porque Jeová a entregará nas mãos do rei."
+    },
+    {
+     "tela": "O mensageiro que foi chamar a Micaías disse-lhe:",
+     "voz": "O mensageiro que foi chamar a Micaías disse-lhe:"
+    },
+    {
+     "tela": "Eis que, agora, as palavras dos profetas declaram, a uma voz, boas coisas ao rei;",
+     "voz": "Eis que, agora, as palavras dos profetas declaram, a uma voz, boas coisas ao rei;"
+    },
+    {
+     "tela": "seja, pois, a tua palavra como a dum deles, e fala tu o que é bom. Respondeu Micaías:",
+     "voz": "seja, pois, a tua palavra como a dum deles, e fala tu o que é bom. Respondeu Micaías:"
+    },
+    {
+     "tela": "Pela vida de Jeová, o que Jeová me disser, isso falarei.",
+     "voz": "Pela vida de Jeová, o que Jeová me disser, isso falarei."
+    },
+    {
+     "tela": "Tendo ele chegado ao rei, perguntou-lhe este:",
+     "voz": "Tendo ele chegado ao rei, perguntou-lhe este:"
+    },
+    {
+     "tela": "Micaías, iremos à peleja contra Ramote-Gileade ou deixaremos de ir? Ele lhe respondeu:",
+     "voz": "Micaías, iremos à peleja contra Ramote-Gileade ou deixaremos de ir? Ele lhe respondeu:"
+    },
+    {
+     "tela": "Sobe e sê bem sucedido, que Jeová a entregará nas mãos do rei. O rei disse-lhe:",
+     "voz": "Sobe e sê bem sucedido, que Jeová a entregará nas mãos do rei. O rei disse-lhe:"
+    },
+    {
+     "tela": "Quantas vezes te hei de conjurar que não me fales em nome de Jeová senão a verdade?",
+     "voz": "Quantas vezes te hei de conjurar que não me fales em nome de Jeová senão a verdade?"
+    },
+    {
+     "tela": "Então, disse ele: Vi todo o Israel disperso pelos montes, como ovelhas que não têm pastor;",
+     "voz": "Então, disse ele: Vi todo o Israel disperso pelos montes, como ovelhas que não têm pastor;"
+    },
+    {
+     "tela": "e Jeová disse: Estes não têm senhor;",
+     "voz": "e Jeová disse: Estes não têm senhor;"
+    },
+    {
+     "tela": "torne cada um em paz para sua casa.",
+     "voz": "torne cada um em paz para sua casa."
+    },
+    {
+     "tela": "Disse o rei de Israel a Josafá:",
+     "voz": "Disse o rei de Israel a Josafá:"
+    },
+    {
+     "tela": "Não te disse eu que ele não profetizaria acerca de mim o bem, mas o mal?",
+     "voz": "Não te disse eu que ele não profetizaria acerca de mim o bem, mas o mal?"
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 22, versículos 19 a 36",
+   "frases": [
+    {
+     "tela": "Micaías prosseguiu: Ouve, portanto, a palavra de Jeová:",
+     "voz": "Micaías prosseguiu: Ouve, portanto, a palavra de Jeová:"
+    },
+    {
+     "tela": "Vi Jeová sentado no seu trono e todo o exército do céu, em pé, junto a ele,",
+     "voz": "Vi Jeová sentado no seu trono e todo o exército do céu, em pé, junto a ele,"
+    },
+    {
+     "tela": "à sua mão direita e à sua esquerda. Perguntou Jeová:",
+     "voz": "à sua mão direita e à sua esquerda. Perguntou Jeová:"
+    },
+    {
+     "tela": "Quem enganará a Acabe, para que suba e caia em Ramote-Gileade?",
+     "voz": "Quem enganará a Acabe, para que suba e caia em Ramote-Gileade?"
+    },
+    {
+     "tela": "Um disse uma coisa, e outro, outra.",
+     "voz": "Um disse uma coisa, e outro, outra."
+    },
+    {
+     "tela": "Saiu um espírito, apresentou-se diante de Jeová e disse: Eu o enganarei. Perguntou-lhe Jeová:",
+     "voz": "Saiu um espírito, apresentou-se diante de Jeová e disse: Eu o enganarei. Perguntou-lhe Jeová:"
+    },
+    {
+     "tela": "Como? Respondeu ele: Sairei e serei um espírito mentiroso na boca de todos os seus profetas.",
+     "voz": "Como? Respondeu ele: Sairei e serei um espírito mentiroso na boca de todos os seus profetas."
+    },
+    {
+     "tela": "Disse Jeová: Tu o enganarás e virás a prevalecer; sai e faze-o assim.",
+     "voz": "Disse Jeová: Tu o enganarás e virás a prevalecer; sai e faze-o assim."
+    },
+    {
+     "tela": "Agora, eis que Jeová pôs um espírito mentiroso na boca de todos estes teus profetas;",
+     "voz": "Agora, eis que Jeová pôs um espírito mentiroso na boca de todos estes teus profetas;"
+    },
+    {
+     "tela": "e Jeová pronunciou o mal a respeito de ti.",
+     "voz": "e Jeová pronunciou o mal a respeito de ti."
+    },
+    {
+     "tela": "Chegou-se Zedequias, filho de Quenaaná, e feriu a Micaías no queixo, e disse:",
+     "voz": "Chegou-se Zedequias, filho de Quenaaná, e feriu a Micaías no queixo, e disse:"
+    },
+    {
+     "tela": "Por onde saiu de mim o espírito de Jeová para falar a ti? Micaías disse:",
+     "voz": "Por onde saiu de mim o espírito de Jeová para falar a ti? Micaías disse:"
+    },
+    {
+     "tela": "Tu o verás naquele dia em que entrares numa câmara interior para te esconderes.",
+     "voz": "Tu o verás naquele dia em que entrares numa câmara interior para te esconderes."
+    },
+    {
+     "tela": "Disse o rei de Israel:",
+     "voz": "Disse o rei de Israel:"
+    },
+    {
+     "tela": "Tomai a Micaías e levai-o a Amom, governador da cidade, e a Joás, filho do rei; e dizei:",
+     "voz": "Tomai a Micaías e levai-o a Amom, governador da cidade, e a Joás, filho do rei; e dizei:"
+    },
+    {
+     "tela": "Assim diz o rei:",
+     "voz": "Assim diz o rei:"
+    },
+    {
+     "tela": "Metei este homem na cadeia e sustentai-o com pão e água de angústia, até que eu volte em paz.",
+     "voz": "Metei este homem na cadeia e sustentai-o com pão e água de angústia, até que eu volte em paz."
+    },
+    {
+     "tela": "Micaías disse: Se, na verdade, voltares em paz, não falou Jeová por meio de mim. Acrescentou:",
+     "voz": "Micaías disse: Se, na verdade, voltares em paz, não falou Jeová por meio de mim. Acrescentou:"
+    },
+    {
+     "tela": "Ouvi, povos, todos vós. Subiram o rei de Israel e Josafá, rei de Judá, a Ramote-Gileade.",
+     "voz": "Ouvi, povos, todos vós. Subiram o rei de Israel e Josafá, rei de Judá, a Ramote-Gileade."
+    },
+    {
+     "tela": "O rei de Israel disse a Josafá:",
+     "voz": "O rei de Israel disse a Josafá:"
+    },
+    {
+     "tela": "Eu me disfarçarei e entrarei na peleja;",
+     "voz": "Eu me disfarçarei e entrarei na peleja;"
+    },
+    {
+     "tela": "porém veste tu os teus vestidos.",
+     "voz": "porém veste tu os teus vestidos."
+    },
+    {
+     "tela": "Disfarçou-se o rei de Israel e entrou na peleja.",
+     "voz": "Disfarçou-se o rei de Israel e entrou na peleja."
+    },
+    {
+     "tela": "Ora, o rei da Síria tinha ordenado aos trinta e dois capitães dos seus carros, dizendo:",
+     "voz": "Ora, o rei da Síria tinha ordenado aos trinta e dois capitães dos seus carros, dizendo:"
+    },
+    {
+     "tela": "Não pelejeis nem contra pequeno nem contra grande, mas tão somente contra o rei de Israel.",
+     "voz": "Não pelejeis nem contra pequeno nem contra grande, mas tão somente contra o rei de Israel."
+    },
+    {
+     "tela": "Quando os capitães dos carros viram a Josafá, disseram:",
+     "voz": "Quando os capitães dos carros viram a Josafá, disseram:"
+    },
+    {
+     "tela": "Sem dúvida este é o rei de Israel.",
+     "voz": "Sem dúvida este é o rei de Israel."
+    },
+    {
+     "tela": "Desviaram-se para pelejar contra ele, e Josafá gritou.",
+     "voz": "Desviaram-se para pelejar contra ele, e Josafá gritou."
+    },
+    {
+     "tela": "Vendo os capitães dos carros que ele não era o rei de Israel, voltaram deixando de persegui-lo.",
+     "voz": "Vendo os capitães dos carros que ele não era o rei de Israel, voltaram deixando de persegui-lo."
+    },
+    {
+     "tela": "Um homem armou o seu arco ao acaso e feriu ao rei de Israel por entre as juntas da sua",
+     "voz": "Um homem armou o seu arco ao acaso e feriu ao rei de Israel por entre as juntas da sua"
+    },
+    {
+     "tela": "armadura; pelo que ele disse a quem lhe guiava o carro:",
+     "voz": "armadura; pelo que ele disse a quem lhe guiava o carro:"
+    },
+    {
+     "tela": "Dá volta, leva-me para fora do exército, porque estou gravemente ferido.",
+     "voz": "Dá volta, leva-me para fora do exército, porque estou gravemente ferido."
+    },
+    {
+     "tela": "A peleja tornou-se renhida naquele dia.",
+     "voz": "A peleja tornou-se renhida naquele dia."
+    },
+    {
+     "tela": "O rei foi sustido no seu carro contra os siros e, à tarde, morreu.",
+     "voz": "O rei foi sustido no seu carro contra os siros e, à tarde, morreu."
+    },
+    {
+     "tela": "O sangue corria da ferida para o fundo do carro.",
+     "voz": "O sangue corria da ferida para o fundo do carro."
+    },
+    {
+     "tela": "Ao pôr do sol, percorreu pelas hostes a palavra:",
+     "voz": "Ao pôr do sol, percorreu pelas hostes a palavra:"
+    },
+    {
+     "tela": "Cada um para a sua cidade e cada um para a sua terra.",
+     "voz": "Cada um para a sua cidade e cada um para a sua terra."
+    }
+   ]
+  },
+  {
+   "t": "1 Reis 22, versículos 37 a 53",
+   "frases": [
+    {
+     "tela": "Morreu o rei e foi levado a Samaria, onde o enterraram.",
+     "voz": "Morreu o rei e foi levado a Samaria, onde o enterraram."
+    },
+    {
+     "tela": "Lavaram o carro junto ao tanque de Samaria, e os cães lamberam-lhe o sangue (Ora,",
+     "voz": "Lavaram o carro junto ao tanque de Samaria, e os cães lamberam-lhe o sangue (Ora,"
+    },
+    {
+     "tela": "as prostitutas ali se banhavam.), segundo a palavra que Jeová proferiu.",
+     "voz": "as prostitutas ali se banhavam.), segundo a palavra que Jeová proferiu."
+    },
+    {
+     "tela": "O restante dos atos de Acabe, e tudo o que ele fez, e a casa de marfim que construiu,",
+     "voz": "O restante dos atos de Acabe, e tudo o que ele fez, e a casa de marfim que construiu,"
+    },
+    {
+     "tela": "e todas as cidades que edificou, porventura,",
+     "voz": "e todas as cidades que edificou, porventura,"
+    },
+    {
+     "tela": "não estão escritos no Livro das Crônicas dos Reis de Israel?",
+     "voz": "não estão escritos no Livro das Crônicas dos Reis de Israel?"
+    },
+    {
+     "tela": "Assim, adormeceu Acabe com seus pais.",
+     "voz": "Assim, adormeceu Acabe com seus pais."
+    },
+    {
+     "tela": "Em seu lugar, reinou Acazias, seu filho.",
+     "voz": "Em seu lugar, reinou Acazias, seu filho."
+    },
+    {
+     "tela": "Josafá, filho de Asa, começou a reinar sobre Judá no quarto ano de Acabe, rei de Israel.",
+     "voz": "Josafá, filho de Asa, começou a reinar sobre Judá no quarto ano de Acabe, rei de Israel."
+    },
+    {
+     "tela": "Josafá tinha trinta e cinco anos quando começou a reinar e reinou vinte e cinco anos em",
+     "voz": "Josafá tinha trinta e cinco anos quando começou a reinar e reinou vinte e cinco anos em"
+    },
+    {
+     "tela": "Jerusalém. Sua mãe chamava-se Azuba, filha de Sili.",
+     "voz": "Jerusalém. Sua mãe chamava-se Azuba, filha de Sili."
+    },
+    {
+     "tela": "Ele andou em todo o caminho de Asa, seu pai;",
+     "voz": "Ele andou em todo o caminho de Asa, seu pai;"
+    },
+    {
+     "tela": "dele não se desviou, fazendo o que era bom aos olhos de Jeová.",
+     "voz": "dele não se desviou, fazendo o que era bom aos olhos de Jeová."
+    },
+    {
+     "tela": "Todavia, não se tiraram os altos;",
+     "voz": "Todavia, não se tiraram os altos;"
+    },
+    {
+     "tela": "o povo ainda oferecia sacrifícios e queimava incenso nos altos.",
+     "voz": "o povo ainda oferecia sacrifícios e queimava incenso nos altos."
+    },
+    {
+     "tela": "Josafá fez paz com o rei de Israel.",
+     "voz": "Josafá fez paz com o rei de Israel."
+    },
+    {
+     "tela": "Ora, o restante dos atos de Josafá, e o poder que manifestou, e como guerreou,",
+     "voz": "Ora, o restante dos atos de Josafá, e o poder que manifestou, e como guerreou,"
+    },
+    {
+     "tela": "porventura, não estão escritos no Livro das Crônicas dos Reis de Judá?",
+     "voz": "porventura, não estão escritos no Livro das Crônicas dos Reis de Judá?"
+    },
+    {
+     "tela": "O restante dos sodomitas que ficaram nos dias de seu pai Asa, expeliu-o da terra.",
+     "voz": "O restante dos sodomitas que ficaram nos dias de seu pai Asa, expeliu-o da terra."
+    },
+    {
+     "tela": "Não havia rei em Edom, porém um vice-rei.",
+     "voz": "Não havia rei em Edom, porém um vice-rei."
+    },
+    {
+     "tela": "Josafá fez navios de Társis para irem a Ofir, em busca de ouro;",
+     "voz": "Josafá fez navios de Társis para irem a Ofir, em busca de ouro;"
+    },
+    {
+     "tela": "mas não foram, porque os navios se destroçaram em Eziom-Geber.",
+     "voz": "mas não foram, porque os navios se destroçaram em Eziom-Geber."
+    },
+    {
+     "tela": "Então, disse Acazias, filho de Acabe, a Josafá:",
+     "voz": "Então, disse Acazias, filho de Acabe, a Josafá:"
+    },
+    {
+     "tela": "Vão os meus servos embarcados com os teus. Mas Josafá não quis.",
+     "voz": "Vão os meus servos embarcados com os teus. Mas Josafá não quis."
+    },
+    {
+     "tela": "Adormeceu Josafá com seus pais e foi enterrado com eles na Cidade de seu Davi.",
+     "voz": "Adormeceu Josafá com seus pais e foi enterrado com eles na Cidade de seu Davi."
+    },
+    {
+     "tela": "Em seu lugar, reinou seu filho Jorão.",
+     "voz": "Em seu lugar, reinou seu filho Jorão."
+    },
+    {
+     "tela": "Acazias, filho de Acabe, começou a reinar sobre Israel, em Samaria,",
+     "voz": "Acazias, filho de Acabe, começou a reinar sobre Israel, em Samaria,"
+    },
+    {
+     "tela": "no ano dezessete de Josafá, rei de Judá, e reinou sobre Israel dois anos.",
+     "voz": "no ano dezessete de Josafá, rei de Judá, e reinou sobre Israel dois anos."
+    },
+    {
+     "tela": "Ele fez o mal aos olhos de Jeová e andou no caminho de seu pai, e no caminho de sua mãe,",
+     "voz": "Ele fez o mal aos olhos de Jeová e andou no caminho de seu pai, e no caminho de sua mãe,"
+    },
+    {
+     "tela": "e no caminho de Jeroboão, filho de Nebate, pelo qual fez pecar a Israel.",
+     "voz": "e no caminho de Jeroboão, filho de Nebate, pelo qual fez pecar a Israel."
+    },
+    {
+     "tela": "Ele serviu a Baal, e o adorou, e provocou à ira a Jeová, Deus de Israel,",
+     "voz": "Ele serviu a Baal, e o adorou, e provocou à ira a Jeová, Deus de Israel,"
+    },
+    {
+     "tela": "segundo tudo o que seu pai havia feito.",
+     "voz": "segundo tudo o que seu pai havia feito."
+    }
+   ]
+  }
+ ],
+ "explicacao": [
+  {
+   "t": "O que aconteceu",
+   "frases": [
+    {
+     "tela": "Nos últimos anos do rei Acabe, a Síria atacou Israel duas vezes.",
+     "voz": "Nos últimos anos do rei Acabe, a Síria atacou Israel duas vezes."
+    },
+    {
+     "tela": "O exército de Israel era pequeno, mas Deus deu a vitória,",
+     "voz": "O exército de Israel era pequeno, mas Deus deu a vitória,"
+    },
+    {
+     "tela": "para mostrar que ele é o Senhor de toda a terra, dos montes e dos vales.",
+     "voz": "para mostrar que ele é o Senhor de toda a terra, dos montes e dos vales."
+    },
+    {
+     "tela": "Porém, Acabe desobedeceu:",
+     "voz": "Porém, Acabe desobedeceu:"
+    },
+    {
+     "tela": "fez um acordo com Ben-Hadade, o rei inimigo, em vez de cumprir a ordem de Deus.",
+     "voz": "fez um acordo com Ben-Hadade, o rei inimigo, em vez de cumprir a ordem de Deus."
+    },
+    {
+     "tela": "Depois veio a história de Nabote.",
+     "voz": "Depois veio a história de Nabote."
+    },
+    {
+     "tela": "Ele tinha uma vinha perto do palácio, herança dos seus pais.",
+     "voz": "Ele tinha uma vinha perto do palácio, herança dos seus pais."
+    },
+    {
+     "tela": "Acabe quis comprá-la, mas Nabote, fiel à lei de Deus,",
+     "voz": "Acabe quis comprá-la, mas Nabote, fiel à lei de Deus,"
+    },
+    {
+     "tela": "disse que não podia vender a herança da família.",
+     "voz": "disse que não podia vender a herança da família."
+    },
+    {
+     "tela": "O rei ficou emburrado e deixou de comer.",
+     "voz": "O rei ficou emburrado e deixou de comer."
+    },
+    {
+     "tela": "Então a rainha Jezabel armou um plano:",
+     "voz": "Então a rainha Jezabel armou um plano:"
+    },
+    {
+     "tela": "pagou testemunhas falsas, acusou Nabote de blasfêmia, e ele foi apedrejado.",
+     "voz": "pagou testemunhas falsas, acusou Nabote de blasfêmia, e ele foi apedrejado."
+    },
+    {
+     "tela": "Acabe tomou a vinha. Mas Deus mandou Elias ao seu encontro com uma palavra de juízo.",
+     "voz": "Acabe tomou a vinha. Mas Deus mandou Elias ao seu encontro com uma palavra de juízo."
+    },
+    {
+     "tela": "Acabe se humilhou, e Deus adiou parte do castigo.",
+     "voz": "Acabe se humilhou, e Deus adiou parte do castigo."
+    },
+    {
+     "tela": "Anos depois, Acabe quis guerrear em Ramote-Gileade, junto com Josafá, rei de Judá.",
+     "voz": "Anos depois, Acabe quis guerrear em Ramote-Gileade, junto com Josafá, rei de Judá."
+    },
+    {
+     "tela": "Quatrocentos profetas disseram o que o rei queria ouvir: suba, e vencerá.",
+     "voz": "Quatrocentos profetas disseram o que o rei queria ouvir: suba, e vencerá."
+    },
+    {
+     "tela": "Só um profeta, Micaías, disse:",
+     "voz": "Só um profeta, Micaías, disse:"
+    },
+    {
+     "tela": "falarei o que o Senhor me disser. E anunciou a derrota.",
+     "voz": "falarei o que o Senhor me disser. E anunciou a derrota."
+    },
+    {
+     "tela": "Acabe o mandou para a prisão e foi à guerra disfarçado.",
+     "voz": "Acabe o mandou para a prisão e foi à guerra disfarçado."
+    },
+    {
+     "tela": "Mas um soldado atirou uma flecha ao acaso, e ela acertou Acabe entre as juntas da armadura.",
+     "voz": "Mas um soldado atirou uma flecha ao acaso, e ela acertou Acabe entre as juntas da armadura."
+    },
+    {
+     "tela": "Ele morreu naquela tarde, como o Senhor tinha falado.",
+     "voz": "Ele morreu naquela tarde, como o Senhor tinha falado."
+    }
+   ]
+  },
+  {
+   "t": "O que aprendemos",
+   "frases": [
+    {
+     "tela": "Aprendemos que a bondade de Deus nos chama ao arrependimento.",
+     "voz": "Aprendemos que a bondade de Deus nos chama ao arrependimento."
+    },
+    {
+     "tela": "Deus deu vitórias e chances a Acabe, mas ele continuou fazendo o que queria.",
+     "voz": "Deus deu vitórias e chances a Acabe, mas ele continuou fazendo o que queria."
+    },
+    {
+     "tela": "Bênção não substitui obediência.",
+     "voz": "Bênção não substitui obediência."
+    },
+    {
+     "tela": "Aprendemos com Nabote a ser fiéis, mesmo quando a fidelidade custa caro.",
+     "voz": "Aprendemos com Nabote a ser fiéis, mesmo quando a fidelidade custa caro."
+    },
+    {
+     "tela": "E vemos como a cobiça leva a pecados cada vez maiores:",
+     "voz": "E vemos como a cobiça leva a pecados cada vez maiores:"
+    },
+    {
+     "tela": "começou com um desejo e terminou num crime.",
+     "voz": "começou com um desejo e terminou num crime."
+    },
+    {
+     "tela": "Aprendemos com Micaías que a verdade não depende da maioria.",
+     "voz": "Aprendemos com Micaías que a verdade não depende da maioria."
+    },
+    {
+     "tela": "Quatrocentos falaram uma coisa, um só falou a verdade de Deus.",
+     "voz": "Quatrocentos falaram uma coisa, um só falou a verdade de Deus."
+    },
+    {
+     "tela": "E aprendemos que nada acontece por acaso.",
+     "voz": "E aprendemos que nada acontece por acaso."
+    },
+    {
+     "tela": "A flecha parecia perdida, mas cumpriu exatamente a Palavra do Senhor. Deus dirige a história.",
+     "voz": "A flecha parecia perdida, mas cumpriu exatamente a Palavra do Senhor. Deus dirige a história."
+    }
+   ]
+  },
+  {
+   "t": "Onde está Cristo neste texto",
+   "frases": [
+    {
+     "tela": "Acabe usou o poder para tomar o que era dos outros.",
+     "voz": "Acabe usou o poder para tomar o que era dos outros."
+    },
+    {
+     "tela": "Jesus, o Rei perfeito, fez o contrário:",
+     "voz": "Jesus, o Rei perfeito, fez o contrário:"
+    },
+    {
+     "tela": "não veio para ser servido, mas para servir e dar a sua vida por muitos.",
+     "voz": "não veio para ser servido, mas para servir e dar a sua vida por muitos."
+    },
+    {
+     "tela": "Nabote foi condenado por testemunhas falsas e morto fora da cidade, mesmo sendo inocente.",
+     "voz": "Nabote foi condenado por testemunhas falsas e morto fora da cidade, mesmo sendo inocente."
+    },
+    {
+     "tela": "Jesus também foi acusado por testemunhas falsas e crucificado fora da cidade,",
+     "voz": "Jesus também foi acusado por testemunhas falsas e crucificado fora da cidade,"
+    },
+    {
+     "tela": "sendo totalmente inocente, para nos salvar.",
+     "voz": "sendo totalmente inocente, para nos salvar."
+    },
+    {
+     "tela": "Micaías falou somente o que Deus mandou.",
+     "voz": "Micaías falou somente o que Deus mandou."
+    },
+    {
+     "tela": "Jesus é a própria Palavra de Deus que se fez gente.",
+     "voz": "Jesus é a própria Palavra de Deus que se fez gente."
+    },
+    {
+     "tela": "O reinado de Acabe terminou em juízo;",
+     "voz": "O reinado de Acabe terminou em juízo;"
+    },
+    {
+     "tela": "o reino de Jesus é justo e não terá fim.",
+     "voz": "o reino de Jesus é justo e não terá fim."
+    }
+   ]
+  },
+  {
+   "t": "Para levar para a vida",
+   "frases": [
+    {
+     "tela": "Pergunte com sinceridade:",
+     "voz": "Pergunte com sinceridade:"
+    },
+    {
+     "tela": "estou deixando os meus interesses ocuparem o lugar da vontade de Deus?",
+     "voz": "estou deixando os meus interesses ocuparem o lugar da vontade de Deus?"
+    },
+    {
+     "tela": "Se Deus tem sido bom com você, responda com gratidão e obediência.",
+     "voz": "Se Deus tem sido bom com você, responda com gratidão e obediência."
+    },
+    {
+     "tela": "Guarde o seu coração da cobiça;",
+     "voz": "Guarde o seu coração da cobiça;"
+    },
+    {
+     "tela": "seja grato pelo que você tem.",
+     "voz": "seja grato pelo que você tem."
+    },
+    {
+     "tela": "Quando tiver que escolher entre agradar as pessoas e falar a verdade, escolha a verdade,",
+     "voz": "Quando tiver que escolher entre agradar as pessoas e falar a verdade, escolha a verdade,"
+    },
+    {
+     "tela": "sempre com amor. E descanse:",
+     "voz": "sempre com amor. E descanse:"
+    },
+    {
+     "tela": "a sua vida não está nas mãos do acaso, mas nas mãos de Deus, que governa todas as coisas.",
+     "voz": "a sua vida não está nas mãos do acaso, mas nas mãos de Deus, que governa todas as coisas."
+    }
+   ]
+  }
+ ]
+}
