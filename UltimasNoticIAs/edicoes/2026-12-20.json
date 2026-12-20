@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-20",
+  "edicao": 18,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Educação",
+    "titulo": "Alunos usam IA nas tarefas escolares e também para desabafar, revela estudo em Portugal",
+    "resumo": "O relatório \"Crescer em Portugal\", divulgado em 17 de dezembro e parte do estudo internacional HBSC, que acompanha a saúde de adolescentes em 51 países a cada quatro anos, ouviu 23.936 alunos de 116 agrupamentos de escolas. Portugal foi o primeiro país a incluir perguntas sobre inteligência artificial. Entre os estudantes do 10º ao 12º ano que usam IA, 66% recorrem a ela para tarefas escolares e 51,2% dizem que melhora o desempenho. Mas o uso vai além da escola: 27,3% pedem conselhos pessoais ou emocionais, 22,4% desabafam com chatbots e 18,3% conversam com eles quando se sentem sozinhos. O estudo também aponta que 44,4% dos alunos do 5º ao 12º ano usam telas para fugir de sentimentos negativos. **O que muda para você:** professores e famílias podem abrir conversas sobre quando a IA ajuda nos estudos e quando o desabafo precisa de uma pessoa de confiança.",
+    "fonte": "Observador",
+    "url": "https://observador.pt/2026/12/17/alunos-usam-ia-nas-tarefas-escolares-e-para-lidar-com-emocoes-revela-estudo/"
+  },
+  "destaques": [
+    {"numero": "27,3%", "texto": "dos alunos portugueses que usam IA pedem a ela conselhos pessoais ou emocionais"},
+    {"numero": "40%", "texto": "das vítimas de golpes com IA no Brasil foram enganadas pelo realismo de voz e rosto"},
+    {"numero": "28,2%", "texto": "dos golpes com IA que deram certo usaram voz ou vídeo de um falso parente"}
+  ],
+  "secoes": [
+    {
+      "nome": "Redes sociais",
+      "noticias": [
+        {
+          "chapeu": "Golpes",
+          "titulo": "Realismo de voz e rosto falsos já engana 40% das vítimas de golpes com IA",
+          "resumo": "Uma pesquisa com milhares de brasileiros, divulgada neste mês pelo Estado de Minas, mostra que cerca de 40% das pessoas que caíram em golpes com inteligência artificial foram enganadas pelo realismo de vozes e rostos clonados. A fraude mais comum entre as vítimas é a do falso parente: voz ou vídeo que imita um familiar pedindo dinheiro, responsável por 28,2% dos casos. Entre quem caiu, quase caiu ou viu alguém próximo ser enganado, 63,1% apontaram o realismo da voz ou da imagem como o fator decisivo. O levantamento mostra ainda que conversar sobre o assunto em família reduz a falta de cuidados contra esses golpes. **O que muda para você:** combine uma palavra-chave com a família e, diante de um pedido urgente de dinheiro, desligue e ligue de volta para o número que você já conhece.",
+          "fonte": "Estado de Minas",
+          "url": "https://www.em.com.br/tecnologia/2026/12/7556688-golpes-com-ia-realismo-de-voz-e-rosto-ja-engana-40-das-vitimas.html"
+        },
+        {
+          "chapeu": "Alerta",
+          "titulo": "Golpe usa fotos públicas e IA para criar imagens falsas e extorquir pessoas conhecidas",
+          "resumo": "Criminosos estão usando inteligência artificial para montar imagens e vídeos falsos a partir de fotos públicas das vítimas, tiradas de redes sociais, programas de TV e eventos, e depois exigir dinheiro para não divulgar o material, segundo alerta publicado em 18 de dezembro pelo portal Lupa1. Os principais alvos são pessoas públicas, e a Polícia Civil também emitiu alerta sobre esse tipo de crime. O conteúdo forjado simula situações realistas para pressionar a vítima a pagar. **O que muda para você:** quem posta muitas fotos pode ser alvo; não pague, guarde as mensagens como prova e procure a polícia, que pode investigar a extorsão.",
+          "fonte": "Lupa1",
+          "url": "https://lupa1.com.br/noticias/brasil/alerta-lupa1-golpe-com-ia-cria-imagens-falsas-que-simulam-realidade-para-extorquir-pessoas-publicas-no-brasil-85462.html"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de domingo, mais curta. Amanhã o jornal volta com a cobertura completa."
+}
