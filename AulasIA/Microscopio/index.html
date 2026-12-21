@@ -88,10 +88,11 @@ section{flex:1;min-height:0;display:flex;flex-direction:column}
 <label>Ampliação digital <input type="range" id="mag" min="1" max="12" step="0.1" value="1"></label>
 <label>Contraste <input type="range" id="con" min="50" max="300" value="130"></label>
 <label>Brilho <input type="range" id="bri" min="40" max="250" value="100"></label>
+<label>Nitidez <input type="range" id="sha" min="0" max="3" step="0.25" value="0"></label>
 <div class="bar">
 <button id="bGray">Tons de cinza</button>
 <button id="bInv">Inverter</button>
-<button id="bSharp">Nitidez +</button>
+<button id="bSharp">Nitidez</button>
 </div>
 </div>
 <div class="card">
@@ -124,7 +125,7 @@ section{flex:1;min-height:0;display:flex;flex-direction:column}
 {
 const $=i=>document.getElementById(i),cv=$('cv'),ctx=cv.getContext('2d'),st=$('stage');
 let src=null,video=null,track=null,torch=false,gray=false,inv=false;
-let s=1,tx=0,ty=0,measuring=false,pts=[],pxPerUm=null;
+let sharp=0,s=1,tx=0,ty=0,measuring=false,pts=[],pxPerUm=null;
 try{pxPerUm=+localStorage.getItem('pxPerUm')||null}catch(e){}
 const msg=t=>$('msg').textContent=t;
 function size(){const r=st.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=r.width*d;cv.height=r.height*d;draw()}
@@ -138,7 +139,7 @@ function draw(){
  st.style.touchAction='none';
  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#000';ctx.fillRect(0,0,cv.width,cv.height);if(!src)return;
  const[w,h]=dims(),k=base()*s;ctx.filter=filt();ctx.imageSmoothingQuality='high';
- ctx.drawImage(src,cv.width/2+tx-w*k/2,cv.height/2+ty-h*k/2,w*k,h*k);ctx.filter='none';
+ ctx.drawImage(src,cv.width/2+tx-w*k/2,cv.height/2+ty-h*k/2,w*k,h*k);ctx.filter='none';if(sharp)sharpen(sharp);
  const d=devicePixelRatio||1;ctx.lineWidth=3*d;ctx.strokeStyle='#ffc93c';ctx.fillStyle='#ffc93c';
  const P=pts.map(fromImg);P.forEach(p=>{ctx.beginPath();ctx.arc(p[0],p[1],6*d,0,7);ctx.fill()});
  if(P.length==2){ctx.beginPath();ctx.moveTo(...P[0]);ctx.lineTo(...P[1]);ctx.stroke()}
@@ -191,13 +192,14 @@ $('bCap').onclick=async()=>{
  const c=document.createElement('canvas');c.width=bmp.width;c.height=bmp.height;c.getContext('2d').drawImage(bmp,0,0);
  const im=new Image();im.onload=()=>{stop();setSrc(im);addGal(im);msg(`Capturado: ${im.naturalWidth} × ${im.naturalHeight} px`)};im.src=c.toDataURL('image/jpeg',.95);
 };
-$('bSharp').onclick=()=>{
- if(!src||src===video)return msg('Capture uma imagem antes de aplicar nitidez.');
- const[w,h]=dims(),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(src,0,0);
- const d=x.getImageData(0,0,w,h),a=d.data,o=new Uint8ClampedArray(a);
- for(let y=1;y<h-1;y++)for(let i=1;i<w-1;i++){const p=(y*w+i)*4;for(let k=0;k<3;k++){const v=5*a[p+k]-a[p+k-4]-a[p+k+4]-a[p+k-w*4]-a[p+k+w*4];o[p+k]=v}}
- d.data.set(o);x.putImageData(d,0,0);const im=new Image();im.onload=()=>{const keep=[s,tx,ty];src=im;[s,tx,ty]=keep;draw();addGal(im)};im.src=c.toDataURL('image/jpeg',.95);
-};
+$('bSharp').onclick=e=>{sharp=sharp?0:1.5;$('sha').value=sharp;e.target.classList.toggle('on',!!sharp);draw()};
+$('sha').oninput=e=>{sharp=+e.target.value;$('bSharp').classList.toggle('on',!!sharp);draw()};
+const bc=document.createElement('canvas'),bx=bc.getContext('2d',{willReadFrequently:true});
+function sharpen(a){const W=cv.width,H=cv.height,R=Math.min(14,Math.max(1.5,1.2*s*(devicePixelRatio||1)));
+ bc.width=W;bc.height=H;bx.filter=`blur(${R}px)`;bx.drawImage(cv,0,0);
+ const d=ctx.getImageData(0,0,W,H),p=d.data,b=bx.getImageData(0,0,W,H).data;
+ for(let q=0;q<p.length;q+=4){if(!p[q+3])continue;for(let k=0;k<3;k++){const c=p[q+k];p[q+k]=c+a*(c-b[q+k])}}
+ ctx.putImageData(d,0,0)}
 function addGal(im){const g=document.createElement('img');g.src=im.src;g.alt='Captura';g.onclick=()=>setSrc(Object.assign(new Image(),{src:im.src,onload(){draw()}}));$('gal').prepend(g)}
 $('bMeasure').onclick=e=>{measuring=!measuring;pts=[];e.target.classList.toggle('on',measuring);updMeas();draw();msg(measuring?'Toque em dois pontos da imagem.':'')};
 function dist(){return pts.length==2?Math.hypot(pts[0][0]-pts[1][0],pts[0][1]-pts[1][1]):0}
