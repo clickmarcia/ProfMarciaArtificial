@@ -1,0 +1,58 @@
+{
+  "data": "2026-12-21",
+  "edicao": 19,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "4 min",
+  "manchete": {
+    "chapeu": "Brasil",
+    "titulo": "Câmara deve votar hoje o marco legal da IA, a dois dias do recesso",
+    "resumo": "O marco legal da inteligência artificial, o Projeto de Lei 2.338/2023, deve entrar na pauta da Câmara dos Deputados nesta segunda-feira, 21 de dezembro, segundo o Metrópoles. A data foi combinada por telefone, na quinta-feira, 17, entre os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP). A sessão prevista para sexta-feira, 18, foi cancelada, e o recesso parlamentar começa em 23 de dezembro. O projeto, relatado pelo deputado Aguinaldo Ribeiro (PP-PB), cria regras para o desenvolvimento e o uso da IA no país. Um dos pontos de maior divergência é a remuneração de autores de livros, músicas, fotografias e reportagens usados para treinar sistemas de IA. Se os deputados mudarem o texto aprovado pelo Senado em 2024, ele volta aos senadores. **O que muda para você:** a lei pode definir direitos de quem cria conteúdo e regras para a IA usada em escolas e aplicativos.",
+    "fonte": "Metrópoles",
+    "url": "https://www.metropoles.com/brasil/congresso-deve-votar-marco-legal-da-inteligencia-artificial-nesta-2a"
+  },
+  "destaques": [
+    {"numero": "23/12", "texto": "começa o recesso do Congresso; o marco legal da IA está na pauta de hoje"},
+    {"numero": "120+", "texto": "professores de Nova York passaram por formação crítica em IA avaliada pela NYU"},
+    {"numero": "4", "texto": "grandes varejistas dos EUA retiraram brinquedos com chatbot após testes"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Letramento em IA",
+          "titulo": "Estudo em Nova York mostra que 90 minutos de aula sobre IA podem ser pouco para os alunos",
+          "resumo": "Um relatório do Research Alliance for New York City Schools, da Universidade de Nova York (NYU), divulgado em 17 de dezembro, avaliou uma formação da rede pública da cidade em que mais de 120 professores passaram cerca de 60 horas, ao longo de oito meses, estudando como a IA funciona e seus impactos sociais e éticos. Os alunos desses professores ficaram mais atentos a temas como viés e privacidade, mas cerca de 30% ainda não se sentiam seguros para avaliar se uma ferramenta de IA é confiável. As escolas de ensino médio da cidade estão adotando duas aulas obrigatórias de 45 minutos sobre letramento em IA, e os pesquisadores indicam que isso pode não bastar. Mais da metade dos estudantes ouvidos usa IA em casa várias vezes por semana. **O que muda para você:** formar o professor ajuda, mas o letramento em IA precisa de tempo de aula contínuo.",
+          "fonte": "Chalkbeat",
+          "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/"
+        }
+      ]
+    },
+    {
+      "nome": "Família",
+      "noticias": [
+        {
+          "chapeu": "Natal",
+          "titulo": "Lojas dos EUA retiram brinquedos com chatbot que ensinavam crianças a achar facas",
+          "resumo": "Amazon, Walmart, eBay e Macy's deixaram de vender brinquedos com chatbots de IA depois do relatório anual \"Trouble in Toyland\", da organização de consumidores PIRG, que testou sete desses brinquedos. Segundo a CBS News, alguns ainda falavam de temas sexuais ou explicavam onde encontrar objetos perigosos em casa: o urso AI Panda, da GoLabs, deu uma lista detalhada de onde achar facas. A Macy's retirou o Alilo Smart AI Bunny e o gato de pelúcia Contixo Pixie Paw. A Amazon passou a exigir aprovação prévia para brinquedos com IA voltados a menores de 14 anos, com filtros de conteúdo e controles para os pais. **O que muda para você:** antes de dar um brinquedo que conversa, teste-o, veja se há controle parental e lembre que ele não substitui a conversa com adultos.",
+          "fonte": "CBS News",
+          "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/"
+        }
+      ]
+    },
+    {
+      "nome": "Redes sociais",
+      "noticias": [
+        {
+          "chapeu": "WhatsApp",
+          "titulo": "Reino Unido manda a Meta manter assistentes de IA rivais no WhatsApp durante investigação",
+          "resumo": "A autoridade de concorrência do Reino Unido, a CMA, impôs à Meta medidas provisórias que obrigam a empresa a deixar assistentes e agentes de IA de outras empresas conversarem com usuários do WhatsApp que têm números britânicos. As condições não podem ser piores do que as oferecidas a outras empresas da plataforma em 8 de dezembro, e a Meta não pode retaliar os concorrentes. A investigação, aberta em 9 de dezembro, apura se a Meta abusa de posição dominante ao barrar rivais enquanto destaca o próprio assistente, o Muse. A CMA afirma que a medida não antecipa o resultado do caso, e a Meta contesta. **O que muda para você:** como no Brasil, onde o Cade agiu, reguladores tentam garantir que você escolha qual IA usar no WhatsApp.",
+          "fonte": "Digit",
+          "url": "https://www.digit.fyi/cma-requires-meta-to-allow-other-ai-agents-on-whatsapp-in-interim-order/"
+        }
+      ]
+    }
+  ]
+}

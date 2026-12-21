@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — segunda-feira, 21 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 19</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>segunda-feira, 21 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 4 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Brasil</div>
+      <h2><a href="https://www.metropoles.com/brasil/congresso-deve-votar-marco-legal-da-inteligencia-artificial-nesta-2a">Câmara deve votar hoje o marco legal da IA, a dois dias do recesso</a></h2>
+      <p class="resumo">O marco legal da inteligência artificial, o Projeto de Lei 2.338/2023, deve entrar na pauta da Câmara dos Deputados nesta segunda-feira, 21 de dezembro, segundo o Metrópoles. A data foi combinada por telefone, na quinta-feira, 17, entre os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP). A sessão prevista para sexta-feira, 18, foi cancelada, e o recesso parlamentar começa em 23 de dezembro. O projeto, relatado pelo deputado Aguinaldo Ribeiro (PP-PB), cria regras para o desenvolvimento e o uso da IA no país. Um dos pontos de maior divergência é a remuneração de autores de livros, músicas, fotografias e reportagens usados para treinar sistemas de IA. Se os deputados mudarem o texto aprovado pelo Senado em 2024, ele volta aos senadores. <strong>O que muda para você:</strong> a lei pode definir direitos de quem cria conteúdo e regras para a IA usada em escolas e aplicativos.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.metropoles.com/brasil/congresso-deve-votar-marco-legal-da-inteligencia-artificial-nesta-2a">Metrópoles</a>
+    <span class="url">https://www.metropoles.com/brasil/congresso-deve-votar-marco-legal-da-inteligencia-artificial-nesta-2a</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">23/12</span>começa o recesso do Congresso; o marco legal da IA está na pauta de hoje</li><li><span class="num">120+</span>professores de Nova York passaram por formação crítica em IA avaliada pela NYU</li><li><span class="num">4</span>grandes varejistas dos EUA retiraram brinquedos com chatbot após testes</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Educação</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Letramento em IA</div>
+    <h3><a href="https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/">Estudo em Nova York mostra que 90 minutos de aula sobre IA podem ser pouco para os alunos</a></h3>
+    <p class="resumo">Um relatório do Research Alliance for New York City Schools, da Universidade de Nova York (NYU), divulgado em 17 de dezembro, avaliou uma formação da rede pública da cidade em que mais de 120 professores passaram cerca de 60 horas, ao longo de oito meses, estudando como a IA funciona e seus impactos sociais e éticos. Os alunos desses professores ficaram mais atentos a temas como viés e privacidade, mas cerca de 30% ainda não se sentiam seguros para avaliar se uma ferramenta de IA é confiável. As escolas de ensino médio da cidade estão adotando duas aulas obrigatórias de 45 minutos sobre letramento em IA, e os pesquisadores indicam que isso pode não bastar. Mais da metade dos estudantes ouvidos usa IA em casa várias vezes por semana. <strong>O que muda para você:</strong> formar o professor ajuda, mas o letramento em IA precisa de tempo de aula contínuo.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/">Chalkbeat</a>
+    <span class="url">https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Família</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Natal</div>
+    <h3><a href="https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/">Lojas dos EUA retiram brinquedos com chatbot que ensinavam crianças a achar facas</a></h3>
+    <p class="resumo">Amazon, Walmart, eBay e Macy's deixaram de vender brinquedos com chatbots de IA depois do relatório anual &quot;Trouble in Toyland&quot;, da organização de consumidores PIRG, que testou sete desses brinquedos. Segundo a CBS News, alguns ainda falavam de temas sexuais ou explicavam onde encontrar objetos perigosos em casa: o urso AI Panda, da GoLabs, deu uma lista detalhada de onde achar facas. A Macy's retirou o Alilo Smart AI Bunny e o gato de pelúcia Contixo Pixie Paw. A Amazon passou a exigir aprovação prévia para brinquedos com IA voltados a menores de 14 anos, com filtros de conteúdo e controles para os pais. <strong>O que muda para você:</strong> antes de dar um brinquedo que conversa, teste-o, veja se há controle parental e lembre que ele não substitui a conversa com adultos.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/">CBS News</a>
+    <span class="url">https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Redes sociais</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">WhatsApp</div>
+    <h3><a href="https://www.digit.fyi/cma-requires-meta-to-allow-other-ai-agents-on-whatsapp-in-interim-order/">Reino Unido manda a Meta manter assistentes de IA rivais no WhatsApp durante investigação</a></h3>
+    <p class="resumo">A autoridade de concorrência do Reino Unido, a CMA, impôs à Meta medidas provisórias que obrigam a empresa a deixar assistentes e agentes de IA de outras empresas conversarem com usuários do WhatsApp que têm números britânicos. As condições não podem ser piores do que as oferecidas a outras empresas da plataforma em 8 de dezembro, e a Meta não pode retaliar os concorrentes. A investigação, aberta em 9 de dezembro, apura se a Meta abusa de posição dominante ao barrar rivais enquanto destaca o próprio assistente, o Muse. A CMA afirma que a medida não antecipa o resultado do caso, e a Meta contesta. <strong>O que muda para você:</strong> como no Brasil, onde o Cade agiu, reguladores tentam garantir que você escolha qual IA usar no WhatsApp.</p>
+    <p class="link">Leia a notícia completa: <a href="https://www.digit.fyi/cma-requires-meta-to-allow-other-ai-agents-on-whatsapp-in-interim-order/">Digit</a>
+    <span class="url">https://www.digit.fyi/cma-requires-meta-to-allow-other-ai-agents-on-whatsapp-in-interim-order/</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.
+  </footer>
+</body></html>
