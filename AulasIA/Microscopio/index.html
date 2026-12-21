@@ -104,6 +104,11 @@ section{flex:1;min-height:0;display:flex;flex-direction:column}
 </div>
 <div id="meas" style="margin-top:8px;font-weight:600">Sem medida</div>
 </div>
+<div class="card" id="dl" hidden>
+<h2>Baixar o microscópio</h2>
+<p style="margin:0 0 8px;color:var(--mute);font-size:14px">Salve esta página no celular ou no computador para usar e compartilhar.</p>
+<a href="index.html" download="microscopio-celular.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--acc);color:#1a1300;font-weight:600;text-decoration:none">Baixar página (.html)</a>
+</div>
 <div class="card">
 <h2>Capturas</h2>
 <p style="margin:0;color:var(--mute);font-size:14px">Toque e segure numa imagem para salvá-la no celular.</p>
@@ -215,6 +220,7 @@ st.onpointermove=e=>{if(!ptr.has(e.pointerId))return;const p=ptr.get(e.pointerId
 st.onpointerup=st.onpointercancel=e=>{ptr.delete(e.pointerId);if(ptr.size<2)last=null;
  if(measuring&&moved<8&&src&&e.type=='pointerup'){if(pts.length==2)pts=[];pts.push(toImg(e.clientX,e.clientY));updMeas();draw()}};
 st.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();s=Math.min(40,Math.max(1,s*(e.deltaY<0?1.1:.9)));$('mag').value=Math.min(12,s);draw()},{passive:false});
+if(self===top&&location.protocol.startsWith('http'))$('dl').hidden=false;
 $('bPanel').onclick=()=>$('panel').classList.add('open');$('bClose').onclick=()=>$('panel').classList.remove('open');
 size();
 if(navigator.mediaDevices?.getUserMedia&&window.isSecureContext&&self===top)start(null,true,true).then(()=>{if(video&&/tele/i.test(track?.label||''))msg('Câmera teleobjetiva ativada.')});
