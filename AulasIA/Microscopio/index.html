@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Microscópio de celular</title>
 <meta name="claude:search" content="Ferramenta de microscopia que usa a câmera do celular com uma lente acoplada: captura foto em resolução máxima, amplia com pinça, realça contraste e nitidez, e mede estruturas depois de calibrar com uma régua. Tela escura de laboratório com visor redondo e controles grandes. Também chamado de microscópio digital, lupa de celular ou smartphone microscope.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,7 +11,9 @@
 :root{color-scheme:light dark;--bg:light-dark(#eef3f2,#0b1517);--panel:light-dark(#ffffff,#13242a);--ink:light-dark(#0b1517,#eef6f5);--mute:light-dark(#4b5f63,#9db3b6);--acc:#ffc93c;--line:light-dark(#cbd8d8,#24404a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:hidden;width:100%;max-width:100vw}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;touch-action:none}
+body{display:flex;flex-direction:column;height:100dvh;position:fixed;inset:0}
 h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:0;font-weight:800}
 h2{font-size:22px;margin:0 0 10px}
 button,select,input{font:inherit;font-size:16px}
@@ -43,6 +45,18 @@ input[type=range]{width:100%;accent-color:var(--acc);height:32px}
 .row input{width:7em;min-height:44px;border-radius:10px;border:1px solid var(--line);padding:0 10px;background:var(--bg);color:var(--ink)}
 ol{padding-left:1.2em;margin:6px 0 0}li{margin:4px 0}
 #file{display:none}
+[hidden]{display:none!important}
+header{padding:10px 14px 2px;margin:0;max-width:none}header p{display:none}
+h1{font-size:clamp(20px,5vw,30px)}
+main{flex:1;min-height:0;display:flex;flex-direction:column;padding:4px 12px 10px;max-width:none;margin:0}
+section{flex:1;min-height:0;display:flex;flex-direction:column}
+.sw{flex:1;min-height:0;display:grid;place-items:center;container-type:size}
+#stage{width:min(100cqw,100cqh);height:auto;margin:0;touch-action:none}
+.bar{justify-content:center;gap:6px;margin-top:8px}.bar button{padding:0 12px}
+#msg{text-align:center;margin-top:4px;min-height:1.2em}
+#panel{position:fixed;left:0;right:0;bottom:0;max-height:78dvh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;background:var(--bg);border-top:2px solid var(--acc);border-radius:18px 18px 0 0;padding:12px 14px 20px;display:grid;gap:12px;align-content:start;transform:translateY(105%);transition:transform .25s;z-index:5}
+#panel.open{transform:none}
+@media(min-width:900px){#panel{left:auto;width:420px;top:0;max-height:none;border-radius:0;border-top:0;border-left:2px solid var(--acc)}}
 </style>
 <header>
 <h1>Microscópio de celular</h1>
@@ -50,20 +64,22 @@ ol{padding-left:1.2em;margin:6px 0 0}li{margin:4px 0}
 </header>
 <main>
 <section>
-<div id="stage"><canvas id="cv"></canvas><div id="hint">Toque em <b>&nbsp;Tirar foto&nbsp;</b> ou <b>&nbsp;Câmera ao vivo&nbsp;</b> para começar</div></div>
-<div class="zb"><button id="bMinus" aria-label="Diminuir ampliação">−</button><button id="bPlus" aria-label="Aumentar ampliação">+</button></div>
+<div class="sw"><div id="stage"><canvas id="cv"></canvas><div id="hint">Toque em <b>&nbsp;Tirar foto&nbsp;</b> ou <b>&nbsp;Câmera ao vivo&nbsp;</b> para começar</div></div></div>
 <div class="bar">
+<button id="bMinus" aria-label="Diminuir ampliação">−</button><button id="bPlus" aria-label="Aumentar ampliação">+</button>
 <button class="pri" id="bShot">Tirar foto</button>
 <button id="bLive">Câmera ao vivo</button>
 <button id="bCap" hidden>Capturar</button>
 <button id="bTorch" hidden>Lanterna</button>
 <button id="bMeasure">Medir</button>
 <button id="bReset">Centralizar</button>
+<button id="bPanel">Ajustes</button>
 </div>
 <div id="msg"></div>
 <input type="file" id="file" accept="image/*" capture="environment">
 </section>
-<aside style="display:grid;gap:16px;align-content:start">
+<aside id="panel">
+<button id="bClose" style="justify-self:end">Fechar ✕</button>
 <div class="card">
 <h2>Ajustes da imagem</h2>
 <label id="cWrap" hidden>Lente da câmera (troque para a teleobjetiva para ter zoom óptico) <select id="cam"></select></label>
@@ -119,7 +135,7 @@ function filt(){return `contrast(${$('con').value}%) brightness(${$('bri').value
 function toImg(x,y){const r=cv.getBoundingClientRect(),d=cv.width/r.width,k=base()*s,[w,h]=dims();return[((x-r.left)*d-cv.width/2-tx)/k+w/2,((y-r.top)*d-cv.height/2-ty)/k+h/2]}
 function fromImg(p){const k=base()*s,[w,h]=dims();return[(p[0]-w/2)*k+cv.width/2+tx,(p[1]-h/2)*k+cv.height/2+ty]}
 function draw(){
- st.style.touchAction=(s>1.01||measuring)?'none':'pan-x pan-y';
+ st.style.touchAction='none';
  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#000';ctx.fillRect(0,0,cv.width,cv.height);if(!src)return;
  const[w,h]=dims(),k=base()*s;ctx.filter=filt();ctx.imageSmoothingQuality='high';
  ctx.drawImage(src,cv.width/2+tx-w*k/2,cv.height/2+ty-h*k/2,w*k,h*k);ctx.filter='none';
@@ -140,25 +156,29 @@ $('bReset').onclick=()=>{s=1;tx=ty=0;$('mag').value=1;draw()};
 $('bShot').onclick=()=>$('file').click();
 $('file').onchange=e=>{const f=e.target.files[0];if(!f)return;stop();const im=new Image();im.onload=()=>{setSrc(im);addGal(im);msg(`Foto carregada: ${im.naturalWidth} × ${im.naturalHeight} px`)};im.src=URL.createObjectURL(f);e.target.value=''};
 function stop(){if(track){track.stop();track=null}video=null;$('bCap').hidden=$('bTorch').hidden=$('zWrap').hidden=true;$('bLive').classList.remove('on')}
-$('bLive').onclick=()=>{if(video){stop();src=null;$('hint').hidden=false;draw();return}start()};
+$('bLive').onclick=()=>{if(video){stop();src=null;$('hint').hidden=false;draw();return}start(null,true)};
+async function findTele(){try{const ds=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind=='videoinput'&&/tele/i.test(d.label)&&!/front|frontal|frente|user/i.test(d.label));return ds[0]?.deviceId||null}catch(e){return null}}
 $('cam').onchange=e=>{stop();start(e.target.value)};
 async function listCams(cur){
  try{const ds=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind=='videoinput');if(ds.length<2)return;
   $('cam').innerHTML='';ds.forEach((d,i)=>{const o=document.createElement('option');o.value=d.deviceId;o.textContent=d.label||'Câmera '+(i+1);o.selected=d.deviceId==cur;$('cam').append(o)});$('cWrap').hidden=false}catch(e){}
 }
-async function start(id){
+async function start(id,tele,quiet){
  try{
   const v={width:{ideal:3840},height:{ideal:2160},zoom:true};if(id)v.deviceId={exact:id};else v.facingMode={ideal:'environment'};
   let ms;try{ms=await navigator.mediaDevices.getUserMedia({video:v,audio:false})}catch(e){delete v.zoom;ms=await navigator.mediaDevices.getUserMedia({video:v,audio:false})}
   video=document.createElement('video');video.playsInline=true;video.muted=true;video.srcObject=ms;await video.play();
-  track=ms.getVideoTracks()[0];const c=track.getCapabilities?.()||{};listCams(track.getSettings().deviceId);
+  track=ms.getVideoTracks()[0];const c=track.getCapabilities?.()||{};const cur=track.getSettings().deviceId;
+  if(tele){const t=await findTele();if(t&&t!=cur){ms.getTracks().forEach(x=>x.stop());video=track=null;return start(t,false)}}
+  listCams(cur);const isTele=/tele/i.test(track.label);
   if(c.zoom&&c.zoom.max>c.zoom.min){const z=$('zoom');z.min=c.zoom.min;z.max=c.zoom.max;z.step=c.zoom.step||.1;z.value=track.getSettings().zoom||c.zoom.min;$('zWrap').hidden=false}
-  else msg('Este navegador não controla o zoom da câmera. Troque a lente na lista “Lente da câmera” ou use “Tirar foto” com o 2×/3× do app de câmera.')
+  if(c.zoom&&c.zoom.max>c.zoom.min&&tele&&!isTele){const zv=Math.min(c.zoom.max,3);track.applyConstraints({advanced:[{zoom:zv}]}).catch(()=>{});$('zoom').value=zv}
+  if(!(c.zoom&&c.zoom.max>c.zoom.min)&&!isTele)msg('Este navegador não controla o zoom da câmera. Troque a lente na lista “Lente da câmera” ou use “Tirar foto” com o 2×/3× do app de câmera.')
   if(c.torch)$('bTorch').hidden=false;
   if(c.focusMode?.includes('continuous'))track.applyConstraints({advanced:[{focusMode:'continuous'}]}).catch(()=>{});
   $('bCap').hidden=false;$('bLive').classList.add('on');setSrc(video);loop();
   if(!$('zWrap').hidden)msg(`Câmera ao vivo: ${video.videoWidth} × ${video.videoHeight} px. Para resolução máxima, use “Capturar”.`);
- }catch(e){msg('A câmera ao vivo não está liberada nesta página. Use “Tirar foto” — ela abre a câmera do celular na resolução máxima.')}
+ }catch(e){if(!quiet)msg('A câmera ao vivo não está liberada nesta página. Use “Tirar foto” — ela abre a câmera do celular na resolução máxima.')}
 }
 function zoomBy(f){s=Math.min(40,Math.max(1,s*f));if(s==1)tx=ty=0;$('mag').value=Math.min(12,s);draw()}
 $('bPlus').onclick=()=>zoomBy(1.5);$('bMinus').onclick=()=>zoomBy(1/1.5);
@@ -186,14 +206,16 @@ $('bCal').onclick=()=>{const d=dist(),r=+$('real').value;if(!d||!r)return msg('M
 const ptr=new Map();let last=null,moved=0;
 st.onpointerdown=e=>{st.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);moved=0;last=null};
 st.onpointermove=e=>{if(!ptr.has(e.pointerId))return;const p=ptr.get(e.pointerId),d=devicePixelRatio*cv.width/cv.getBoundingClientRect().width/devicePixelRatio;
- if(ptr.size==1&&s>1.01){tx+=(e.clientX-p[0])*d;ty+=(e.clientY-p[1])*d;moved+=Math.abs(e.clientX-p[0])+Math.abs(e.clientY-p[1])}
+ if(ptr.size==1){tx+=(e.clientX-p[0])*d;ty+=(e.clientY-p[1])*d;moved+=Math.abs(e.clientX-p[0])+Math.abs(e.clientY-p[1])}
  ptr.set(e.pointerId,[e.clientX,e.clientY]);
  if(ptr.size==2){const[a,b]=[...ptr.values()],L=Math.hypot(a[0]-b[0],a[1]-b[1]);if(last){const f=L/last;s=Math.min(40,Math.max(1,s*f));tx*=f;ty*=f;$('mag').value=Math.min(12,s)}last=L;moved=99}
  if(src!==video)draw()};
 st.onpointerup=st.onpointercancel=e=>{ptr.delete(e.pointerId);if(ptr.size<2)last=null;
  if(measuring&&moved<8&&src&&e.type=='pointerup'){if(pts.length==2)pts=[];pts.push(toImg(e.clientX,e.clientY));updMeas();draw()}};
 st.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();s=Math.min(40,Math.max(1,s*(e.deltaY<0?1.1:.9)));$('mag').value=Math.min(12,s);draw()},{passive:false});
+$('bPanel').onclick=()=>$('panel').classList.add('open');$('bClose').onclick=()=>$('panel').classList.remove('open');
 size();
+if(navigator.mediaDevices?.getUserMedia&&window.isSecureContext&&self===top)start(null,true,true).then(()=>{if(video&&/tele/i.test(track?.label||''))msg('Câmera teleobjetiva ativada.')});
 }
 </script>
 </body>
