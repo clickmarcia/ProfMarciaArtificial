@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-23",
+  "edicao": 21,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Redes sociais e deepfakes",
+    "titulo": "Nova York cria leis para marcar conteúdo feito por IA e revelar como as IAs são treinadas",
+    "resumo": "A governadora de Nova York, Kathy Hochul, sancionou duas leis sobre inteligência artificial, anunciadas no domingo, 20 de dezembro. A primeira, a Lei de Procedência de Conteúdo Digital, conhecida como Stop Deepfakes Act, obriga as empresas de IA a incluir informações de identificação nos metadados das imagens, vídeos e áudios que suas ferramentas geram, uma espécie de etiqueta embutida no arquivo. A segunda exige que os desenvolvedores de modelos de IA generativa oferecidos aos nova-iorquinos publiquem resumos dos dados usados no treinamento. Segundo a imprensa local, essas etiquetas ficam dentro do arquivo e podem ser menos visíveis do que um aviso escrito sobre a imagem. **O que muda para você:** etiquetas desse tipo podem ajudar plataformas e ferramentas de checagem a identificar deepfakes que circulam nas redes; enquanto isso, desconfie de vídeos chocantes e confira a fonte.",
+    "fonte": "Finger Lakes 1",
+    "url": "https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/"
+  },
+  "destaques": [
+    {"numero": "2", "texto": "leis de IA sancionadas em Nova York: etiquetas em deepfakes e transparência no treino"},
+    {"numero": "30+", "texto": "escolas de Shenzhen, na China, já têm salas de estudo com IA para depois da aula"},
+    {"numero": "3/1", "texto": "é a data até quando assinantes pagos do Claude têm uso em dobro"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "China",
+          "titulo": "Escolas de Shenzhen criam salas de estudo com IA para tirar dúvidas depois da aula",
+          "resumo": "Mais de 30 escolas de Shenzhen, na China, montaram salas de estudo com inteligência artificial onde os alunos fazem perguntas, revisam erros e treinam as matérias em que têm mais dificuldade depois das aulas, segundo reportagem do jornal Shenzhen Special Zone Daily publicada em 17 de dezembro no site da prefeitura. Algumas salas são usadas para estudo independente, e outras, junto com as aulas. Na Escola Wenli de Longgang, os estudantes interagem com a IA por voz, texto e imagem. Um aluno contou que antes deixava a dúvida para o dia seguinte e agora pergunta na hora, e que a IA também quer saber como ele pensou. Especialistas ouvidos pelo jornal alertam que as escolas não devem deixar os alunos dependerem da ferramenta. **O que muda para você:** a IA pode virar uma monitora de plantão, mas o professor segue essencial para orientar e evitar dependência.",
+          "fonte": "ScooNews",
+          "url": "https://scoonews.com/news/shenzhen-secondary-schools-ai-study-rooms-after-class-learning/"
+        }
+      ]
+    },
+    {
+      "nome": "Ferramentas",
+      "noticias": [
+        {
+          "chapeu": "Assistentes",
+          "titulo": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6; plano gratuito passa a usar o Sonnet",
+          "resumo": "A Anthropic lançou em 21 de dezembro duas novas versões do seu assistente Claude: o Opus 5.6, o modelo mais avançado, e o Sonnet 5.6. O Sonnet 5.6 passou a ser o modelo padrão do plano gratuito, enquanto o Opus 5.6 fica disponível só para assinantes. Os preços para desenvolvedores não mudaram, e a empresa anunciou uso em dobro para os planos pagos até 3 de janeiro de 2027. Entre as novidades estão melhorias no uso do computador pela IA e no raciocínio espacial. A Anthropic afirmou que segurou o lançamento geral do Opus 5.6 para reforçar proteções contra uso indevido. **O que muda para você:** quem usa o Claude de graça, inclusive estudantes e professores, ganha automaticamente um modelo mais novo, sem pagar nada a mais.",
+          "fonte": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/"
+        }
+      ]
+    }
+  ]
+}

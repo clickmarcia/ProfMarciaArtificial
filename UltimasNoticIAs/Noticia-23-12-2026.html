@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — quarta-feira, 23 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 21</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>quarta-feira, 23 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 3 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Redes sociais e deepfakes</div>
+      <h2><a href="https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/">Nova York cria leis para marcar conteúdo feito por IA e revelar como as IAs são treinadas</a></h2>
+      <p class="resumo">A governadora de Nova York, Kathy Hochul, sancionou duas leis sobre inteligência artificial, anunciadas no domingo, 20 de dezembro. A primeira, a Lei de Procedência de Conteúdo Digital, conhecida como Stop Deepfakes Act, obriga as empresas de IA a incluir informações de identificação nos metadados das imagens, vídeos e áudios que suas ferramentas geram, uma espécie de etiqueta embutida no arquivo. A segunda exige que os desenvolvedores de modelos de IA generativa oferecidos aos nova-iorquinos publiquem resumos dos dados usados no treinamento. Segundo a imprensa local, essas etiquetas ficam dentro do arquivo e podem ser menos visíveis do que um aviso escrito sobre a imagem. <strong>O que muda para você:</strong> etiquetas desse tipo podem ajudar plataformas e ferramentas de checagem a identificar deepfakes que circulam nas redes; enquanto isso, desconfie de vídeos chocantes e confira a fonte.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/">Finger Lakes 1</a>
+    <span class="url">https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">2</span>leis de IA sancionadas em Nova York: etiquetas em deepfakes e transparência no treino</li><li><span class="num">30+</span>escolas de Shenzhen, na China, já têm salas de estudo com IA para depois da aula</li><li><span class="num">3/1</span>é a data até quando assinantes pagos do Claude têm uso em dobro</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Educação</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">China</div>
+    <h3><a href="https://scoonews.com/news/shenzhen-secondary-schools-ai-study-rooms-after-class-learning/">Escolas de Shenzhen criam salas de estudo com IA para tirar dúvidas depois da aula</a></h3>
+    <p class="resumo">Mais de 30 escolas de Shenzhen, na China, montaram salas de estudo com inteligência artificial onde os alunos fazem perguntas, revisam erros e treinam as matérias em que têm mais dificuldade depois das aulas, segundo reportagem do jornal Shenzhen Special Zone Daily publicada em 17 de dezembro no site da prefeitura. Algumas salas são usadas para estudo independente, e outras, junto com as aulas. Na Escola Wenli de Longgang, os estudantes interagem com a IA por voz, texto e imagem. Um aluno contou que antes deixava a dúvida para o dia seguinte e agora pergunta na hora, e que a IA também quer saber como ele pensou. Especialistas ouvidos pelo jornal alertam que as escolas não devem deixar os alunos dependerem da ferramenta. <strong>O que muda para você:</strong> a IA pode virar uma monitora de plantão, mas o professor segue essencial para orientar e evitar dependência.</p>
+    <p class="link">Leia a notícia completa: <a href="https://scoonews.com/news/shenzhen-secondary-schools-ai-study-rooms-after-class-learning/">ScooNews</a>
+    <span class="url">https://scoonews.com/news/shenzhen-secondary-schools-ai-study-rooms-after-class-learning/</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Ferramentas</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Assistentes</div>
+    <h3><a href="https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/">Anthropic lança Claude Opus 5.6 e Sonnet 5.6; plano gratuito passa a usar o Sonnet</a></h3>
+    <p class="resumo">A Anthropic lançou em 21 de dezembro duas novas versões do seu assistente Claude: o Opus 5.6, o modelo mais avançado, e o Sonnet 5.6. O Sonnet 5.6 passou a ser o modelo padrão do plano gratuito, enquanto o Opus 5.6 fica disponível só para assinantes. Os preços para desenvolvedores não mudaram, e a empresa anunciou uso em dobro para os planos pagos até 3 de janeiro de 2027. Entre as novidades estão melhorias no uso do computador pela IA e no raciocínio espacial. A Anthropic afirmou que segurou o lançamento geral do Opus 5.6 para reforçar proteções contra uso indevido. <strong>O que muda para você:</strong> quem usa o Claude de graça, inclusive estudantes e professores, ganha automaticamente um modelo mais novo, sem pagar nada a mais.</p>
+    <p class="link">Leia a notícia completa: <a href="https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/">9to5Mac</a>
+    <span class="url">https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar.
+  </footer>
+</body></html>
