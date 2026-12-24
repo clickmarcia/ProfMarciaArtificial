@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-24",
+  "edicao": 22,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Educação e escrita",
+    "titulo": "Grammarly fecha acordo de até US$ 3,5 milhões por usar nomes de escritores e acadêmicos em ferramenta de IA",
+    "resumo": "A Superhuman, dona do Grammarly, aceitou pagar entre US$ 3 milhões e US$ 3,5 milhões para encerrar uma ação coletiva sobre o recurso Expert Review, anunciaram os advogados dos autores em 22 de dezembro. Segundo o processo, a ferramenta exibia comentários gerados por IA sobre os textos dos usuários atribuídos a especialistas reais, como escritores, jornalistas e acadêmicos, sem o consentimento deles e sem pagamento. A ação foi aberta em março de 2026 pela jornalista Julia Angwin; depois, o astrofísico Neil deGrasse Tyson e o editor Benjamin Dreyer entraram como representantes. O recurso, lançado em agosto de 2025, foi desligado em março. O acordo ainda depende de aprovação da Justiça federal em Manhattan; a empresa já havia dito que o processo não tinha mérito. **O que muda para você:** ao usar corretores com IA em trabalhos escolares, lembre que a opinião é da máquina, não de um especialista de verdade.",
+    "fonte": "Unite.AI",
+    "url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/"
+  },
+  "destaques": [
+    {"numero": "1º", "texto": "lugar do ChatGPT entre os apps gratuitos mais baixados no iPhone no Brasil em 2026"},
+    {"numero": "6º", "texto": "lugar do Gemini, do Google, no mesmo ranking da App Store"},
+    {"numero": "US$ 3,5 mi", "texto": "é o valor máximo do acordo do Grammarly com os autores"}
+  ],
+  "secoes": [
+    {
+      "nome": "Redes sociais",
+      "noticias": [
+        {
+          "chapeu": "Aplicativos",
+          "titulo": "ChatGPT supera WhatsApp, TikTok e Instagram e é o app gratuito mais baixado do iPhone no Brasil em 2026",
+          "resumo": "O ChatGPT foi o aplicativo gratuito mais baixado no iPhone no Brasil em 2026, segundo a lista anual divulgada pela Apple e noticiada pelo MacMagazine. Em seguida vieram o WhatsApp, o TikTok, o Instagram e o aplicativo gov.br; o Gemini, assistente do Google, ficou em sexto lugar. O ranking vale só para downloads feitos na App Store brasileira, em iPhones e iPads, e não inclui o Android. Ele também mede apenas downloads, e não quanto tempo as pessoas passam usando cada aplicativo. **O que muda para você:** os assistentes de IA já disputam espaço com as redes sociais no celular; vale conversar com alunos e filhos sobre como e para que cada um usa essas ferramentas.",
+          "fonte": "MacMagazine",
+          "url": "https://macmagazine.com.br/post/2026/12/09/apple-revela-os-aplicativos-e-jogos-mais-baixados-na-app-store-em-2026/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de véspera de Natal, mais curta. Feliz Natal a todos os leitores!"
+}
