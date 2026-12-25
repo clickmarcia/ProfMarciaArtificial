@@ -1,0 +1,47 @@
+{
+  "data": "2026-12-25",
+  "edicao": 23,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "Índia propõe desligar chatbots de IA para adolescentes de 13 a 15 anos e limitar redes sociais",
+    "resumo": "A Comissão Nacional de Proteção dos Direitos da Criança da Índia (NCPCR) divulgou em 18 de dezembro um rascunho de regras para proteger menores de 18 anos em redes sociais, jogos, aplicativos de mensagens, vídeos, IA e serviços educacionais, inclusive de empresas estrangeiras. O texto divide os usuários em três faixas: menores de 13, de 13 a 15 e de 16 a 17 anos. Chatbots de IA ficariam indisponíveis para quem tem de 13 a 15 anos e, para os de 16 e 17, só com proteções extras. As plataformas teriam de desligar a rolagem infinita e a reprodução automática por padrão, manter contas de menores privadas e silenciar notificações à noite. A comissão descartou proibir redes sociais para crianças. A consulta pública vai até 20 de janeiro. **O que muda para você:** a proposta mostra recursos que pais e escolas já podem configurar hoje.",
+    "fonte": "ANI",
+    "url": "https://www.aninews.in/news/national/general-news/ncpcr-invites-public-suggestions-on-draft-child-safety-guidelines-for-social-media-gaming-platforms20261220075227/"
+  },
+  "destaques": [
+    {"numero": "13–15", "texto": "anos é a faixa em que a Índia quer bloquear chatbots de IA"},
+    {"numero": "20/1", "texto": "é o prazo da consulta pública sobre as regras indianas"},
+    {"numero": "3", "texto": "faixas etárias na proposta indiana: menores de 13, de 13 a 15 e de 16 a 17 anos"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Regras",
+          "titulo": "Cada escola, uma regra: alunos dos EUA não sabem o que podem fazer com IA",
+          "resumo": "Sem diretrizes federais, as escolas de ensino básico dos Estados Unidos estão criando regras muito diferentes para a inteligência artificial, que vão da proibição à liberdade total, e os alunos ficam sem saber o que é permitido, mostra reportagem do Hechinger Report publicada em 21 de dezembro. Em Clover, na Carolina do Sul, a rede suspendeu o acesso dos estudantes aos chatbots e liberou uma única plataforma aprovada enquanto escreve sua política. Em Elma, no estado de Washington, não há restrições formais. Em Decatur, na Geórgia, a IA é bloqueada nos aparelhos da escola, mas cada professor define regras por atividade. Uma liderança da rede de Clover resume: proibir não resolve, e fingir que alunos e professores não usam IA também não. **O que muda para você:** no Brasil, as diretrizes do MEC dão às escolas 12 meses para criar sua política; combinar regras claras com a turma evita confusão.",
+          "fonte": "The Hechinger Report",
+          "url": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Regulação",
+          "titulo": "Sam Altman, da OpenAI, defende agência federal nos EUA para fiscalizar as IAs mais poderosas",
+          "resumo": "O presidente-executivo da OpenAI, Sam Altman, defendeu em publicação no X, em 23 de dezembro, a criação de uma agência federal nos Estados Unidos dedicada exclusivamente às poucas empresas que desenvolvem os sistemas de IA mais avançados, capazes de causar danos catastróficos. Segundo o SiliconANGLE, a agência definiria requisitos de segurança que os modelos teriam de cumprir antes de ganhar novas capacidades e poderia fazer inspeções ou encomendar avaliações independentes. Altman disse estar conversando com deputados e senadores sobre a ideia, que é só uma proposta. A posição contrasta com o modelo voluntário adotado pelo governo Trump. **O que muda para você:** o debate sobre quem fiscaliza a IA também está em curso no Brasil, onde o marco legal ficou para 2027.",
+          "fonte": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de Natal. Feliz Natal a todos os leitores!"
+}

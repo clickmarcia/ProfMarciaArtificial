@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Últimas NotícIAs — sexta-feira, 25 de dezembro de 2026</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+  :root { --tinta: #16181d; --cinza: #5b616e; --fio: #c9ccd3;
+          --destaque: #b3261e; --tom: #f4f1ea; --corpo: 9.60pt; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--tinta); }
+  body { font-family: 'Caladea', 'Liberation Serif', Georgia, serif; font-size: var(--corpo);
+         line-height: 1.36; hyphens: auto; -webkit-hyphens: auto; }
+  a { color: inherit; text-decoration: none; }
+
+  .topo { display: flex; justify-content: space-between;
+          font: 600 7.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+          color: var(--cinza); border-bottom: .6pt solid var(--tinta); padding-bottom: 1.6mm; }
+  .masthead { text-align: center; padding: 2.5mm 0 1.5mm; }
+  .masthead h1 { margin: 0; font: 700 48pt/1 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 letter-spacing: -.01em; }
+  .masthead h1 .ia { color: var(--destaque); }
+  .masthead .lema { margin-top: 1.2mm; font: italic 9.5pt 'Caladea', serif; color: var(--cinza); }
+  .faixa { display: flex; justify-content: space-between;
+           border-top: 2.2pt solid var(--tinta); border-bottom: .6pt solid var(--tinta);
+           padding: 1.3mm 0; margin: 1mm 0 4mm;
+           font: 600 7.8pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+
+  .manchete { display: grid; grid-template-columns: 1fr 50mm; gap: 6mm;
+              border-bottom: .6pt solid var(--tinta); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .manchete h2 { font: 700 23pt/1.07 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                 margin: 1mm 0 2.5mm; letter-spacing: -.01em; }
+  .manchete .resumo { font-size: calc(var(--corpo) * 1.12); }
+  .destaques { background: var(--tom); padding: 3mm 3.5mm; align-self: start;
+               border-top: 2.2pt solid var(--destaque); }
+  .destaques h4 { margin: 0 0 1.5mm; font: 700 7.6pt 'Inter', system-ui, Arial, sans-serif;
+                  letter-spacing: .08em; text-transform: uppercase; }
+  .destaques ul { list-style: none; margin: 0; padding: 0; }
+  .destaques li { padding: 1.6mm 0; border-top: .4pt solid var(--fio);
+                  font: 400 7.6pt/1.3 'Inter', system-ui, Arial, sans-serif; }
+  .destaques .num { display: block; font: 700 13.5pt/1.05 'Bitstream Charter', serif;
+                    color: var(--destaque); }
+
+  .chapeu { font: 700 7pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--destaque); }
+  .secao { margin-bottom: 2mm; }
+  .secao-titulo { margin: 0 0 3mm; border-top: 2.2pt solid var(--tinta);
+                  border-bottom: .6pt solid var(--tinta); padding: 1.1mm 0;
+                  font: 800 9.5pt 'Inter', system-ui, Arial, sans-serif; letter-spacing: .14em;
+                  text-transform: uppercase; break-after: avoid; }
+  .secao-titulo span::before { content: '■ '; color: var(--destaque); }
+  .colunas { column-count: 2; column-gap: 6mm; column-rule: .4pt solid var(--fio); }
+  .colunas:has(> .noticia:only-child) { column-count: 1; }
+  .noticia { break-inside: avoid; margin-bottom: 3.5mm; padding-bottom: 3mm;
+             border-bottom: .4pt solid var(--fio); }
+  .noticia h3 { font: 700 12.5pt/1.13 'Bitstream Charter', 'Liberation Serif', Georgia, serif;
+                margin: .7mm 0 1.4mm; }
+  p { margin: 0 0 1.4mm; text-align: justify; }
+  .link { font: 400 6.9pt/1.35 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: left; margin: 0; }
+  .link a { color: var(--destaque); font-weight: 600; }
+  .link .url { display: block; word-break: break-all; opacity: .85; }
+
+  /* Na tela: folha de jornal centralizada; no celular, uma coluna. */
+  @media screen {
+    html { background: #e7e3da; }
+    body { max-width: 210mm; margin: 6mm auto; padding: 10mm 13mm 8mm;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); font-size: calc(var(--corpo) * 1.12); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 720px) {
+    body { margin: 0; padding: 5mm 4.5mm; box-shadow: none; font-size: 11.5pt; }
+    .topo, .faixa { flex-wrap: wrap; gap: 1mm 4mm; justify-content: center; }
+    .masthead h1 { font-size: 32pt; }
+    .manchete { grid-template-columns: 1fr; }
+    .manchete h2 { font-size: 19pt; }
+    .colunas { column-count: 1; }
+    p { text-align: left; }
+  }
+
+  .expediente { margin-top: 3mm; border-top: .6pt solid var(--tinta); padding-top: 1.8mm;
+                font: 400 6.6pt/1.4 'Inter', system-ui, Arial, sans-serif; color: var(--cinza); text-align: center; }
+</style></head>
+<body>
+  <header>
+    <div class="topo">
+      <span>Brasil</span>
+      <span>Inteligência artificial no Brasil e no mundo</span>
+      <span>Edição nº 23</span>
+    </div>
+    <div class="masthead">
+      <h1>Últimas Notíc<span class="ia">IA</span>s</h1>
+      <div class="lema">O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado</div>
+    </div>
+    <div class="faixa">
+      <span>sexta-feira, 25 de dezembro de 2026</span>
+      <span>Edição da Profa. Márcia</span>
+      <span>Leitura: 3 min</span>
+    </div>
+  </header>
+
+  <section class="manchete">
+    <div>
+      <div class="chapeu">Redes sociais</div>
+      <h2><a href="https://www.aninews.in/news/national/general-news/ncpcr-invites-public-suggestions-on-draft-child-safety-guidelines-for-social-media-gaming-platforms20261220075227/">Índia propõe desligar chatbots de IA para adolescentes de 13 a 15 anos e limitar redes sociais</a></h2>
+      <p class="resumo">A Comissão Nacional de Proteção dos Direitos da Criança da Índia (NCPCR) divulgou em 18 de dezembro um rascunho de regras para proteger menores de 18 anos em redes sociais, jogos, aplicativos de mensagens, vídeos, IA e serviços educacionais, inclusive de empresas estrangeiras. O texto divide os usuários em três faixas: menores de 13, de 13 a 15 e de 16 a 17 anos. Chatbots de IA ficariam indisponíveis para quem tem de 13 a 15 anos e, para os de 16 e 17, só com proteções extras. As plataformas teriam de desligar a rolagem infinita e a reprodução automática por padrão, manter contas de menores privadas e silenciar notificações à noite. A comissão descartou proibir redes sociais para crianças. A consulta pública vai até 20 de janeiro. <strong>O que muda para você:</strong> a proposta mostra recursos que pais e escolas já podem configurar hoje.</p>
+      <p class="link">Leia a notícia completa: <a href="https://www.aninews.in/news/national/general-news/ncpcr-invites-public-suggestions-on-draft-child-safety-guidelines-for-social-media-gaming-platforms20261220075227/">ANI</a>
+    <span class="url">https://www.aninews.in/news/national/general-news/ncpcr-invites-public-suggestions-on-draft-child-safety-guidelines-for-social-media-gaming-platforms20261220075227/</span></p>
+    </div>
+    <aside class="destaques"><h4>O dia em números</h4><ul><li><span class="num">13–15</span>anos é a faixa em que a Índia quer bloquear chatbots de IA</li><li><span class="num">20/1</span>é o prazo da consulta pública sobre as regras indianas</li><li><span class="num">3</span>faixas etárias na proposta indiana: menores de 13, de 13 a 15 e de 16 a 17 anos</li></ul></aside>
+  </section>
+
+  
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Educação</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Regras</div>
+    <h3><a href="https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/">Cada escola, uma regra: alunos dos EUA não sabem o que podem fazer com IA</a></h3>
+    <p class="resumo">Sem diretrizes federais, as escolas de ensino básico dos Estados Unidos estão criando regras muito diferentes para a inteligência artificial, que vão da proibição à liberdade total, e os alunos ficam sem saber o que é permitido, mostra reportagem do Hechinger Report publicada em 21 de dezembro. Em Clover, na Carolina do Sul, a rede suspendeu o acesso dos estudantes aos chatbots e liberou uma única plataforma aprovada enquanto escreve sua política. Em Elma, no estado de Washington, não há restrições formais. Em Decatur, na Geórgia, a IA é bloqueada nos aparelhos da escola, mas cada professor define regras por atividade. Uma liderança da rede de Clover resume: proibir não resolve, e fingir que alunos e professores não usam IA também não. <strong>O que muda para você:</strong> no Brasil, as diretrizes do MEC dão às escolas 12 meses para criar sua política; combinar regras claras com a turma evita confusão.</p>
+    <p class="link">Leia a notícia completa: <a href="https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/">The Hechinger Report</a>
+    <span class="url">https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/</span></p>
+  </article></div>
+    </section>
+    <section class="secao">
+      <h2 class="secao-titulo"><span>Mundo</span></h2>
+      <div class="colunas">
+  <article class="noticia">
+    <div class="chapeu">Regulação</div>
+    <h3><a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/">Sam Altman, da OpenAI, defende agência federal nos EUA para fiscalizar as IAs mais poderosas</a></h3>
+    <p class="resumo">O presidente-executivo da OpenAI, Sam Altman, defendeu em publicação no X, em 23 de dezembro, a criação de uma agência federal nos Estados Unidos dedicada exclusivamente às poucas empresas que desenvolvem os sistemas de IA mais avançados, capazes de causar danos catastróficos. Segundo o SiliconANGLE, a agência definiria requisitos de segurança que os modelos teriam de cumprir antes de ganhar novas capacidades e poderia fazer inspeções ou encomendar avaliações independentes. Altman disse estar conversando com deputados e senadores sobre a ideia, que é só uma proposta. A posição contrasta com o modelo voluntário adotado pelo governo Trump. <strong>O que muda para você:</strong> o debate sobre quem fiscaliza a IA também está em curso no Brasil, onde o marco legal ficou para 2027.</p>
+    <p class="link">Leia a notícia completa: <a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/">SiliconANGLE</a>
+    <span class="url">https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/</span></p>
+  </article></div>
+    </section>
+
+  <footer class="expediente">
+    <strong>Últimas NotícIAs</strong> · Resumos produzidos por agente de IA a partir de fontes públicas.
+    Leia a notícia original antes de citar. · Edição de Natal. Feliz Natal a todos os leitores!
+  </footer>
+</body></html>
