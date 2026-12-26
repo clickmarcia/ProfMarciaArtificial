@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-26",
+  "edicao": 24,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Privacidade",
+    "titulo": "Justiça da Holanda manda a Meta parar de vender óculos inteligentes com câmera",
+    "resumo": "Um tribunal de Amsterdã ordenou, em decisão provisória de 24 de dezembro, que a Meta pare de vender na Holanda seus óculos inteligentes com câmera, por risco de filmagens escondidas. A decisão também proíbe a empresa de usar gravações de pessoas no país para treinar modelos de inteligência artificial. Segundo o tribunal, os óculos parecem comuns e a luz que indica gravação não avisa de forma confiável quando a câmera está ligada; os juízes rejeitaram o argumento de que só quem usa o aparelho responde pelo mau uso. A ação foi movida pela associação de consumidores Consumentenbond e por grupos de direitos digitais. A Meta discorda e vai recorrer. **O que muda para você:** filmar ou fotografar alguém sem que a pessoa perceba levanta questões de privacidade; em sala de aula, combine regras claras sobre câmeras e gravações.",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+  },
+  "destaques": [
+    {"numero": "64%", "texto": "dos americanos acham que a IA está avançando rápido demais, diz pesquisa AP-NORC"},
+    {"numero": "8", "texto": "estados dos EUA têm pais processando o Google para tirar o Gemini dos produtos escolares"},
+    {"numero": "24/12", "texto": "foi a data da decisão holandesa contra os óculos com câmera da Meta"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação e redes sociais",
+      "noticias": [
+        {
+          "chapeu": "Retrospectiva",
+          "titulo": "2026 foi o ano em que pais, escolas e usuários reagiram às big techs e à IA, aponta AP",
+          "resumo": "Uma retrospectiva da agência Associated Press, publicada em 18 de dezembro, aponta 2026 como o ano em que mais pessoas resistiram às grandes empresas de tecnologia e à expansão da inteligência artificial. Entre os exemplos estão vereditos de júris contra empresas de redes sociais, escolas proibindo celulares e o uso de IA pelos alunos, e um processo aberto por pais de oito estados americanos, em um tribunal federal do Texas, que não pede indenização, mas quer que o Google tire o Gemini de seus produtos educacionais. Uma pesquisa AP-NORC citada no texto mostra que 64% dos americanos acham que a IA está se desenvolvendo rápido demais. Segundo a reportagem, a disputa deve continuar no próximo ano. **O que muda para você:** famílias e professores têm ganhado voz nas decisões sobre tecnologia; vale participar dos debates da sua escola sobre celulares e IA.",
+          "fonte": "ABC News / AP",
+          "url": "https://abcnews.com/Technology/wireStory/2026-year-people-stood-big-tech-pushed-back-139028946"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição do fim de semana de Natal, mais curta. Boas festas!"
+}
