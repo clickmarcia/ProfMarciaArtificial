@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-27",
+  "edicao": 25,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Redes sociais e golpes",
+    "titulo": "Mulher é presa em Goiás suspeita de usar fotos de bebês criadas por IA em golpe amoroso de R$ 213 mil",
+    "resumo": "A Polícia Civil de Goiás prendeu em Catalão, em 18 de dezembro, uma mulher de 44 anos suspeita de aplicar um golpe amoroso em um homem de 52. Segundo a polícia, durante cerca de oito meses ela se apresentou como mãe de dois filhos e enviou fotos de bebês geradas por inteligência artificial para sustentar a história, inventando emergências familiares para pedir dinheiro. Os dois nunca se encontraram pessoalmente. O prejuízo passa de R$ 213 mil; só em transferências por Pix foram 206 envios, que somam cerca de R$ 191 mil. Ela foi presa preventivamente e responde por estelionato. A Polícia Civil alerta que golpes desse tipo costumam começar em redes sociais e aplicativos de relacionamento. **O que muda para você:** desconfie de quem pede dinheiro sem nunca aparecer ao vivo em vídeo; fotos perfeitas podem ter sido feitas por IA.",
+    "fonte": "Jornal Opção",
+    "url": "https://www.jornalopcao.com.br/ultimas-noticias/mulher-e-presa-suspeita-de-usar-imagens-de-bebes-criadas-por-ia-para-aplicar-golpe-de-r-213-mil-em-goias-906313/"
+  },
+  "destaques": [
+    {"numero": "206", "texto": "transferências por Pix foram feitas pela vítima do golpe amoroso com fotos de IA"},
+    {"numero": "US$ 40 mi", "texto": "é o valor da doação para preparar futuros professores de Indiana para a IA"},
+    {"numero": "~50", "texto": "cursos de formação de professores de Indiana devem receber verba para incluir IA"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Formação de professores",
+          "titulo": "Cinco universidades dos EUA se unem para preparar futuros professores para a era da IA",
+          "resumo": "A Universidade Ball State, no estado americano de Indiana, recebeu uma doação de US$ 40 milhões da fundação Lilly Endowment para liderar o IN-SPARK, iniciativa estadual que vai preparar futuros professores para usar a inteligência artificial. O projeto vai de 2027 a 2031 e reúne, no início, cinco universidades, entre elas a Indiana University e a University of Indianapolis, que anunciou sua participação em 21 de dezembro; depois, cerca de 50 outros cursos de formação docente do estado poderão disputar verbas para incluir IA no currículo. Segundo a University of Indianapolis, os futuros professores poderão praticar em simulações com IA. A Ball State também vai manter um centro com pesquisas e materiais para educadores. **O que muda para você:** a formação inicial de professores começa a incluir a IA, algo que no Brasil ainda chega a poucos docentes.",
+          "fonte": "GovTech",
+          "url": "https://www.govtech.com/education/k-12/indiana-universities-partner-for-teacher-prep-in-the-ai-era"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de domingo, mais curta. Boas festas!"
+}
