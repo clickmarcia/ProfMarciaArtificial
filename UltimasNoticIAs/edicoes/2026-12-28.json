@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-28",
+  "edicao": 26,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Redes sociais e golpes",
+    "titulo": "Lives de missas com padres criados por IA pedem Pix e acendem alerta de golpe contra fiéis",
+    "resumo": "Transmissões ao vivo de missas, terços e pregações com padres, freiras e pastores gerados por inteligência artificial circulam no Instagram e no YouTube e pedem doações via Pix, segundo levantamento divulgado em 27 de dezembro e noticiado pelo Diário do Pará. Nas redes, internautas tratam as lives com desconfiança e denunciam os pedidos de dinheiro. Casos parecidos já foram investigados: no golpe do falso \"padre Mateus\", personagem inteiramente criado por IA, descoberto em Valinhos (SP), o Pix ia para uma empresa de Florianópolis, e não para uma igreja. **O que muda para você:** antes de doar, confirme o pedido nos canais oficiais da paróquia ou da instituição; avise familiares mais velhos, que costumam ser os principais alvos.",
+    "fonte": "Diário do Pará",
+    "url": "https://diariodopara.com.br/noticias/brasil/missas-com-padres-criados-por-ia-pedem-pix-e-levantam-suspeita-de-golpes-contra-fieis/"
+  },
+  "destaques": [
+    {"numero": "17/12", "texto": "Boston desligou os resumos de IA do Google nas contas dos alunos"},
+    {"numero": "3", "texto": "grandes redes dos EUA (Los Angeles, Chicago e Boston) já bloquearam recursos de IA do Google"},
+    {"numero": "7º ao 12º", "texto": "anos em Boston ainda podem usar o Gemini à parte"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Pesquisa na internet",
+          "titulo": "Escolas de Boston e Chicago desligam a IA do Google nas contas dos alunos",
+          "resumo": "As escolas públicas de Boston, nos Estados Unidos, desligaram em 17 de dezembro os resumos gerados por IA e o Modo IA da busca do Google em todas as contas de estudantes; agora, as pesquisas mostram apenas a lista tradicional de links. Segundo o Boston Globe, a rede citou a preocupação de pais com a velocidade com que a IA entra nas ferramentas escolares, e um porta-voz disse que o objetivo é desenvolver habilidades de pesquisa e pensamento crítico. O Gemini já estava desligado no Docs, no Gmail e em outros apps, mas alunos do 7º ao 12º ano ainda podem usar o site do Gemini. Chicago começou a bloquear os mesmos recursos em 15 de dezembro, e uma rede de Los Angeles fez o mesmo em novembro. **O que muda para você:** ensinar a pesquisar, comparar fontes e checar links continua essencial, com ou sem IA.",
+          "fonte": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/boston-public-schools-ai-tools-shut-off/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição da semana entre festas, mais curta."
+}
