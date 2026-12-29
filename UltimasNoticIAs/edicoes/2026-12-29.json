@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-29",
+  "edicao": 27,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Educação e ciência",
+    "titulo": "Adolescentes que usam chatbots educativos têm notas mais baixas em testes cognitivos, mostra estudo",
+    "resumo": "Um estudo da Universidade da Califórnia em São Francisco (UCSF), publicado em 15 de dezembro na revista BMC Medicine, analisou dados de uso de aplicativos de celular de 780 adolescentes americanos. Quem usava chatbots de IA voltados ao estudo teve resultado cerca de 9 pontos menor em uma medida geral de cognição, com as maiores diferenças em vocabulário e memória. O uso de chatbots de conversa geral ou de companhia não mostrou relação com as notas. Os autores alertam que o estudo não prova causa e efeito: pode ser que alunos que já têm mais dificuldade de leitura e memória procurem mais esse tipo de app. Apenas 5,1% dos jovens usavam ferramentas educativas de IA. **O que muda para você:** a IA pode apoiar o estudo, mas não substitui ler, escrever e memorizar por conta própria.",
+    "fonte": "Phys.org",
+    "url": "https://phys.org/news/2026-12-chatbots-linked-cognitive-scores-teens.html"
+  },
+  "destaques": [
+    {"numero": "780", "texto": "adolescentes tiveram o uso de apps analisado no estudo da UCSF"},
+    {"numero": "~9", "texto": "pontos a menos na medida de cognição entre usuários de chatbots educativos"},
+    {"numero": "5,1%", "texto": "dos jovens do estudo usavam ferramentas educativas de IA"}
+  ],
+  "secoes": [
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Regulação",
+          "titulo": "Geoffrey Hinton defende que a IA passe por aprovação como a de remédios antes de chegar ao público",
+          "resumo": "Em entrevista ao programa \"This Week\", da rede americana ABC, exibida em 27 de dezembro, o pesquisador Geoffrey Hinton, conhecido como um dos \"pais da IA\", defendeu que a inteligência artificial seja regulada de forma parecida com os medicamentos nos Estados Unidos, que precisam provar segurança antes de serem vendidos. \"Você tem de convencer a FDA de que faz mais bem do que mal, e cabe à empresa convencer a FDA\", disse. Segundo a reportagem, Hinton afirmou que as grandes empresas de tecnologia resistem até a esse nível de fiscalização e sugeriu que um acidente grave com IA, comparável ao de Chernobyl, talvez seja o que leve os governos a agir. **O que muda para você:** o debate sobre regras para a IA segue aberto no mundo e no Brasil, onde o marco legal ficou para 2027.",
+          "fonte": "ABC News",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição da semana entre festas, mais curta."
+}
