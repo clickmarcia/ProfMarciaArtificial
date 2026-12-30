@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-30",
+  "edicao": 28,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "3 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "Adolescentes dos EUA terão limite de 2 horas por dia no Instagram e no Facebook a partir de fevereiro",
+    "resumo": "A Meta vai limitar a duas horas diárias o tempo de rolagem de adolescentes de 13 a 17 anos nos Estados Unidos, somando Instagram e Facebook, a partir de fevereiro de 2027. Mensagens diretas não entram na conta, e só os pais poderão desligar o limite. Segundo reportagens publicadas em 29 de dezembro, haverá ainda um modo noturno, que bloqueia o feed da meia-noite às 6h, e um modo escola, que silencia notificações durante o horário das aulas. As regras fazem parte do acordo da Meta com procuradores de 47 estados americanos; a primeira etapa, com avisos de pausa, começou em dezembro. Uma análise da Universidade de Washington estima que o limite afetaria só 7,7% dos adolescentes, porque eles usam muito outros apps. **O que muda para você:** a regra não vale no Brasil, mas os controles parentais do Instagram já permitem definir limites de tempo.",
+    "fonte": "WSFA (Gray News)",
+    "url": "https://www.wsfa.com/2026/12/29/new-meta-safety-rules-will-limit-teens-time-instagram-facebook/"
+  },
+  "destaques": [
+    {"numero": "2 h", "texto": "por dia será o limite somado de Instagram e Facebook para adolescentes nos EUA"},
+    {"numero": "47", "texto": "estados americanos fazem parte do acordo com a Meta"},
+    {"numero": "24 e 25/12", "texto": "foram as datas do ataque que copiou código de modelos Gemini do Google"}
+  ],
+  "secoes": [
+    {
+      "nome": "Educação",
+      "noticias": [
+        {
+          "chapeu": "Leis para escolas",
+          "titulo": "Novas leis da Califórnia limitam aparelhos, telas e IA nas escolas a partir de 2027",
+          "resumo": "Um conjunto de novas leis da Califórnia cria limites para o uso de inteligência artificial, chatbots, redes sociais e aparelhos eletrônicos por alunos da educação básica, informou a emissora pública KPBS em 29 de dezembro. A lei SB 1128 proíbe, a partir do ano letivo 2027-2028, que escolas obriguem crianças da pré-escola e do jardim de infância a levar para casa aparelhos fornecidos pela escola, com exceções para alunos com plano educacional individual e emergências. O Departamento de Educação do estado também terá de publicar orientações sobre tempo de tela adequado à idade até julho de 2027. Outra lei, a AB 2148, impede que as redes de ensino substituam por sistemas de IA funções ocupadas por profissionais. **O que muda para você:** o debate sobre quanto tempo de tela as crianças devem ter na escola também cabe nas reuniões pedagógicas daqui.",
+          "fonte": "KPBS",
+          "url": "https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use"
+        }
+      ]
+    },
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Segurança",
+          "titulo": "Google diz que invasor copiou código de dois modelos Gemini em ataque no Natal",
+          "resumo": "O Google informou em 29 de dezembro que um invasor ainda não identificado entrou em um ambiente de testes na nuvem entre os dias 24 e 25 e copiou código de dois de seus modelos de inteligência artificial Gemini. Segundo a CNBC, a empresa bloqueou o acesso, trabalha com as autoridades para identificar o responsável e diz não ter encontrado sinais de acesso a dados de clientes, de usuários ou de treinamento, nem de alteração dos modelos. O Google não detalhou a falha explorada nem quanto código foi levado. A empresa afirmou que o caso faz parte de uma série de tentativas de copiar modelos de IA de grandes empresas do setor. **O que muda para você:** nenhuma ação é necessária por parte dos usuários, mas o caso mostra que as próprias empresas de IA viraram alvo de ataques.",
+          "fonte": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        }
+      ]
+    }
+  ]
+}
