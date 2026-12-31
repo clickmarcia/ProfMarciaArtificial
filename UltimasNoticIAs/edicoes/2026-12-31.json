@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-31",
+  "edicao": 29,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Privacidade nos apps",
+    "titulo": "Anthropic retira do app Claude teste que coletava dados dos computadores dos usuários",
+    "resumo": "A Anthropic removeu do app Claude para computador um teste antifraude que coletava informações dos aparelhos de usuários. Segundo a página de ajuda da empresa, o teste rodou de 15 a 27 de dezembro em menos de 10% das contas pessoais que usam o app, e registrava identificadores do aparelho, características do hardware e configurações de rede. A empresa admitiu que o código \"era mais amplo do que o teste exigia\", disse que os dados estão sendo apagados, salvo quando a lei exige guardá-los, e pediu que os usuários atualizem o app. Um teste parecido nos apps para celular também foi desligado. Segundo a CNBC, é a segunda vez em seis meses que a empresa retira código de coleta de dados após denúncia de pesquisadores. **O que muda para você:** mantenha os aplicativos de IA atualizados e leia com atenção as permissões que eles pedem.",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+  },
+  "destaques": [
+    {"numero": "<10%", "texto": "das contas que usam o app Claude para computador participaram do teste"},
+    {"numero": "5", "texto": "presidentes de empresas de IA devem depor no Congresso dos EUA"},
+    {"numero": "9/2", "texto": "é a data prevista para a audiência sobre segurança da IA"}
+  ],
+  "secoes": [
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Regulação",
+          "titulo": "Musk, Altman, Zuckerberg, Pichai e Amodei vão depor no Congresso dos EUA sobre segurança da IA",
+          "resumo": "Os presidentes de cinco das maiores empresas de inteligência artificial devem depor em 9 de fevereiro de 2027 na Comissão de Energia e Comércio da Câmara dos Estados Unidos, informou a agência AP em 29 de dezembro. Foram chamados Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) e Elon Musk (SpaceX). A audiência foi anunciada pelo deputado democrata Frank Pallone, que assume o comando da comissão, e deve tratar de propostas de segurança e transparência para quem desenvolve IA. Segundo um porta-voz, todos aceitaram depor sem precisar de intimação. **O que muda para você:** as regras discutidas nos EUA tendem a influenciar os aplicativos de IA usados no Brasil, onde o marco legal da IA ficou para 2027.",
+          "fonte": "AP / WRAL",
+          "url": "https://www.wral.com/news/ap/b4fd3-leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de Réveillon, mais curta. Feliz 2027!"
+}
