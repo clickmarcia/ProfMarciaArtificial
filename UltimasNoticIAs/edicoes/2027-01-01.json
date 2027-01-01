@@ -1,0 +1,35 @@
+{
+  "data": "2027-01-01",
+  "edicao": 30,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "Lei da Califórnia que proíbe rolagem infinita e reprodução automática para menores de 16 anos entra em vigor hoje",
+    "resumo": "Começa a valer nesta sexta-feira, 1º de janeiro, a lei AB 1709, da Califórnia, que proíbe redes sociais de oferecer a usuários menores de 16 anos recursos considerados viciantes, como a rolagem infinita e a reprodução automática de vídeos, além de feeds personalizados por algoritmo. A lei amplia uma norma estadual de 2024 contra o vício em redes sociais. Em 30 de dezembro, um juiz federal negou os pedidos de Meta, Google/YouTube e TikTok para suspender a lei enquanto os processos das empresas correm na Justiça; Google e Meta disseram que vão recorrer. A decisão é provisória e não declara a lei constitucional. **O que muda para você:** a regra vale só na Califórnia, mas recursos de bem-estar digital, como limites de tempo e desligar a reprodução automática, já estão disponíveis nas configurações dos apps.",
+    "fonte": "ABC7 News",
+    "url": "https://abc7news.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/"
+  },
+  "destaques": [
+    {"numero": "16", "texto": "anos é a idade abaixo da qual a Califórnia proíbe rolagem infinita e autoplay"},
+    {"numero": "2031", "texto": "é até quando a Califórnia restringe brinquedos com chatbots de companhia"},
+    {"numero": "15 min", "texto": "é o prazo para empresas oferecerem atendimento humano a quem pedir"}
+  ],
+  "secoes": [
+    {
+      "nome": "Crianças e IA",
+      "noticias": [
+        {
+          "chapeu": "Brinquedos e chatbots",
+          "titulo": "Califórnia suspende a venda de brinquedos com chatbot de IA para menores de 16 anos",
+          "resumo": "Também entra em vigor em 1º de janeiro, na Califórnia, a lei SB 867, que proíbe fabricar ou vender brinquedos para menores de 16 anos que tenham chatbots de companhia com inteligência artificial. A suspensão é temporária e vale até 1º de janeiro de 2031. Outra lei, a AB 1609, obriga empresas a avisar quando o cliente está conversando com um chatbot e a oferecer atendimento humano ou um agendamento em até 15 minutos, se a pessoa pedir. Regras mais amplas de proteção de crianças em chatbots de companhia, previstas na lei SB 1119, começam a valer em julho de 2027. Outros estados americanos, como Washington e Colorado, também passam a exigir que chatbots avisem que não são humanos. **O que muda para você:** antes de comprar um brinquedo \"inteligente\", vale verificar se ele conversa com a criança por IA e quais dados grava.",
+          "fonte": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/local/new-california-laws-january-2027/3986401/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de Ano-Novo, mais curta. Feliz 2027!"
+}
