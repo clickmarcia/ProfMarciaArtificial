@@ -1,0 +1,35 @@
+{
+  "data": "2027-01-02",
+  "edicao": 31,
+  "local": "Brasil",
+  "lema": "O jornal diário da inteligência artificial para quem ensina, estuda e vive conectado",
+  "editora": "Edição da Profa. Márcia",
+  "tempo_leitura": "2 min",
+  "manchete": {
+    "chapeu": "Redes sociais",
+    "titulo": "Snapchat fecha acordo com estados dos EUA e vai limitar adolescentes a 90 minutos por dia",
+    "resumo": "A Snap, dona do Snapchat, fechou em 30 de dezembro um acordo com um grupo de procuradores-gerais de estados americanos para encerrar processos que acusavam o app de viciar e expor adolescentes a riscos. Segundo a imprensa americana, a empresa vai pagar cerca de US$ 350 milhões e adotar, por padrão, um limite diário de 90 minutos de uso para adolescentes, a restrição dos feeds de conteúdo entre meia-noite e 6 da manhã, um modo silencioso no horário escolar e mais controles para responsáveis. As conversas no chat não entram na conta dos 90 minutos. O acordo ainda precisa ser aprovado pela Justiça, e a maior parte das mudanças deve chegar até agosto de 2027. **O que muda para você:** depois da Meta, é a segunda grande rede a aceitar limites de tempo para adolescentes; as regras valem nos EUA, mas mostram o caminho que a regulação segue.",
+    "fonte": "The Hill",
+    "url": "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/"
+  },
+  "destaques": [
+    {"numero": "90 min", "texto": "por dia será o limite padrão do Snapchat para adolescentes nos EUA"},
+    {"numero": "72 h", "texto": "é o prazo para empresas de IA relatarem incidentes graves em Nova York"},
+    {"numero": "0h–6h", "texto": "é o horário em que o Snapchat vai restringir os feeds para adolescentes"}
+  ],
+  "secoes": [
+    {
+      "nome": "Mundo",
+      "noticias": [
+        {
+          "chapeu": "Regulação",
+          "titulo": "Lei de segurança da IA de Nova York entra em vigor e obriga empresas a relatar incidentes graves em 72 horas",
+          "resumo": "Passou a valer em 1º de janeiro a lei RAISE, do estado de Nova York, voltada às empresas que desenvolvem os modelos de inteligência artificial mais avançados. Elas agora precisam comunicar ao governo estadual, em até 72 horas, incidentes graves de segurança, como o acesso não autorizado ao modelo ou a perda de controle sobre ele com danos a pessoas. Quando houver risco iminente de morte ou ferimento grave, o prazo cai para 24 horas. A fiscalização fica com um órgão estadual e com uma nova unidade da Procuradoria-Geral, e as multas podem chegar a US$ 1 milhão na primeira infração e US$ 3 milhões nas seguintes. Segundo a cobertura, grandes empresas do setor já se registraram no estado. **O que muda para você:** regras assim aumentam a transparência sobre falhas dos sistemas de IA usados no dia a dia.",
+          "fonte": "Political.org",
+          "url": "https://political.org/2027/01/01/new-yorks-raise-act-takes-effect-imposing-72-hour-ai-incident-reporting/"
+        }
+      ]
+    }
+  ],
+  "observacao": "Edição de fim de semana de Ano-Novo, mais curta."
+}
